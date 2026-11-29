@@ -1,0 +1,10 @@
+Miami Heat||Cleveland Cavaliers|||not final
+Boston Celtics||San Antonio Spurs|||not final
+Los Angeles Lakers||Memphis Grizzlies|||not final
+Phoenix Suns||Utah Jazz|||not final
+Orlando Magic||Detroit Pistons|||not final
+Atlanta Hawks||New York Knicks|||not final
+Denver Nuggets||Toronto Raptors|||not final
+New Orleans Pelicans||Portland Trail Blazers|||not final
+Los Angeles Clippers||Golden State Warriors|||not final
+Minnesota Timberwolves||Sacramento Kings|||not final
