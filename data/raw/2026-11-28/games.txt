@@ -1,5 +1,5 @@
-Orlando Magic||Washington Wizards|||not final
-Brooklyn Nets||Charlotte Hornets|||not final
-Indiana Pacers||Chicago Bulls|||not final
-Oklahoma City Thunder||Milwaukee Bucks|||not final
-Philadelphia 76ers||Houston Rockets|||not final
+Orlando Magic|116|Washington Wizards|91|https://www.basketball-reference.com/boxscores/202611280WAS.html|final
+Brooklyn Nets|118|Charlotte Hornets|116|https://www.basketball-reference.com/boxscores/202611280CHO.html|final
+Indiana Pacers|107|Chicago Bulls|108|https://www.basketball-reference.com/boxscores/202611280CHI.html|final
+Oklahoma City Thunder|111|Milwaukee Bucks|119|https://www.basketball-reference.com/boxscores/202611280MIL.html|final
+Philadelphia 76ers|93|Houston Rockets|131|https://www.basketball-reference.com/boxscores/202611280HOU.html|final

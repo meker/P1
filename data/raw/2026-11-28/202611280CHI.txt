@@ -1,0 +1,41 @@
+Final: Indiana Pacers 107, Chicago Bulls 108
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Indiana Pacers	Starters	Andrew Nembhard	37:34	3	15	0	3	3	5	1	0	1	9	2	0	4	0	9
+Indiana Pacers	Starters	Kelly Oubre Jr.	36:36	6	8	2	3	5	5	2	2	4	0	2	1	0	1	19
+Indiana Pacers	Starters	Aaron Nesmith	35:14	6	16	3	8	4	4	1	5	6	4	1	1	2	3	19
+Indiana Pacers	Starters	Ivica Zubac	34:01	5	10	0	0	4	4	6	10	16	4	0	0	1	2	14
+Indiana Pacers	Starters	Pascal Siakam	29:51	6	14	1	5	1	2	0	5	5	4	0	0	3	2	14
+Indiana Pacers	Reserves	Obi Toppin	21:50	6	9	3	6	0	0	0	2	2	0	0	0	0	0	15
+Indiana Pacers	Reserves	Jalen Slawson	12:49	1	3	0	1	0	0	0	2	2	1	1	0	1	3	2
+Indiana Pacers	Reserves	T.J. McConnell	11:59	3	7	0	0	2	2	0	1	1	2	1	1	0	2	8
+Indiana Pacers	Reserves	Larry Nance Jr.	10:18	1	2	0	1	2	2	2	3	5	0	1	0	0	2	4
+Indiana Pacers	Reserves	Jarace Walker	9:48	1	3	1	2	0	0	0	0	0	1	0	0	0	0	3
+Indiana Pacers	Reserves	Jay Huff	Did Not Play
+Indiana Pacers	Reserves	Braden Smith	Did Not Play
+Indiana Pacers	Reserves	Tyrese Haliburton	Did Not Dress
+Indiana Pacers	Reserves	Quenton Jackson	Did Not Dress
+Indiana Pacers	Reserves	Kobe Brown	Did Not Dress
+Indiana Pacers	Reserves	Ben Sheppard	Did Not Dress
+Indiana Pacers	Reserves	Johnny Furphy	Did Not Dress
+Indiana Pacers	Totals	Team Totals	240	38	87	10	29	21	24	12	30	42	25	8	3	11	15	107
+Chicago Bulls	Starters	Tre Jones	35:49	8	14	0	1	3	3	2	0	2	8	1	1	2	3	19
+Chicago Bulls	Starters	Matas Buzelis	35:23	8	18	2	7	4	4	0	7	7	0	0	0	1	0	22
+Chicago Bulls	Starters	Buddy Hield	31:43	7	15	5	11	0	0	2	4	6	8	1	1	1	3	19
+Chicago Bulls	Starters	Jalen Smith	30:13	2	9	2	7	3	4	3	9	12	3	0	1	3	3	9
+Chicago Bulls	Starters	Isaac Okoro	23:59	1	3	0	1	2	2	0	2	2	1	0	0	0	2	4
+Chicago Bulls	Reserves	Patrick Williams	24:15	2	3	1	2	0	0	0	4	4	1	2	0	1	0	5
+Chicago Bulls	Reserves	Nic Claxton	17:47	2	3	0	0	3	4	0	2	2	1	0	2	1	2	7
+Chicago Bulls	Reserves	Jordan Hawkins	16:03	3	8	1	5	3	3	1	2	3	0	0	1	2	4	10
+Chicago Bulls	Reserves	Noa Essengue	12:37	2	5	0	2	2	2	0	3	3	1	2	0	1	1	6
+Chicago Bulls	Reserves	Dailyn Swain	12:11	3	5	1	1	0	0	0	1	1	1	0	0	1	2	7
+Chicago Bulls	Reserves	Zach Collins	Did Not Play
+Chicago Bulls	Reserves	Leonard Miller	Did Not Play
+Chicago Bulls	Reserves	Norman Powell	Did Not Dress
+Chicago Bulls	Reserves	Josh Giddey	Did Not Dress
+Chicago Bulls	Reserves	Caleb Wilson	Did Not Dress
+Chicago Bulls	Reserves	Tobe Awaka	Did Not Dress
+Chicago Bulls	Reserves	Jaylin Sellers	Did Not Dress
+Chicago Bulls	Totals	Team Totals	240	38	83	12	37	20	22	8	34	42	24	6	6	13	20	108
+```
