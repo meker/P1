@@ -1,0 +1,42 @@
+Final: New Orleans Pelicans 109, Portland Trail Blazers 112
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+New Orleans Pelicans	Starters	Jeremiah Fears	37:04	3	14	1	5	4	5	0	2	2	5	6	1	3	4	11
+New Orleans Pelicans	Starters	Trey Murphy III	34:42	9	16	4	8	8	8	2	3	5	3	1	0	0	1	30
+New Orleans Pelicans	Starters	Herbert Jones	32:07	1	7	0	2	0	0	2	3	5	2	2	0	1	3	2
+New Orleans Pelicans	Starters	Saddiq Bey	30:30	1	11	0	4	4	6	3	4	7	5	1	0	1	2	6
+New Orleans Pelicans	Starters	Yves Missi	11:59	1	9	0	0	0	0	4	1	5	0	0	0	0	2	2
+New Orleans Pelicans	Reserves	Derik Queen	30:37	8	15	2	3	4	6	3	9	12	1	2	3	4	3	22
+New Orleans Pelicans	Reserves	Trendon Watford	24:05	3	4	0	1	4	4	0	3	3	1	2	0	2	2	10
+New Orleans Pelicans	Reserves	Jordan Poole	23:37	5	13	3	8	10	11	0	1	1	0	1	0	1	4	23
+New Orleans Pelicans	Reserves	Bryce McGowens	10:55	1	2	0	1	1	1	1	2	3	1	2	0	0	3	3
+New Orleans Pelicans	Reserves	Karlo Matković	4:24	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+New Orleans Pelicans	Reserves	DeAndre Jordan	Did Not Play
+New Orleans Pelicans	Reserves	AJ Johnson	Did Not Play
+New Orleans Pelicans	Reserves	Dejounte Murray	Did Not Dress
+New Orleans Pelicans	Reserves	Zion Williamson	Did Not Dress
+New Orleans Pelicans	Reserves	Bennedict Mathurin	Did Not Dress
+New Orleans Pelicans	Reserves	Julian Reese	Did Not Dress
+New Orleans Pelicans	Reserves	Jaron Pierre Jr.	Did Not Dress
+New Orleans Pelicans	Reserves	Malik Dia	Did Not Dress
+New Orleans Pelicans	Totals	Team Totals	240	32	91	10	32	35	41	15	28	43	18	17	4	12	24	109
+Portland Trail Blazers	Starters	Sidy Cissoko	35:53	5	8	2	5	6	6	3	3	6	0	1	3	0	4	18
+Portland Trail Blazers	Starters	Donovan Clingan	35:49	3	8	2	3	3	6	3	10	13	2	1	5	3	3	11
+Portland Trail Blazers	Starters	Toumani Camara	32:46	2	9	0	7	2	2	0	5	5	1	0	2	1	3	6
+Portland Trail Blazers	Starters	Ja Morant	28:02	9	17	2	6	4	4	2	1	3	10	1	1	9	4	24
+Portland Trail Blazers	Starters	Deni Avdija	15:04	2	7	0	3	3	4	3	4	7	0	0	0	1	2	7
+Portland Trail Blazers	Reserves	Jrue Holiday	33:53	6	15	2	9	6	6	1	2	3	0	4	1	4	4	20
+Portland Trail Blazers	Reserves	Scoot Henderson	33:33	7	17	2	8	4	6	0	5	5	4	0	1	0	4	20
+Portland Trail Blazers	Reserves	Micah Potter	17:03	2	3	2	3	0	0	1	4	5	2	0	0	0	1	6
+Portland Trail Blazers	Reserves	Branden Carlson	7:56	0	2	0	1	0	0	1	1	2	1	0	0	1	1	0
+Portland Trail Blazers	Reserves	Jayson Kent	Did Not Play
+Portland Trail Blazers	Reserves	John Tonje	Did Not Play
+Portland Trail Blazers	Reserves	Robert Williams III	Did Not Play
+Portland Trail Blazers	Reserves	Damian Lillard	Did Not Dress
+Portland Trail Blazers	Reserves	Vít Krejčí	Did Not Dress
+Portland Trail Blazers	Reserves	Shaedon Sharpe	Did Not Dress
+Portland Trail Blazers	Reserves	Yang Hansen	Did Not Dress
+Portland Trail Blazers	Reserves	Chris Youngblood	Did Not Dress
+Portland Trail Blazers	Totals	Team Totals	240	36	86	12	45	28	34	14	35	49	20	7	13	19	26	112
+```

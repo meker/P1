@@ -1,10 +1,10 @@
-Miami Heat||Cleveland Cavaliers|||not final
-Boston Celtics||San Antonio Spurs|||not final
-Los Angeles Lakers||Memphis Grizzlies|||not final
-Phoenix Suns||Utah Jazz|||not final
-Orlando Magic||Detroit Pistons|||not final
-Atlanta Hawks||New York Knicks|||not final
-Denver Nuggets||Toronto Raptors|||not final
-New Orleans Pelicans||Portland Trail Blazers|||not final
-Los Angeles Clippers||Golden State Warriors|||not final
-Minnesota Timberwolves||Sacramento Kings|||not final
+Miami Heat|124|Cleveland Cavaliers|119|https://www.basketball-reference.com/boxscores/202611290CLE.html|final
+Boston Celtics|105|San Antonio Spurs|126|https://www.basketball-reference.com/boxscores/202611290SAS.html|final
+Los Angeles Lakers|103|Memphis Grizzlies|95|https://www.basketball-reference.com/boxscores/202611290MEM.html|final
+Phoenix Suns|105|Utah Jazz|112|https://www.basketball-reference.com/boxscores/202611290UTA.html|final
+Orlando Magic|108|Detroit Pistons|101|https://www.basketball-reference.com/boxscores/202611290DET.html|final
+Atlanta Hawks|132|New York Knicks|108|https://www.basketball-reference.com/boxscores/202611290NYK.html|final
+Denver Nuggets|105|Toronto Raptors|118|https://www.basketball-reference.com/boxscores/202611290TOR.html|final
+New Orleans Pelicans|109|Portland Trail Blazers|112|https://www.basketball-reference.com/boxscores/202611290POR.html|final
+Los Angeles Clippers|103|Golden State Warriors|105|https://www.basketball-reference.com/boxscores/202611290GSW.html|final
+Minnesota Timberwolves|116|Sacramento Kings|98|https://www.basketball-reference.com/boxscores/202611290SAC.html|final

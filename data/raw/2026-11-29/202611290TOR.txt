@@ -1,0 +1,41 @@
+Final: Denver Nuggets 105, Toronto Raptors 118
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Denver Nuggets	Starters	Nikola Jokić	38:35	9	14	1	3	5	5	2	6	8	4	2	0	3	4	24
+Denver Nuggets	Starters	Jamal Murray	33:56	7	19	0	5	4	4	0	3	3	4	2	0	2	3	18
+Denver Nuggets	Starters	Christian Braun	31:25	4	7	1	2	2	2	0	5	5	4	0	1	0	3	11
+Denver Nuggets	Starters	Aaron Gordon	31:19	6	13	1	5	0	0	3	2	5	0	1	0	1	3	13
+Denver Nuggets	Starters	Cameron Johnson	27:17	4	10	2	7	0	0	1	2	3	3	1	0	0	0	10
+Denver Nuggets	Reserves	DeMar DeRozan	20:43	2	7	0	0	2	2	0	2	2	2	2	0	1	2	6
+Denver Nuggets	Reserves	Julian Strawther	16:35	2	8	1	4	7	7	1	0	1	2	0	0	1	1	12
+Denver Nuggets	Reserves	Spencer Jones	11:18	0	1	0	1	0	0	0	1	1	0	0	0	0	3	0
+Denver Nuggets	Reserves	Ryan Nembhard	11:18	1	3	0	2	0	0	0	1	1	2	0	0	1	0	2
+Denver Nuggets	Reserves	Marvin Bagley III	9:25	3	5	1	1	0	0	1	2	3	1	0	0	1	4	7
+Denver Nuggets	Reserves	Trevon Brazile	8:09	1	2	0	0	0	0	2	2	4	0	0	0	0	1	2
+Denver Nuggets	Reserves	Alpha Diallo	Did Not Play
+Denver Nuggets	Reserves	Tyus Jones	Did Not Play
+Denver Nuggets	Reserves	Zeke Nnaji	Did Not Play
+Denver Nuggets	Reserves	Cam Whitmore	Did Not Dress
+Denver Nuggets	Reserves	DaRon Holmes	Did Not Dress
+Denver Nuggets	Reserves	Bryce Hopkins	Did Not Dress
+Denver Nuggets	Totals	Team Totals	240	39	89	7	30	20	20	10	26	36	22	8	1	10	24	105
+Toronto Raptors	Starters	Scottie Barnes	37:39	16	29	2	5	7	8	0	10	10	4	0	1	0	2	41
+Toronto Raptors	Starters	Ja'Kobe Walter	35:38	5	9	3	6	2	2	1	3	4	2	0	0	1	5	15
+Toronto Raptors	Starters	Immanuel Quickley	32:55	7	13	3	7	1	1	1	0	1	14	0	0	2	3	18
+Toronto Raptors	Starters	Jakob Poeltl	26:51	1	3	0	0	4	4	1	6	7	3	2	2	3	4	6
+Toronto Raptors	Starters	Allen Graves	23:14	2	6	1	4	2	3	1	2	3	1	0	0	1	1	7
+Toronto Raptors	Reserves	Collin Murray-Boyles	26:30	6	7	0	1	6	10	1	4	5	0	3	2	2	3	18
+Toronto Raptors	Reserves	Jamison Battle	20:41	1	2	0	1	0	0	0	4	4	1	1	0	1	1	2
+Toronto Raptors	Reserves	Jamal Shead	19:49	2	5	0	1	0	0	1	2	3	6	0	0	1	4	4
+Toronto Raptors	Reserves	Trayce Jackson-Davis	11:15	3	3	0	0	1	2	1	2	3	1	0	1	0	0	7
+Toronto Raptors	Reserves	Alijah Martin	5:28	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toronto Raptors	Reserves	Kyle Anderson	Did Not Play
+Toronto Raptors	Reserves	Jaden Bradley	Did Not Play
+Toronto Raptors	Reserves	Malachi Smith	Did Not Play
+Toronto Raptors	Reserves	Kawhi Leonard	Did Not Dress
+Toronto Raptors	Reserves	RJ Barrett	Did Not Dress
+Toronto Raptors	Reserves	Kevin McCullar Jr.	Did Not Dress
+Toronto Raptors	Reserves	Nate Bittle	Did Not Dress
+Toronto Raptors	Totals	Team Totals	240	43	77	9	25	23	30	7	33	40	32	6	6	11	23	118
+```
