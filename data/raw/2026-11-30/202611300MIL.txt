@@ -1,0 +1,42 @@
+Final: San Antonio Spurs 125, Milwaukee Bucks 132
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+San Antonio Spurs	Starters	Stephon Castle	36:03	10	22	5	13	2	3	2	9	11	8	1	2	4	3	27
+San Antonio Spurs	Starters	Devin Vassell	36:00	5	11	5	9	2	2	0	4	4	9	6	2	1	1	17
+San Antonio Spurs	Starters	Julian Champagnie	35:08	8	14	7	12	4	4	0	5	5	4	0	0	2	0	27
+San Antonio Spurs	Starters	De'Aaron Fox	34:19	7	21	1	9	2	2	1	3	4	5	0	1	2	3	17
+San Antonio Spurs	Starters	Luke Kornet	22:49	2	3	0	0	1	2	2	1	3	2	0	1	0	1	5
+San Antonio Spurs	Reserves	Carter Bryant	22:35	4	7	3	6	1	2	1	3	4	1	1	2	1	3	12
+San Antonio Spurs	Reserves	Keldon Johnson	20:35	5	11	2	3	4	4	1	3	4	2	0	0	0	1	16
+San Antonio Spurs	Reserves	Harrison Barnes	12:26	1	1	1	1	1	4	2	1	3	1	0	0	0	1	4
+San Antonio Spurs	Reserves	Tarris Reed Jr.	8:57	0	0	0	0	0	0	1	2	3	0	0	0	0	0	0
+San Antonio Spurs	Reserves	Jordan McLaughlin	7:52	0	2	0	2	0	0	0	1	1	0	0	0	0	1	0
+San Antonio Spurs	Reserves	Ja'Kobi Gillespie	3:16	0	1	0	1	0	0	0	0	0	0	0	0	0	1	0
+San Antonio Spurs	Reserves	Maliq Brown	Did Not Play
+San Antonio Spurs	Reserves	David Jones Garcia	Did Not Play
+San Antonio Spurs	Reserves	Jayden Quaintance	Did Not Dress
+San Antonio Spurs	Reserves	Dylan Harper	Did Not Dress
+San Antonio Spurs	Reserves	Victor Wembanyama	Did Not Dress
+San Antonio Spurs	Reserves	Tobias Harris	Did Not Dress
+San Antonio Spurs	Totals	Team Totals	240	42	93	24	56	17	23	10	32	42	32	8	8	10	15	125
+Milwaukee Bucks	Starters	Ryan Rollins	33:30	8	18	5	8	0	0	0	7	7	8	1	0	1	4	21
+Milwaukee Bucks	Starters	Tyler Herro	31:59	7	13	2	5	3	3	1	3	4	6	2	0	5	1	19
+Milwaukee Bucks	Starters	Kel'el Ware	29:12	7	13	2	3	4	4	6	5	11	5	2	2	0	3	20
+Milwaukee Bucks	Starters	Kyle Kuzma	25:56	8	16	2	5	0	2	3	6	9	2	0	1	3	0	18
+Milwaukee Bucks	Starters	Nate Ament	16:18	0	1	0	1	0	0	0	2	2	1	1	0	0	1	0
+Milwaukee Bucks	Reserves	Ousmane Dieng	30:54	6	10	3	6	2	4	0	7	7	7	1	0	1	3	17
+Milwaukee Bucks	Reserves	AJ Green	23:03	6	10	5	8	0	0	0	3	3	2	0	0	0	1	17
+Milwaukee Bucks	Reserves	Pete Nance	18:48	2	5	1	4	2	2	0	5	5	3	0	0	1	1	7
+Milwaukee Bucks	Reserves	Caris LeVert	15:50	3	3	0	0	0	0	0	1	1	1	0	0	0	2	6
+Milwaukee Bucks	Reserves	Brayden Burries	14:30	3	5	0	0	1	2	2	3	5	3	0	0	1	0	7
+Milwaukee Bucks	Reserves	Jericho Sims	Did Not Play
+Milwaukee Bucks	Reserves	Gary Trent Jr.	Did Not Play
+Milwaukee Bucks	Reserves	Myles Turner	Did Not Dress
+Milwaukee Bucks	Reserves	Jaime Jaquez Jr.	Did Not Dress
+Milwaukee Bucks	Reserves	Cormac Ryan	Did Not Dress
+Milwaukee Bucks	Reserves	Kasparas Jakučionis	Did Not Dress
+Milwaukee Bucks	Reserves	Kam Jones	Did Not Dress
+Milwaukee Bucks	Reserves	Bogoljub Markovic	Did Not Dress
+Milwaukee Bucks	Totals	Team Totals	240	50	94	20	40	12	17	12	42	54	38	7	3	12	16	132
+```

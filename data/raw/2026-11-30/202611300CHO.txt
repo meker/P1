@@ -1,0 +1,43 @@
+Final: Washington Wizards 103, Charlotte Hornets 115
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Washington Wizards	Starters	Anthony Davis	37:47	7	16	0	2	6	6	1	9	10	7	0	3	0	2	20
+Washington Wizards	Starters	AJ Dybantsa	33:25	6	14	2	4	3	6	1	5	6	4	0	0	2	2	17
+Washington Wizards	Starters	Kyshawn George	33:00	6	12	1	4	0	0	1	3	4	5	2	0	3	5	13
+Washington Wizards	Starters	Trae Young	31:14	9	15	5	9	3	5	0	2	2	7	3	0	2	2	26
+Washington Wizards	Starters	Alex Sarr	21:10	4	5	1	2	0	0	0	5	5	0	0	1	0	2	9
+Washington Wizards	Reserves	Bilal Coulibaly	25:31	0	2	0	1	0	0	1	2	3	1	0	0	1	3	0
+Washington Wizards	Reserves	Khris Middleton	16:12	2	3	2	2	0	0	0	1	1	0	2	0	0	2	6
+Washington Wizards	Reserves	Will Riley	15:39	0	2	0	1	2	2	1	1	2	0	0	0	1	2	2
+Washington Wizards	Reserves	Tre Johnson	15:26	1	5	1	5	3	3	1	0	1	0	1	0	0	0	6
+Washington Wizards	Reserves	Deandre Ayton	9:50	2	2	0	0	0	0	0	2	2	0	0	0	1	1	4
+Washington Wizards	Reserves	Anthony Gill	0:23	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Washington Wizards	Reserves	Tre Mann	0:23	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Washington Wizards	Reserves	Bub Carrington	Did Not Play
+Washington Wizards	Reserves	Jamir Watkins	Did Not Dress
+Washington Wizards	Reserves	Felix Okpara	Did Not Dress
+Washington Wizards	Reserves	Justin Champagnie	Did Not Dress
+Washington Wizards	Reserves	Reece Beekman	Did Not Dress
+Washington Wizards	Reserves	Tristan Vukčević	Did Not Dress
+Washington Wizards	Totals	Team Totals	240	37	76	12	30	17	22	6	30	36	24	8	4	10	21	103
+Charlotte Hornets	Starters	Brandon Miller	31:46	8	20	2	10	6	8	2	1	3	6	1	1	0	5	24
+Charlotte Hornets	Starters	Coby White	31:08	11	20	7	12	3	4	0	2	2	2	0	0	3	0	32
+Charlotte Hornets	Starters	Moussa Diabaté	29:47	3	4	0	0	1	1	2	5	7	6	2	0	1	3	7
+Charlotte Hornets	Starters	Naz Reid	29:29	4	11	2	5	6	7	2	8	10	4	1	0	2	1	16
+Charlotte Hornets	Starters	Grayson Allen	26:28	3	9	3	6	2	2	1	2	3	3	0	0	2	1	11
+Charlotte Hornets	Reserves	Christian Anderson	22:46	3	5	1	3	0	0	0	3	3	6	0	0	1	0	7
+Charlotte Hornets	Reserves	Grant Williams	22:44	4	6	1	3	0	0	0	4	4	0	1	0	0	2	9
+Charlotte Hornets	Reserves	Ryan Kalkbrenner	17:50	3	5	0	0	0	0	3	2	5	3	1	1	0	1	6
+Charlotte Hornets	Reserves	Sion James	16:43	0	2	0	1	1	2	0	2	2	0	0	0	0	2	1
+Charlotte Hornets	Reserves	Tidjane Salaün	11:19	1	2	0	1	0	0	3	3	6	0	0	2	1	1	2
+Charlotte Hornets	Reserves	Liam McNeeley	Did Not Play
+Charlotte Hornets	Reserves	Royce O'Neale	Did Not Play
+Charlotte Hornets	Reserves	Hannes Steinbach	Did Not Play
+Charlotte Hornets	Reserves	Dennis Schröder	Did Not Dress
+Charlotte Hornets	Reserves	Michael Ajayi	Did Not Dress
+Charlotte Hornets	Reserves	Kon Knueppel	Did Not Dress
+Charlotte Hornets	Reserves	Kylan Boswell	Did Not Dress
+Charlotte Hornets	Reserves	PJ Hall	Did Not Dress
+Charlotte Hornets	Totals	Team Totals	240	40	84	16	41	19	24	13	32	45	30	6	4	10	16	115
+```

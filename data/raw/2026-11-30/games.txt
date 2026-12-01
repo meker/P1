@@ -1,7 +1,7 @@
-Denver Nuggets||Detroit Pistons|||not final
-Washington Wizards||Charlotte Hornets|||not final
-Oklahoma City Thunder||Brooklyn Nets|||not final
-Los Angeles Lakers||Houston Rockets|||not final
-Boston Celtics||Dallas Mavericks|||not final
-San Antonio Spurs||Milwaukee Bucks|||not final
-New Orleans Pelicans||Sacramento Kings|||not final
+Washington Wizards|103|Charlotte Hornets|115|https://www.basketball-reference.com/boxscores/202611300CHO.html|final
+Denver Nuggets|99|Detroit Pistons|112|https://www.basketball-reference.com/boxscores/202611300DET.html|final
+Oklahoma City Thunder|109|Brooklyn Nets|101|https://www.basketball-reference.com/boxscores/202611300BRK.html|final
+Los Angeles Lakers|105|Houston Rockets|110|https://www.basketball-reference.com/boxscores/202611300HOU.html|final
+Boston Celtics|125|Dallas Mavericks|101|https://www.basketball-reference.com/boxscores/202611300DAL.html|final
+San Antonio Spurs|125|Milwaukee Bucks|132|https://www.basketball-reference.com/boxscores/202611300MIL.html|final
+New Orleans Pelicans|113|Sacramento Kings|105|https://www.basketball-reference.com/boxscores/202611300SAC.html|final
