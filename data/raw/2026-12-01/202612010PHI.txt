@@ -1,0 +1,43 @@
+Final: Memphis Grizzlies 97, Philadelphia 76ers 103
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Memphis Grizzlies	Starters	Kris Murray	30:20	3	5	1	2	0	1	2	5	7	3	2	1	0	2	7
+Memphis Grizzlies	Starters	Cedric Coward	29:27	9	17	4	7	2	2	1	2	3	4	0	2	3	2	24
+Memphis Grizzlies	Starters	Jaylen Wells	27:13	2	5	1	4	0	0	0	4	4	0	0	0	0	4	5
+Memphis Grizzlies	Starters	Ty Jerome	27:02	5	14	0	4	2	3	0	4	4	4	3	1	4	0	12
+Memphis Grizzlies	Starters	Isaiah Stewart	23:28	4	11	1	4	0	0	3	4	7	0	0	0	1	3	9
+Memphis Grizzlies	Reserves	Cam Spencer	26:32	8	13	1	5	4	4	0	0	0	7	0	0	2	3	21
+Memphis Grizzlies	Reserves	Taylor Hendricks	22:47	4	8	3	5	2	2	0	6	6	2	1	0	3	2	13
+Memphis Grizzlies	Reserves	Javon Small	14:56	2	6	0	2	0	0	1	4	5	4	1	1	0	0	4
+Memphis Grizzlies	Reserves	Lawson Lovering	14:19	1	4	0	0	0	0	2	1	3	1	0	0	1	3	2
+Memphis Grizzlies	Reserves	Olivier-Maxence Prosper	12:25	0	3	0	2	0	0	0	1	1	2	0	0	1	2	0
+Memphis Grizzlies	Reserves	Jahmai Mashack	11:31	0	1	0	0	0	0	1	2	3	0	0	0	0	2	0
+Memphis Grizzlies	Reserves	Quinten Post	Did Not Play
+Memphis Grizzlies	Reserves	Cameron Boozer	Did Not Dress
+Memphis Grizzlies	Reserves	Karim López	Did Not Dress
+Memphis Grizzlies	Reserves	Richie Saunders	Did Not Dress
+Memphis Grizzlies	Reserves	Scotty Pippen Jr.	Did Not Dress
+Memphis Grizzlies	Reserves	GG Jackson	Did Not Dress
+Memphis Grizzlies	Reserves	Zach Edey	Did Not Dress
+Memphis Grizzlies	Reserves	Jerami Grant	Did Not Dress
+Memphis Grizzlies	Totals	Team Totals	240	38	87	11	35	10	12	10	33	43	27	7	5	15	23	97
+Philadelphia 76ers	Starters	Tyrese Maxey	38:27	10	22	2	9	7	7	1	1	2	4	2	0	1	3	29
+Philadelphia 76ers	Starters	LeBron James	37:38	9	12	2	3	0	1	3	4	7	7	1	0	4	2	20
+Philadelphia 76ers	Starters	Joel Embiid	35:00	4	13	0	2	6	7	2	9	11	9	0	3	3	1	14
+Philadelphia 76ers	Starters	VJ Edgecombe	33:38	4	12	1	5	2	2	2	4	6	6	2	1	1	3	11
+Philadelphia 76ers	Starters	Dominick Barlow	30:06	8	12	0	0	0	0	4	5	9	1	2	1	2	3	16
+Philadelphia 76ers	Reserves	Kentavious Caldwell-Pope	21:16	3	8	1	3	1	2	1	3	4	0	1	1	1	1	8
+Philadelphia 76ers	Reserves	Anfernee Simons	19:59	0	2	0	2	0	0	0	1	1	1	0	0	1	1	0
+Philadelphia 76ers	Reserves	Jabari Walker	10:12	2	5	0	1	1	3	1	2	3	0	0	0	0	1	5
+Philadelphia 76ers	Reserves	Adem Bona	9:48	0	0	0	0	0	0	0	4	4	0	0	1	0	2	0
+Philadelphia 76ers	Reserves	Labaron Philon Jr.	3:56	0	1	0	1	0	0	0	0	0	0	0	1	0	0	0
+Philadelphia 76ers	Reserves	Caleb Love	Did Not Play
+Philadelphia 76ers	Reserves	Rayan Rupert	Did Not Play
+Philadelphia 76ers	Reserves	Jaylen Brown	Did Not Dress
+Philadelphia 76ers	Reserves	Tacko Fall	Did Not Dress
+Philadelphia 76ers	Reserves	Dean Wade	Did Not Dress
+Philadelphia 76ers	Reserves	Ariel Hukporti	Did Not Dress
+Philadelphia 76ers	Reserves	Justin Edwards	Did Not Dress
+Philadelphia 76ers	Totals	Team Totals	240	40	87	6	26	17	22	14	33	47	28	8	8	13	17	103
+```

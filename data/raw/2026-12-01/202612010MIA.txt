@@ -1,0 +1,42 @@
+Final: Atlanta Hawks 100, Miami Heat 105
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Atlanta Hawks	Starters	Jalen Johnson	37:00	11	19	2	4	5	7	1	8	9	7	0	0	3	2	29
+Atlanta Hawks	Starters	Dyson Daniels	35:25	0	1	0	1	0	0	3	7	10	5	2	1	1	5	0
+Atlanta Hawks	Starters	Onyeka Okongwu	34:28	6	12	1	6	2	2	1	9	10	2	2	2	1	3	15
+Atlanta Hawks	Starters	Nickeil Alexander-Walker	31:00	5	15	2	9	5	5	0	2	2	3	0	0	0	2	17
+Atlanta Hawks	Starters	Kingston Flemings	21:20	1	7	0	2	0	0	2	2	4	3	0	0	2	2	2
+Atlanta Hawks	Reserves	Luguentz Dort	32:28	6	13	2	4	3	3	1	3	4	1	3	0	1	2	17
+Atlanta Hawks	Reserves	Aaron Wiggins	21:06	4	9	2	6	1	1	1	2	3	1	0	0	2	2	11
+Atlanta Hawks	Reserves	Corey Kispert	13:41	1	7	1	7	0	0	0	0	0	1	0	0	3	2	3
+Atlanta Hawks	Reserves	Zuby Ejiofor	13:32	2	4	0	1	2	2	2	3	5	1	1	0	1	1	6
+Atlanta Hawks	Reserves	RayJ Dennis	Did Not Play
+Atlanta Hawks	Reserves	Dorian Finney-Smith	Did Not Play
+Atlanta Hawks	Reserves	Jock Landale	Did Not Play
+Atlanta Hawks	Reserves	CJ McCollum	Did Not Dress
+Atlanta Hawks	Reserves	Jalen Wilson	Did Not Dress
+Atlanta Hawks	Reserves	Mouhamed Gueye	Did Not Dress
+Atlanta Hawks	Reserves	Asa Newell	Did Not Dress
+Atlanta Hawks	Reserves	Henri Veesaar	Did Not Dress
+Atlanta Hawks	Reserves	Rafael Castro	Did Not Dress
+Atlanta Hawks	Totals	Team Totals	240	36	87	10	40	18	20	11	36	47	24	8	3	14	21	100
+Miami Heat	Starters	Davion Mitchell	36:35	6	12	3	5	1	1	0	2	2	9	1	1	2	2	16
+Miami Heat	Starters	Bam Adebayo	36:25	2	7	0	2	4	6	3	7	10	5	0	0	2	1	8
+Miami Heat	Starters	Giannis Antetokounmpo	31:49	11	15	2	2	3	9	2	7	9	5	1	0	1	2	27
+Miami Heat	Starters	Pelle Larsson	28:50	4	8	1	3	4	4	0	1	1	3	0	0	4	3	13
+Miami Heat	Starters	Klay Thompson	28:03	9	21	7	16	2	2	0	3	3	1	0	0	0	1	27
+Miami Heat	Reserves	Andrew Wiggins	22:53	1	5	1	3	2	2	2	2	4	1	1	0	3	2	5
+Miami Heat	Reserves	Ryan Conwell	22:45	1	8	0	6	2	2	3	2	5	2	1	0	0	0	4
+Miami Heat	Reserves	Bobby Portis Jr.	17:28	1	6	0	2	0	0	2	3	5	1	3	0	0	2	2
+Miami Heat	Reserves	Myron Gardner	9:52	1	3	0	2	0	1	1	1	2	0	0	0	1	1	2
+Miami Heat	Reserves	Nikola Jović	5:20	0	1	0	0	1	2	1	1	2	0	0	0	1	3	1
+Miami Heat	Reserves	Simone Fontecchio	Did Not Play
+Miami Heat	Reserves	Vladislav Goldin	Did Not Play
+Miami Heat	Reserves	Tim Hardaway Jr.	Did Not Play
+Miami Heat	Reserves	Nick Richards	Did Not Play
+Miami Heat	Reserves	Dru Smith	Did Not Play
+Miami Heat	Reserves	Tre Donaldson	Did Not Dress
+Miami Heat	Reserves	Keshad Johnson	Did Not Dress
+Miami Heat	Totals	Team Totals	240	36	86	14	41	19	29	14	29	43	27	7	1	14	17	105
+```
