@@ -1,29 +1,14 @@
 {
  "date": "2026-12-02",
- "updated_at": "2026-12-03T05:46:55Z",
+ "updated_at": "2026-12-03T07:23:18Z",
  "games": 11,
- "final": 10,
- "pending": 1,
+ "final": 11,
+ "pending": 0,
  "problems": 0,
  "sources": [
   "nba"
  ],
  "list": [
-  {
-   "boxid": "202612020LAC",
-   "away": "MIN",
-   "home": "LAC",
-   "status": "in progress",
-   "status_text": "Q4 3:53",
-   "source": null,
-   "away_score": null,
-   "home_score": null,
-   "final_at": null,
-   "nba_game_id": "0022600335",
-   "espn_event_id": null,
-   "url": null,
-   "problems": []
-  },
   {
    "boxid": "202612020DET",
    "away": "MEM",
@@ -172,6 +157,21 @@
    "nba_game_id": "0022600334",
    "espn_event_id": null,
    "url": "https://www.nba.com/game/0022600334/box-score",
+   "problems": []
+  },
+  {
+   "boxid": "202612020LAC",
+   "away": "MIN",
+   "home": "LAC",
+   "status": "final",
+   "status_text": "Final",
+   "source": "nba",
+   "away_score": 124,
+   "home_score": 122,
+   "final_at": "2026-12-03T07:23:17Z",
+   "nba_game_id": "0022600335",
+   "espn_event_id": null,
+   "url": "https://www.nba.com/game/0022600335/box-score",
    "problems": []
   }
  ]
