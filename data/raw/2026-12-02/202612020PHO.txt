@@ -1,0 +1,42 @@
+Final: Sacramento Kings 101, Phoenix Suns 116
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Sacramento Kings	Starters	De'Andre Hunter	34:37	3	10	1	4	2	2	1	1	2	2	2	0	2	3	9
+Sacramento Kings	Starters	Darius Acuff Jr.	33:59	8	22	4	11	3	3	0	3	3	4	1	1	0	1	23
+Sacramento Kings	Starters	Domantas Sabonis	33:18	9	13	0	1	3	7	5	6	11	6	0	0	6	2	21
+Sacramento Kings	Starters	Keegan Murray	30:11	3	10	0	3	0	0	0	5	5	3	2	1	0	0	6
+Sacramento Kings	Starters	Emanuel Sharp	29:00	7	9	3	5	0	0	1	3	4	1	1	0	2	5	17
+Sacramento Kings	Reserves	Leaky Black	22:22	4	9	1	4	0	0	2	2	4	2	4	1	0	2	9
+Sacramento Kings	Reserves	Daeqwon Plowden	18:41	0	4	0	4	2	2	2	1	3	1	0	0	0	1	2
+Sacramento Kings	Reserves	Gabe Vincent	14:13	2	6	2	5	0	0	0	0	0	1	1	0	2	3	6
+Sacramento Kings	Reserves	Maxime Raynaud	10:36	2	3	0	0	2	2	0	2	2	2	0	0	1	1	6
+Sacramento Kings	Reserves	Precious Achiuwa	6:59	0	1	0	0	2	2	0	2	2	0	0	0	1	0	2
+Sacramento Kings	Reserves	Dylan Cardwell	6:04	0	0	0	0	0	2	0	1	1	0	1	0	0	0	0
+Sacramento Kings	Reserves	Malik Monk	Did Not Play
+Sacramento Kings	Reserves	Mason Plumlee	Did Not Play
+Sacramento Kings	Reserves	Zach LaVine	Did Not Dress
+Sacramento Kings	Reserves	Ben Simmons	Did Not Dress
+Sacramento Kings	Reserves	Alex Karaban	Did Not Dress
+Sacramento Kings	Reserves	Jonathan Mogbo	Did Not Dress
+Sacramento Kings	Reserves	Sean Pedulla	Did Not Dress
+Sacramento Kings	Totals	Team Totals	240	38	87	11	37	14	20	11	26	37	22	12	3	14	18	101
+Phoenix Suns	Starters	Devin Booker	35:27	10	20	3	8	8	10	1	4	5	4	1	0	2	0	31
+Phoenix Suns	Starters	Collin Gillespie	28:49	7	12	3	7	0	0	1	7	8	4	0	0	2	1	17
+Phoenix Suns	Starters	Miles Bridges	27:46	5	8	1	2	2	2	1	3	4	4	1	0	1	4	13
+Phoenix Suns	Starters	Dillon Brooks	27:21	9	14	2	4	0	0	0	3	3	2	0	0	3	4	20
+Phoenix Suns	Starters	Khaman Maluach	25:46	4	8	0	1	3	3	5	6	11	0	0	2	2	4	11
+Phoenix Suns	Reserves	Jordan Goodwin	26:49	2	7	1	3	0	0	2	5	7	7	2	0	4	3	5
+Phoenix Suns	Reserves	Luke Kennard	23:12	2	6	1	4	0	0	1	1	2	1	0	0	1	0	5
+Phoenix Suns	Reserves	Oso Ighodaro	19:34	2	5	0	0	0	0	1	1	2	3	0	0	1	1	4
+Phoenix Suns	Reserves	Ryan Dunn	12:29	4	7	2	3	0	1	3	4	7	0	2	0	1	1	10
+Phoenix Suns	Reserves	Jamaree Bouyea	3:26	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+Phoenix Suns	Reserves	Koa Peat	2:20	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0
+Phoenix Suns	Reserves	Rasheer Fleming	2:20	0	2	0	2	0	0	1	0	1	0	1	0	1	0	0
+Phoenix Suns	Reserves	Duop Reath	2:20	0	2	0	1	0	0	0	1	1	0	0	0	0	1	0
+Phoenix Suns	Reserves	Pat Spencer	2:20	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+Phoenix Suns	Reserves	Jalen Green	Did Not Dress
+Phoenix Suns	Reserves	Mark Williams	Did Not Dress
+Phoenix Suns	Reserves	Drew Timme	Did Not Dress
+Phoenix Suns	Totals	Team Totals	240	45	91	13	35	13	16	16	36	52	25	7	2	19	20	116
+```

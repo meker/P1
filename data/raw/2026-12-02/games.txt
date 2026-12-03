@@ -1,11 +1,11 @@
-Memphis Grizzlies||Detroit Pistons|||not final
-Denver Nuggets||Philadelphia 76ers|||not final
-Charlotte Hornets||Boston Celtics|||not final
-New York Knicks||Milwaukee Bucks|||not final
-Orlando Magic||Dallas Mavericks|||not final
-Los Angeles Lakers||New Orleans Pelicans|||not final
-Brooklyn Nets||Oklahoma City Thunder|||not final
-Indiana Pacers||Atlanta Hawks|||not final
-Toronto Raptors||San Antonio Spurs|||not final
-Sacramento Kings||Phoenix Suns|||not final
 Minnesota Timberwolves||Los Angeles Clippers|||not final
+Memphis Grizzlies|89|Detroit Pistons|97|https://www.basketball-reference.com/boxscores/202612020DET.html|final
+Denver Nuggets|103|Philadelphia 76ers|119|https://www.basketball-reference.com/boxscores/202612020PHI.html|final
+Charlotte Hornets|99|Boston Celtics|105|https://www.basketball-reference.com/boxscores/202612020BOS.html|final
+New York Knicks|103|Milwaukee Bucks|114|https://www.basketball-reference.com/boxscores/202612020MIL.html|final
+Orlando Magic|104|Dallas Mavericks|96|https://www.basketball-reference.com/boxscores/202612020DAL.html|final
+Los Angeles Lakers|129|New Orleans Pelicans|123|https://www.basketball-reference.com/boxscores/202612020NOP.html|final
+Brooklyn Nets|119|Oklahoma City Thunder|111|https://www.basketball-reference.com/boxscores/202612020OKC.html|final
+Indiana Pacers|127|Atlanta Hawks|119|https://www.basketball-reference.com/boxscores/202612020ATL.html|final
+Toronto Raptors|109|San Antonio Spurs|120|https://www.basketball-reference.com/boxscores/202612020SAS.html|final
+Sacramento Kings|101|Phoenix Suns|116|https://www.basketball-reference.com/boxscores/202612020PHO.html|final

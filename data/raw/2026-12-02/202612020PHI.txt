@@ -1,0 +1,41 @@
+Final: Denver Nuggets 103, Philadelphia 76ers 119
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Denver Nuggets	Starters	Nikola Jokić	38:42	6	11	1	1	5	6	0	13	13	11	1	2	6	1	18
+Denver Nuggets	Starters	Jamal Murray	35:45	14	23	7	9	4	4	0	3	3	3	1	1	3	3	39
+Denver Nuggets	Starters	Christian Braun	33:34	3	6	0	1	1	1	1	4	5	2	0	0	2	3	7
+Denver Nuggets	Starters	Cameron Johnson	30:56	4	11	3	9	0	0	0	3	3	3	0	1	2	0	11
+Denver Nuggets	Starters	Aaron Gordon	20:52	1	4	1	1	0	0	1	1	2	2	0	0	0	2	3
+Denver Nuggets	Reserves	Julian Strawther	16:50	1	9	0	5	2	2	0	4	4	1	2	0	0	3	4
+Denver Nuggets	Reserves	Trevon Brazile	16:12	2	2	1	1	0	0	1	1	2	0	0	1	0	0	5
+Denver Nuggets	Reserves	Ryan Nembhard	15:13	2	8	0	3	0	0	0	1	1	2	0	0	0	2	4
+Denver Nuggets	Reserves	DeMar DeRozan	10:17	2	4	0	2	2	2	0	0	0	0	0	0	2	0	6
+Denver Nuggets	Reserves	Alpha Diallo	9:09	1	3	0	1	0	0	1	1	2	1	0	1	0	1	2
+Denver Nuggets	Reserves	Marvin Bagley III	8:14	1	1	0	0	0	0	0	2	2	1	0	0	0	2	2
+Denver Nuggets	Reserves	Zeke Nnaji	4:17	1	1	0	0	0	0	1	0	1	0	0	0	1	0	2
+Denver Nuggets	Reserves	Tyus Jones	Did Not Play
+Denver Nuggets	Reserves	Cam Whitmore	Did Not Dress
+Denver Nuggets	Reserves	DaRon Holmes	Did Not Dress
+Denver Nuggets	Reserves	Spencer Jones	Did Not Dress
+Denver Nuggets	Reserves	Bryce Hopkins	Did Not Dress
+Denver Nuggets	Totals	Team Totals	240	38	83	13	33	14	15	5	33	38	26	4	6	16	17	103
+Philadelphia 76ers	Starters	Kentavious Caldwell-Pope	34:05	2	7	2	5	0	0	0	4	4	0	0	0	0	0	6
+Philadelphia 76ers	Starters	Tyrese Maxey	32:53	7	18	1	6	11	11	3	8	11	7	4	0	0	2	26
+Philadelphia 76ers	Starters	VJ Edgecombe	32:22	10	19	5	8	1	1	1	2	3	4	2	1	2	3	26
+Philadelphia 76ers	Starters	Adem Bona	27:20	7	11	0	0	0	0	8	7	15	3	1	1	0	3	14
+Philadelphia 76ers	Starters	Jabari Walker	24:06	3	11	0	4	0	0	4	3	7	1	1	0	2	2	6
+Philadelphia 76ers	Reserves	Justin Edwards	29:59	5	14	3	9	1	2	2	2	4	0	2	0	0	0	14
+Philadelphia 76ers	Reserves	Anfernee Simons	23:07	3	10	3	6	4	4	0	0	0	1	1	0	2	1	13
+Philadelphia 76ers	Reserves	Labaron Philon Jr.	15:26	3	6	0	0	0	0	0	3	3	3	1	0	2	0	6
+Philadelphia 76ers	Reserves	Tacko Fall	14:18	4	5	0	0	0	0	0	4	4	1	0	3	1	3	8
+Philadelphia 76ers	Reserves	Rayan Rupert	3:36	0	1	0	1	0	0	0	3	3	1	0	0	0	0	0
+Philadelphia 76ers	Reserves	Caleb Love	2:48	0	2	0	2	0	0	1	0	1	0	0	0	0	2	0
+Philadelphia 76ers	Reserves	Dominick Barlow	Did Not Play
+Philadelphia 76ers	Reserves	LeBron James	Did Not Dress
+Philadelphia 76ers	Reserves	Joel Embiid	Did Not Dress
+Philadelphia 76ers	Reserves	Jaylen Brown	Did Not Dress
+Philadelphia 76ers	Reserves	Dean Wade	Did Not Dress
+Philadelphia 76ers	Reserves	Ariel Hukporti	Did Not Dress
+Philadelphia 76ers	Totals	Team Totals	240	44	104	14	41	17	18	19	36	55	21	12	5	9	16	119
+```
