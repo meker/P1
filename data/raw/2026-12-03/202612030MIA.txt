@@ -1,0 +1,42 @@
+Final: Washington Wizards 121, Miami Heat 125
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Washington Wizards	Starters	Anthony Davis	37:29	8	18	0	1	3	4	1	13	14	4	1	3	2	1	19
+Washington Wizards	Starters	AJ Dybantsa	34:43	12	20	1	3	0	0	4	10	14	3	1	0	3	4	25
+Washington Wizards	Starters	Kyshawn George	30:20	11	20	5	10	1	1	0	6	6	7	0	0	4	5	28
+Washington Wizards	Starters	Trae Young	29:49	4	9	3	6	1	1	0	2	2	10	0	0	1	2	12
+Washington Wizards	Starters	Alex Sarr	29:00	1	3	1	1	1	2	1	5	6	2	1	0	0	2	4
+Washington Wizards	Reserves	Tre Johnson	23:52	8	16	6	13	0	0	0	1	1	1	1	0	1	5	22
+Washington Wizards	Reserves	Will Riley	21:07	2	6	1	4	2	2	1	1	2	2	0	0	1	3	7
+Washington Wizards	Reserves	Bilal Coulibaly	18:35	0	1	0	1	0	0	0	1	1	2	0	1	0	2	0
+Washington Wizards	Reserves	Deandre Ayton	9:58	2	3	0	0	0	2	0	2	2	0	0	0	0	1	4
+Washington Wizards	Reserves	Khris Middleton	3:16	0	2	0	2	0	0	0	1	1	1	0	0	1	0	0
+Washington Wizards	Reserves	Tre Mann	1:51	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Washington Wizards	Reserves	Bub Carrington	Did Not Play
+Washington Wizards	Reserves	Anthony Gill	Did Not Play
+Washington Wizards	Reserves	Felix Okpara	Did Not Dress
+Washington Wizards	Reserves	Jamir Watkins	Did Not Dress
+Washington Wizards	Reserves	Justin Champagnie	Did Not Dress
+Washington Wizards	Reserves	Reece Beekman	Did Not Dress
+Washington Wizards	Reserves	Tristan Vukčević	Did Not Dress
+Washington Wizards	Totals	Team Totals	240	48	98	17	41	8	12	7	42	49	32	4	4	13	25	121
+Miami Heat	Starters	Davion Mitchell	36:51	7	9	2	3	0	1	0	2	2	12	2	1	2	4	16
+Miami Heat	Starters	Bam Adebayo	35:27	8	17	2	5	5	12	2	11	13	9	1	0	0	2	23
+Miami Heat	Starters	Giannis Antetokounmpo	34:17	13	20	1	1	2	6	2	11	13	3	0	2	4	4	29
+Miami Heat	Starters	Klay Thompson	28:48	5	13	3	11	5	7	0	4	4	1	0	0	1	0	18
+Miami Heat	Starters	Pelle Larsson	16:40	0	1	0	1	0	0	0	1	1	2	1	0	1	1	0
+Miami Heat	Reserves	Ryan Conwell	27:24	3	5	3	3	4	5	0	2	2	3	1	1	1	1	13
+Miami Heat	Reserves	Andrew Wiggins	18:04	2	7	1	4	3	4	0	1	1	0	1	2	0	3	8
+Miami Heat	Reserves	Myron Gardner	14:53	4	6	2	4	0	0	0	0	0	0	1	0	0	1	10
+Miami Heat	Reserves	Bobby Portis Jr.	14:22	3	8	2	5	0	0	2	6	8	1	1	0	1	0	8
+Miami Heat	Reserves	Nikola Jović	13:14	0	1	0	1	0	0	0	1	1	3	1	1	1	0	0
+Miami Heat	Reserves	Tre Donaldson	Did Not Play
+Miami Heat	Reserves	Simone Fontecchio	Did Not Play
+Miami Heat	Reserves	Tim Hardaway Jr.	Did Not Play
+Miami Heat	Reserves	Nick Richards	Did Not Play
+Miami Heat	Reserves	Dru Smith	Did Not Play
+Miami Heat	Reserves	Keshad Johnson	Did Not Dress
+Miami Heat	Reserves	Vladislav Goldin	Did Not Dress
+Miami Heat	Totals	Team Totals	240	45	87	16	38	19	35	6	39	45	34	9	7	11	16	125
+```

@@ -1,0 +1,42 @@
+Final: Utah Jazz 109, Portland Trail Blazers 118
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Utah Jazz	Starters	Keyonte George	39:59	5	13	1	4	8	8	0	3	3	3	0	0	3	3	19
+Utah Jazz	Starters	Ace Bailey	37:48	5	12	1	4	2	2	2	6	8	4	3	1	2	5	13
+Utah Jazz	Starters	Darryn Peterson	37:09	7	16	1	6	7	9	0	2	2	3	1	6	2	1	22
+Utah Jazz	Starters	Brice Sensabaugh	28:19	4	10	2	4	2	2	0	0	0	3	3	1	1	2	12
+Utah Jazz	Starters	Jusuf Nurkić	22:04	1	5	0	2	3	5	0	4	4	2	1	0	3	2	5
+Utah Jazz	Reserves	Jaxson Hayes	24:37	5	5	0	0	6	8	3	7	10	3	2	1	0	2	16
+Utah Jazz	Reserves	Cam Thomas	19:16	6	11	2	3	3	3	0	0	0	2	1	0	1	0	17
+Utah Jazz	Reserves	Josh Okogie	17:26	2	7	1	5	0	0	2	1	3	1	2	0	2	4	5
+Utah Jazz	Reserves	Kyle Filipowski	13:22	0	2	0	1	0	0	0	4	4	0	1	0	2	3	0
+Utah Jazz	Reserves	Mo Bamba	Did Not Play
+Utah Jazz	Reserves	Isaiah Collier	Did Not Play
+Utah Jazz	Reserves	Svi Mykhailiuk	Did Not Dress
+Utah Jazz	Reserves	Lauri Markkanen	Did Not Dress
+Utah Jazz	Reserves	Jaren Jackson Jr.	Did Not Dress
+Utah Jazz	Reserves	Josh Green	Did Not Dress
+Utah Jazz	Reserves	Harrison Ingram	Did Not Dress
+Utah Jazz	Reserves	Kobe Bufkin	Did Not Dress
+Utah Jazz	Reserves	Jonas Aidoo	Did Not Dress
+Utah Jazz	Totals	Team Totals	240	35	81	8	29	31	37	7	27	34	21	14	9	16	22	109
+Portland Trail Blazers	Starters	Toumani Camara	33:54	7	12	4	7	0	0	3	5	8	1	4	1	3	4	18
+Portland Trail Blazers	Starters	Deni Avdija	32:43	6	11	3	6	12	14	1	7	8	10	0	1	5	1	27
+Portland Trail Blazers	Starters	Donovan Clingan	30:41	6	11	0	3	1	2	9	5	14	1	0	2	2	6	13
+Portland Trail Blazers	Starters	Sidy Cissoko	27:39	0	5	0	4	2	2	1	3	4	2	1	0	0	1	2
+Portland Trail Blazers	Starters	Ja Morant	26:20	6	16	2	6	0	0	0	1	1	4	0	0	2	4	14
+Portland Trail Blazers	Reserves	Scoot Henderson	32:55	9	15	4	7	4	4	0	3	3	2	1	0	3	4	26
+Portland Trail Blazers	Reserves	Jrue Holiday	26:32	4	12	2	5	2	2	2	3	5	3	0	0	4	1	12
+Portland Trail Blazers	Reserves	Micah Potter	15:30	1	5	0	1	1	1	2	3	5	3	0	1	1	2	3
+Portland Trail Blazers	Reserves	Chris Youngblood	7:34	0	2	0	2	0	0	1	1	2	0	0	0	1	1	0
+Portland Trail Blazers	Reserves	Jayson Kent	6:13	1	1	1	1	0	0	0	2	2	0	0	0	0	0	3
+Portland Trail Blazers	Reserves	Branden Carlson	Did Not Play
+Portland Trail Blazers	Reserves	Damian Lillard	Did Not Dress
+Portland Trail Blazers	Reserves	Yang Hansen	Did Not Dress
+Portland Trail Blazers	Reserves	John Tonje	Did Not Dress
+Portland Trail Blazers	Reserves	Vít Krejčí	Did Not Dress
+Portland Trail Blazers	Reserves	Shaedon Sharpe	Did Not Dress
+Portland Trail Blazers	Reserves	Robert Williams III	Did Not Dress
+Portland Trail Blazers	Totals	Team Totals	240	40	90	16	42	22	25	19	33	52	26	6	5	21	24	118
+```

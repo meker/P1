@@ -1,0 +1,41 @@
+Final: Cleveland Cavaliers 116, Chicago Bulls 104
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Cleveland Cavaliers	Starters	Donovan Mitchell	36:25	9	21	2	6	2	2	1	5	6	4	3	1	2	4	22
+Cleveland Cavaliers	Starters	Jarrett Allen	31:48	7	9	0	0	8	12	4	8	12	1	0	2	0	2	22
+Cleveland Cavaliers	Starters	James Harden	31:48	5	10	4	7	5	7	0	5	5	9	1	0	5	1	19
+Cleveland Cavaliers	Starters	Peyton Watson	28:09	7	15	1	6	3	3	1	3	4	2	1	2	0	1	18
+Cleveland Cavaliers	Starters	Jaylon Tyson	27:36	1	10	0	5	2	2	2	3	5	3	0	1	0	4	4
+Cleveland Cavaliers	Reserves	Sam Merrill	22:44	5	9	2	4	2	2	2	1	3	2	4	0	1	2	14
+Cleveland Cavaliers	Reserves	Tyrese Proctor	20:52	1	5	0	1	0	0	0	1	1	2	0	0	2	0	2
+Cleveland Cavaliers	Reserves	Meleek Thomas	16:20	2	6	1	2	0	0	1	1	2	0	1	1	1	2	5
+Cleveland Cavaliers	Reserves	Thomas Bryant	16:12	2	6	1	4	2	2	2	4	6	0	0	1	0	2	7
+Cleveland Cavaliers	Reserves	Craig Porter Jr.	2:42	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0
+Cleveland Cavaliers	Reserves	Zack Austin	2:42	1	2	1	2	0	0	0	0	0	0	0	0	0	1	3
+Cleveland Cavaliers	Reserves	Khalifa Diop	2:42	0	1	0	0	0	0	1	0	1	0	0	0	1	2	0
+Cleveland Cavaliers	Reserves	Mario Hezonja	Did Not Play
+Cleveland Cavaliers	Reserves	Ernest Udeh Jr.	Did Not Dress
+Cleveland Cavaliers	Reserves	Evan Mobley	Did Not Dress
+Cleveland Cavaliers	Reserves	Nae'Qwan Tomlin	Did Not Dress
+Cleveland Cavaliers	Reserves	Norchad Omier	Did Not Dress
+Cleveland Cavaliers	Totals	Team Totals	240	40	94	12	37	24	30	14	32	46	24	10	8	12	21	116
+Chicago Bulls	Starters	Buddy Hield	30:06	5	7	5	6	2	3	2	6	8	1	1	0	2	3	17
+Chicago Bulls	Starters	Matas Buzelis	29:41	4	15	1	5	7	7	1	3	4	3	0	2	1	2	16
+Chicago Bulls	Starters	Josh Giddey	26:26	5	10	2	5	0	0	1	6	7	5	0	2	4	3	12
+Chicago Bulls	Starters	Jalen Smith	25:40	5	9	2	5	1	2	5	5	10	4	1	1	4	3	13
+Chicago Bulls	Starters	Isaac Okoro	18:07	2	5	1	3	0	0	0	0	0	3	1	0	1	1	5
+Chicago Bulls	Reserves	Noa Essengue	24:43	4	8	1	4	0	0	0	4	4	0	2	1	2	3	9
+Chicago Bulls	Reserves	Jordan Hawkins	20:43	0	6	0	5	0	0	1	0	1	2	0	0	1	1	0
+Chicago Bulls	Reserves	Tre Jones	18:54	5	11	0	4	3	4	1	3	4	1	1	0	0	1	13
+Chicago Bulls	Reserves	Nic Claxton	16:32	0	4	0	0	4	6	1	4	5	0	0	0	2	2	4
+Chicago Bulls	Reserves	Patrick Williams	13:40	2	4	2	3	0	0	1	0	1	0	1	0	3	3	6
+Chicago Bulls	Reserves	Leonard Miller	8:50	1	4	1	2	1	2	1	3	4	2	0	0	0	1	4
+Chicago Bulls	Reserves	Dailyn Swain	3:19	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+Chicago Bulls	Reserves	Zach Collins	3:19	1	2	1	1	2	2	1	0	1	1	0	0	0	1	5
+Chicago Bulls	Reserves	Norman Powell	Did Not Dress
+Chicago Bulls	Reserves	Caleb Wilson	Did Not Dress
+Chicago Bulls	Reserves	Tobe Awaka	Did Not Dress
+Chicago Bulls	Reserves	Jaylin Sellers	Did Not Dress
+Chicago Bulls	Totals	Team Totals	240	34	85	16	43	20	26	15	34	49	23	7	6	20	24	104
+```

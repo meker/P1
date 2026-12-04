@@ -1,3 +1,3 @@
-Washington Wizards||Miami Heat|||not final
-Cleveland Cavaliers||Chicago Bulls|||not final
-Utah Jazz||Portland Trail Blazers|||not final
+Washington Wizards|121|Miami Heat|125|https://www.basketball-reference.com/boxscores/202612030MIA.html|final
+Cleveland Cavaliers|116|Chicago Bulls|104|https://www.basketball-reference.com/boxscores/202612030CHI.html|final
+Utah Jazz|109|Portland Trail Blazers|118|https://www.basketball-reference.com/boxscores/202612030POR.html|final
