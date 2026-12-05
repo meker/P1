@@ -1,2 +1,2 @@
-Philadelphia 76ers||Atlanta Hawks|||not final
-San Antonio Spurs||Dallas Mavericks|||not final
+Philadelphia 76ers|98|Atlanta Hawks|107|https://www.basketball-reference.com/boxscores/202612040ATL.html|final
+San Antonio Spurs|129|Dallas Mavericks|122|https://www.basketball-reference.com/boxscores/202612040DAL.html|final
