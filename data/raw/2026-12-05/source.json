@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-05",
+ "updated_at": "2026-12-05T17:44:40Z",
+ "games": 2,
+ "final": 0,
+ "pending": 2,
+ "problems": 0,
+ "sources": [],
+ "list": [
+  {
+   "boxid": "202612050DET",
+   "away": "BOS",
+   "home": "DET",
+   "status": "not started",
+   "status_text": "7:30 pm ET",
+   "source": null,
+   "away_score": null,
+   "home_score": null,
+   "final_at": null,
+   "nba_game_id": "0022601201",
+   "espn_event_id": null,
+   "url": null,
+   "problems": []
+  },
+  {
+   "boxid": "202612050POR",
+   "away": "MEM",
+   "home": "POR",
+   "status": "not started",
+   "status_text": "10:00 pm ET",
+   "source": null,
+   "away_score": null,
+   "home_score": null,
+   "final_at": null,
+   "nba_game_id": "0022601204",
+   "espn_event_id": null,
+   "url": null,
+   "problems": []
+  }
+ ]
+}
