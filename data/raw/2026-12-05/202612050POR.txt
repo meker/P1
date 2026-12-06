@@ -1,0 +1,43 @@
+Final: Memphis Grizzlies 102, Portland Trail Blazers 88
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Memphis Grizzlies	Starters	Cedric Coward	28:05	4	9	1	2	0	0	1	7	8	2	1	0	4	2	9
+Memphis Grizzlies	Starters	Kris Murray	27:18	4	9	1	5	0	0	3	4	7	4	1	1	1	1	9
+Memphis Grizzlies	Starters	Ty Jerome	26:48	7	17	1	5	0	0	0	3	3	3	0	0	0	1	15
+Memphis Grizzlies	Starters	Jaylen Wells	25:33	3	5	2	3	1	2	2	4	6	1	0	0	0	2	9
+Memphis Grizzlies	Starters	Zach Edey	22:11	3	8	0	0	3	4	2	5	7	1	0	0	0	4	9
+Memphis Grizzlies	Reserves	Cam Spencer	31:37	8	16	5	8	3	3	1	4	5	7	0	0	2	2	24
+Memphis Grizzlies	Reserves	Jahmai Mashack	23:09	0	2	0	1	0	0	0	4	4	0	1	1	0	2	0
+Memphis Grizzlies	Reserves	Isaiah Stewart	20:33	5	12	0	3	3	4	2	5	7	2	0	3	0	2	13
+Memphis Grizzlies	Reserves	Taylor Hendricks	17:36	2	4	1	2	3	3	0	5	5	0	2	0	1	1	8
+Memphis Grizzlies	Reserves	Javon Small	7:38	3	3	0	0	0	0	0	3	3	1	0	0	0	0	6
+Memphis Grizzlies	Reserves	Olivier-Maxence Prosper	6:04	0	1	0	1	0	0	0	2	2	0	0	0	1	2	0
+Memphis Grizzlies	Reserves	Quinten Post	1:44	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0
+Memphis Grizzlies	Reserves	Lawson Lovering	1:44	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0
+Memphis Grizzlies	Reserves	Jerami Grant	Did Not Dress
+Memphis Grizzlies	Reserves	Scotty Pippen Jr.	Did Not Dress
+Memphis Grizzlies	Reserves	GG Jackson	Did Not Dress
+Memphis Grizzlies	Reserves	Cameron Boozer	Did Not Dress
+Memphis Grizzlies	Reserves	Karim López	Did Not Dress
+Memphis Grizzlies	Reserves	Richie Saunders	Did Not Dress
+Memphis Grizzlies	Totals	Team Totals	240	39	86	11	30	13	16	11	48	59	21	5	5	9	19	102
+Portland Trail Blazers	Starters	Deni Avdija	39:27	9	20	4	7	1	6	2	7	9	5	1	0	2	0	23
+Portland Trail Blazers	Starters	Toumani Camara	37:10	2	10	1	6	0	2	3	3	6	3	0	0	2	1	5
+Portland Trail Blazers	Starters	Ja Morant	33:11	10	21	4	8	2	3	0	3	3	1	1	0	0	1	26
+Portland Trail Blazers	Starters	Donovan Clingan	28:13	5	8	2	4	0	0	3	3	6	2	1	1	0	2	12
+Portland Trail Blazers	Starters	Sidy Cissoko	20:37	1	8	0	5	0	0	2	2	4	3	0	0	2	1	2
+Portland Trail Blazers	Reserves	Scoot Henderson	34:12	5	12	3	7	2	3	0	3	3	3	0	0	3	4	15
+Portland Trail Blazers	Reserves	Robert Williams III	17:18	0	5	0	1	0	0	3	7	10	1	0	1	0	1	0
+Portland Trail Blazers	Reserves	Micah Potter	10:12	0	3	0	3	0	0	0	2	2	1	1	0	0	1	0
+Portland Trail Blazers	Reserves	Chris Youngblood	7:37	2	4	1	3	0	0	0	0	0	0	0	0	0	3	5
+Portland Trail Blazers	Reserves	Jayson Kent	7:05	0	2	0	2	0	0	0	0	0	0	0	0	0	0	0
+Portland Trail Blazers	Reserves	John Tonje	2:29	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Portland Trail Blazers	Reserves	Branden Carlson	2:29	0	1	0	1	0	0	0	1	1	0	0	0	0	0	0
+Portland Trail Blazers	Reserves	Yang Hansen	Did Not Dress
+Portland Trail Blazers	Reserves	Shaedon Sharpe	Did Not Dress
+Portland Trail Blazers	Reserves	Vít Krejčí	Did Not Dress
+Portland Trail Blazers	Reserves	Jrue Holiday	Did Not Dress
+Portland Trail Blazers	Reserves	Damian Lillard	Did Not Dress
+Portland Trail Blazers	Totals	Team Totals	240	34	94	15	47	5	14	13	31	44	19	4	2	9	14	88
+```

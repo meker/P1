@@ -1,2 +1,2 @@
-Boston Celtics||Detroit Pistons|||not final
-Memphis Grizzlies||Portland Trail Blazers|||not final
+Boston Celtics|117|Detroit Pistons|103|https://www.basketball-reference.com/boxscores/202612050DET.html|final
+Memphis Grizzlies|102|Portland Trail Blazers|88|https://www.basketball-reference.com/boxscores/202612050POR.html|final
