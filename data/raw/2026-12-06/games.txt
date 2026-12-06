@@ -1,0 +1,7 @@
+Phoenix Suns||Houston Rockets|||not final
+Milwaukee Bucks||Utah Jazz|||not final
+Orlando Magic||Cleveland Cavaliers|||not final
+Washington Wizards||New York Knicks|||not final
+Los Angeles Lakers||Oklahoma City Thunder|||not final
+Los Angeles Clippers||Minnesota Timberwolves|||not final
+Sacramento Kings||Denver Nuggets|||not final
