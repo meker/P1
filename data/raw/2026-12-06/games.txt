@@ -1,7 +1,7 @@
-Phoenix Suns||Houston Rockets|||not final
-Milwaukee Bucks||Utah Jazz|||not final
-Orlando Magic||Cleveland Cavaliers|||not final
-Washington Wizards||New York Knicks|||not final
-Los Angeles Lakers||Oklahoma City Thunder|||not final
-Los Angeles Clippers||Minnesota Timberwolves|||not final
-Sacramento Kings||Denver Nuggets|||not final
+Phoenix Suns|110|Houston Rockets|121|https://www.basketball-reference.com/boxscores/202612060HOU.html|final
+Milwaukee Bucks|109|Utah Jazz|136|https://www.basketball-reference.com/boxscores/202612060UTA.html|final
+Orlando Magic|118|Cleveland Cavaliers|105|https://www.basketball-reference.com/boxscores/202612060CLE.html|final
+Washington Wizards|115|New York Knicks|112|https://www.basketball-reference.com/boxscores/202612060NYK.html|final
+Los Angeles Lakers|117|Oklahoma City Thunder|113|https://www.basketball-reference.com/boxscores/202612060OKC.html|final
+Los Angeles Clippers|104|Minnesota Timberwolves|105|https://www.basketball-reference.com/boxscores/202612060MIN.html|final
+Sacramento Kings|102|Denver Nuggets|115|https://www.basketball-reference.com/boxscores/202612060DEN.html|final

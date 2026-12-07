@@ -1,0 +1,43 @@
+Final: Los Angeles Lakers 117, Oklahoma City Thunder 113
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Los Angeles Lakers	Starters	Austin Reaves	39:04	9	18	2	8	6	6	0	5	5	6	2	0	1	2	26
+Los Angeles Lakers	Starters	Luka Dončić	37:26	8	22	3	10	8	10	1	9	10	8	1	0	3	0	27
+Los Angeles Lakers	Starters	Walker Kessler	33:13	3	5	0	0	0	0	5	6	11	6	1	2	3	2	6
+Los Angeles Lakers	Starters	Matisse Thybulle	24:35	1	3	1	3	0	0	2	1	3	2	1	0	2	1	3
+Los Angeles Lakers	Starters	Jake LaRavia	20:37	4	9	2	6	1	2	0	2	2	1	0	0	0	2	11
+Los Angeles Lakers	Reserves	Ziaire Williams	26:27	6	9	5	7	0	0	1	2	3	2	0	1	0	4	17
+Los Angeles Lakers	Reserves	Quentin Grimes	20:34	5	7	2	4	2	2	0	1	1	2	0	0	1	1	14
+Los Angeles Lakers	Reserves	Sandro Mamukelashvili	14:20	2	5	1	3	1	2	1	5	6	0	0	1	1	0	6
+Los Angeles Lakers	Reserves	Collin Sexton	11:04	3	6	1	3	0	0	0	1	1	0	1	0	2	1	7
+Los Angeles Lakers	Reserves	Jarred Vanderbilt	9:04	0	0	0	0	0	0	0	0	0	1	1	0	0	3	0
+Los Angeles Lakers	Reserves	Adou Thiero	3:36	0	0	0	0	0	0	0	1	1	0	1	1	1	0	0
+Los Angeles Lakers	Reserves	Carson Cooper	Did Not Play
+Los Angeles Lakers	Reserves	Jaden Hardy	Did Not Play
+Los Angeles Lakers	Reserves	Bronny James	Did Not Play
+Los Angeles Lakers	Reserves	Kevon Looney	Did Not Play
+Los Angeles Lakers	Reserves	Arthur Kaluma	Did Not Dress
+Los Angeles Lakers	Reserves	Chris Mañon	Did Not Dress
+Los Angeles Lakers	Reserves	Cameron Carr	Did Not Dress
+Los Angeles Lakers	Totals	Team Totals	240	41	84	17	44	18	22	10	33	43	28	8	5	14	16	117
+Oklahoma City Thunder	Starters	Shai Gilgeous-Alexander	37:51	9	21	1	4	4	5	1	4	5	13	0	1	1	6	23
+Oklahoma City Thunder	Starters	Ajay Mitchell	36:01	6	13	1	1	4	4	1	1	2	6	3	0	0	2	17
+Oklahoma City Thunder	Starters	Jared McCain	32:42	6	12	4	7	5	5	0	3	3	3	2	0	0	1	21
+Oklahoma City Thunder	Starters	Isaiah Hartenstein	30:00	4	7	0	1	0	0	4	9	13	0	1	1	3	4	8
+Oklahoma City Thunder	Starters	Alex Caruso	29:49	4	7	1	3	0	0	0	2	2	5	1	0	5	4	9
+Oklahoma City Thunder	Reserves	Kenrich Williams	27:09	3	9	3	6	0	0	1	5	6	1	1	0	2	2	9
+Oklahoma City Thunder	Reserves	Aday Mara	26:06	6	13	0	0	2	4	8	6	14	1	1	0	2	1	14
+Oklahoma City Thunder	Reserves	Micah Peavy	10:23	0	4	0	3	0	0	0	2	2	1	2	1	1	0	0
+Oklahoma City Thunder	Reserves	Bennett Stirtz	9:59	4	8	4	7	0	0	0	1	1	0	0	0	2	0	12
+Oklahoma City Thunder	Reserves	Brooks Barnhizer	Did Not Play
+Oklahoma City Thunder	Reserves	Nique Clifford	Did Not Play
+Oklahoma City Thunder	Reserves	Josh Dix	Did Not Dress
+Oklahoma City Thunder	Reserves	Nikola Topić	Did Not Dress
+Oklahoma City Thunder	Reserves	Thomas Sorber	Did Not Dress
+Oklahoma City Thunder	Reserves	Chet Holmgren	Did Not Dress
+Oklahoma City Thunder	Reserves	Jalen Williams	Did Not Dress
+Oklahoma City Thunder	Reserves	Jaylin Williams	Did Not Dress
+Oklahoma City Thunder	Reserves	Cason Wallace	Did Not Dress
+Oklahoma City Thunder	Totals	Team Totals	240	42	94	14	32	15	18	15	33	48	30	11	3	16	20	113
+```

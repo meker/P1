@@ -1,0 +1,42 @@
+Final: Orlando Magic 118, Cleveland Cavaliers 105
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Orlando Magic	Starters	Franz Wagner	37:22	14	21	2	4	7	8	0	7	7	7	1	1	4	3	37
+Orlando Magic	Starters	Desmond Bane	34:33	6	16	3	9	5	5	1	2	3	3	1	1	1	2	20
+Orlando Magic	Starters	Goga Bitadze	28:53	3	5	0	0	2	4	5	4	9	1	0	3	1	3	8
+Orlando Magic	Starters	Jalen Suggs	27:22	5	9	1	3	2	2	0	5	5	1	2	1	1	5	13
+Orlando Magic	Starters	Wendell Carter Jr.	27:08	4	8	1	3	4	5	3	4	7	2	0	1	0	1	13
+Orlando Magic	Reserves	Anthony Black	29:57	1	4	0	1	6	6	1	7	8	3	3	1	1	4	8
+Orlando Magic	Reserves	Tristan da Silva	29:32	5	10	4	8	0	0	2	1	3	1	0	0	1	3	14
+Orlando Magic	Reserves	Kevin Porter Jr.	14:01	2	4	0	1	1	2	0	4	4	2	0	0	1	1	5
+Orlando Magic	Reserves	Nikola Vučević	7:39	0	3	0	1	0	0	1	1	2	0	0	1	1	1	0
+Orlando Magic	Reserves	Jevon Carter	1:11	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Orlando Magic	Reserves	Jamal Cain	1:11	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+Orlando Magic	Reserves	Jase Richardson	1:11	0	0	0	0	0	0	0	0	0	0	1	0	1	0	0
+Orlando Magic	Reserves	Izaiyah Nelson	Did Not Dress
+Orlando Magic	Reserves	Noah Penda	Did Not Dress
+Orlando Magic	Reserves	Colin Castleton	Did Not Dress
+Orlando Magic	Reserves	Paolo Banchero	Did Not Dress
+Orlando Magic	Reserves	Alex Morales	Did Not Dress
+Orlando Magic	Reserves	Jonathan Isaac	Did Not Dress
+Orlando Magic	Totals	Team Totals	240	40	80	11	30	27	32	13	35	48	20	8	9	12	24	118
+Cleveland Cavaliers	Starters	Donovan Mitchell	36:33	10	20	4	10	7	8	1	4	5	8	0	0	2	3	31
+Cleveland Cavaliers	Starters	James Harden	34:49	4	17	4	11	0	0	2	3	5	5	0	0	1	0	12
+Cleveland Cavaliers	Starters	Jarrett Allen	31:54	6	10	0	0	2	2	4	5	9	4	1	3	2	4	14
+Cleveland Cavaliers	Starters	Peyton Watson	31:26	7	13	4	7	0	2	0	4	4	0	4	0	1	3	18
+Cleveland Cavaliers	Starters	Jaylon Tyson	24:11	1	4	1	3	0	0	1	0	1	0	1	0	5	3	3
+Cleveland Cavaliers	Reserves	Sam Merrill	26:27	2	5	1	4	0	0	0	0	0	5	0	1	0	5	5
+Cleveland Cavaliers	Reserves	Tyrese Proctor	20:28	3	7	1	4	1	1	0	2	2	1	0	0	1	1	8
+Cleveland Cavaliers	Reserves	Thomas Bryant	16:06	2	4	1	3	1	2	0	3	3	0	0	1	2	1	6
+Cleveland Cavaliers	Reserves	Mario Hezonja	10:37	3	7	0	3	1	1	1	1	2	0	0	0	0	2	7
+Cleveland Cavaliers	Reserves	Zack Austin	4:00	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0
+Cleveland Cavaliers	Reserves	Khalifa Diop	1:11	0	0	0	0	1	2	0	0	0	0	0	0	0	0	1
+Cleveland Cavaliers	Reserves	Craig Porter Jr.	1:11	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Cleveland Cavaliers	Reserves	Ernest Udeh Jr.	1:07	0	0	0	0	0	0	0	1	1	0	1	0	1	0	0
+Cleveland Cavaliers	Reserves	Evan Mobley	Did Not Dress
+Cleveland Cavaliers	Reserves	Nae'Qwan Tomlin	Did Not Dress
+Cleveland Cavaliers	Reserves	Norchad Omier	Did Not Dress
+Cleveland Cavaliers	Reserves	Meleek Thomas	Did Not Dress
+Cleveland Cavaliers	Totals	Team Totals	240	38	87	16	45	13	18	9	23	32	24	7	5	15	23	105
+```
