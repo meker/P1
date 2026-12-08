@@ -1,0 +1,41 @@
+Final: Miami Heat 110, Indiana Pacers 138
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Miami Heat	Starters	Davion Mitchell	34:05	3	11	1	3	4	6	1	1	2	8	0	0	4	2	11
+Miami Heat	Starters	Bam Adebayo	34:00	7	14	1	1	5	5	0	1	1	1	2	1	2	3	20
+Miami Heat	Starters	Pelle Larsson	29:03	4	9	0	3	6	6	5	1	6	2	2	0	1	0	14
+Miami Heat	Starters	Klay Thompson	18:30	3	8	0	4	0	0	1	0	1	4	0	1	1	1	6
+Miami Heat	Starters	Bobby Portis Jr.	16:48	4	8	1	2	2	2	1	5	6	0	0	1	0	1	11
+Miami Heat	Reserves	Nikola Jović	26:58	5	10	2	6	0	1	1	4	5	9	0	0	0	4	12
+Miami Heat	Reserves	Andrew Wiggins	21:20	3	9	2	5	2	2	2	3	5	2	1	0	0	2	10
+Miami Heat	Reserves	Ryan Conwell	19:46	2	4	2	4	2	2	1	2	3	1	1	0	2	3	8
+Miami Heat	Reserves	Simone Fontecchio	16:54	4	5	2	3	0	0	1	2	3	1	0	0	1	2	10
+Miami Heat	Reserves	Myron Gardner	15:07	3	9	0	4	0	0	2	2	4	0	0	1	1	2	6
+Miami Heat	Reserves	Nick Richards	4:13	1	2	0	0	0	0	0	2	2	0	1	1	2	1	2
+Miami Heat	Reserves	Dru Smith	3:16	0	0	0	0	0	0	0	0	0	0	0	0	1	1	0
+Miami Heat	Reserves	Giannis Antetokounmpo	Did Not Dress
+Miami Heat	Reserves	Vladislav Goldin	Did Not Play
+Miami Heat	Reserves	Tim Hardaway Jr.	Did Not Play
+Miami Heat	Reserves	Keshad Johnson	Did Not Dress
+Miami Heat	Reserves	Tre Donaldson	Did Not Dress
+Miami Heat	Totals	Team Totals	240	39	89	11	35	21	24	15	23	38	28	7	5	15	22	110
+Indiana Pacers	Starters	Aaron Nesmith	30:09	6	9	2	4	3	3	0	2	2	4	0	0	1	3	17
+Indiana Pacers	Starters	Andrew Nembhard	27:22	2	4	1	3	0	0	1	1	2	6	2	0	1	3	5
+Indiana Pacers	Starters	Pascal Siakam	25:29	7	12	3	6	5	6	1	0	1	4	0	0	1	2	22
+Indiana Pacers	Starters	Ivica Zubac	24:13	5	5	0	0	6	6	5	7	12	4	0	1	2	3	16
+Indiana Pacers	Starters	Tyrese Haliburton	21:17	11	15	6	8	5	5	0	3	3	4	1	1	2	1	33
+Indiana Pacers	Reserves	Kelly Oubre Jr.	31:32	6	12	4	8	0	1	1	4	5	1	0	0	1	3	16
+Indiana Pacers	Reserves	Obi Toppin	23:43	4	8	2	5	3	4	1	5	6	1	1	1	2	1	13
+Indiana Pacers	Reserves	Larry Nance Jr.	19:20	3	4	1	2	0	0	0	4	4	1	0	0	1	1	7
+Indiana Pacers	Reserves	T.J. McConnell	17:25	2	7	1	1	0	0	0	1	1	6	1	0	1	2	5
+Indiana Pacers	Reserves	Jarace Walker	7:50	0	3	0	0	1	4	0	3	3	0	2	0	2	1	1
+Indiana Pacers	Reserves	Jalen Slawson	4:13	1	1	0	0	1	2	0	1	1	0	0	1	1	0	3
+Indiana Pacers	Reserves	Braden Smith	4:13	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+Indiana Pacers	Reserves	Jay Huff	3:16	0	0	0	0	0	0	1	1	2	1	0	0	0	0	0
+Indiana Pacers	Reserves	Quenton Jackson	Did Not Dress
+Indiana Pacers	Reserves	Kobe Brown	Did Not Dress
+Indiana Pacers	Reserves	Ben Sheppard	Did Not Dress
+Indiana Pacers	Reserves	Johnny Furphy	Did Not Dress
+Indiana Pacers	Totals	Team Totals	240	47	80	20	37	24	31	10	32	42	32	7	4	16	20	138
+```

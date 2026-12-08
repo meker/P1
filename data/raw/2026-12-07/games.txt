@@ -1,4 +1,4 @@
-Miami Heat||Indiana Pacers|||not final
-Charlotte Hornets||Toronto Raptors|||not final
-Brooklyn Nets||Chicago Bulls|||not final
-Golden State Warriors||New Orleans Pelicans|||not final
+Miami Heat|110|Indiana Pacers|138|https://www.basketball-reference.com/boxscores/202612070IND.html|final
+Charlotte Hornets|111|Toronto Raptors|117|https://www.basketball-reference.com/boxscores/202612070TOR.html|final
+Brooklyn Nets|118|Chicago Bulls|91|https://www.basketball-reference.com/boxscores/202612070CHI.html|final
+Golden State Warriors|120|New Orleans Pelicans|119|https://www.basketball-reference.com/boxscores/202612070NOP.html|final
