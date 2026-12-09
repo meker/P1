@@ -1,0 +1,50 @@
+Final: San Antonio Spurs 109, Memphis Grizzlies 91
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+San Antonio Spurs	Starters	Devin Vassell	34:38	6	11	3	8	1	1	1	2	3	5	3	3	3	3	16
+San Antonio Spurs	Starters	Victor Wembanyama	34:31	11	24	4	9	9	11	4	10	14	1	0	3	4	3	35
+San Antonio Spurs	Starters	De'Aaron Fox	32:16	4	8	2	2	3	4	1	3	4	7	0	0	2	1	13
+San Antonio Spurs	Starters	Stephon Castle	31:54	4	12	2	6	10	11	0	4	4	4	1	1	0	2	20
+San Antonio Spurs	Starters	Dylan Harper	7:36	2	3	0	1	1	1	1	0	1	0	1	0	0	0	5
+San Antonio Spurs	Reserves	Julian Champagnie	31:51	2	10	2	9	0	0	1	6	7	2	0	0	0	2	6
+San Antonio Spurs	Reserves	Carter Bryant	16:32	0	1	0	1	0	0	1	1	2	1	0	1	0	1	0
+San Antonio Spurs	Reserves	Keldon Johnson	16:03	2	8	0	2	2	2	0	2	2	1	1	0	0	3	6
+San Antonio Spurs	Reserves	Harrison Barnes	11:17	0	3	0	3	0	2	0	2	2	3	0	0	0	0	0
+San Antonio Spurs	Reserves	Tarris Reed Jr.	11:15	0	3	0	0	0	0	2	4	6	0	0	0	2	4	0
+San Antonio Spurs	Reserves	Jordan McLaughlin	10:40	3	3	2	2	0	0	1	0	1	0	1	0	0	0	8
+San Antonio Spurs	Reserves	David Jones Garcia	1:27	0	1	0	0	0	0	1	1	2	0	0	0	1	0	0
+San Antonio Spurs	Reserves	Tobias Harris	Did Not Dress
+San Antonio Spurs	Reserves	Luke Kornet	Did Not Dress
+San Antonio Spurs	Reserves	Jayden Quaintance	Did Not Dress
+San Antonio Spurs	Reserves	Maliq Brown	Did Not Dress
+San Antonio Spurs	Reserves	Luke Kornet	Did Not Dress
+San Antonio Spurs	Reserves	Jayden Quaintance	Did Not Dress
+San Antonio Spurs	Reserves	Ja'Kobi Gillespie	Did Not Dress
+San Antonio Spurs	Reserves	Tobias Harris	Did Not Dress
+San Antonio Spurs	Totals	Team Totals	240	34	87	15	43	26	32	13	35	48	24	7	8	12	19	109
+Memphis Grizzlies	Starters	Cam Spencer	37:17	5	13	1	3	4	4	1	5	6	6	2	0	1	2	15
+Memphis Grizzlies	Starters	Cedric Coward	33:38	7	17	3	10	0	0	2	6	8	4	1	1	3	5	17
+Memphis Grizzlies	Starters	Jaylen Wells	25:56	3	13	1	8	0	0	1	3	4	1	0	0	2	0	7
+Memphis Grizzlies	Starters	Kris Murray	23:01	2	4	1	3	0	0	1	0	1	1	0	0	1	2	5
+Memphis Grizzlies	Starters	Zach Edey	18:49	2	6	0	0	1	2	6	5	11	1	1	0	2	6	5
+Memphis Grizzlies	Reserves	Taylor Hendricks	28:19	4	10	0	5	2	2	2	5	7	2	0	0	1	3	10
+Memphis Grizzlies	Reserves	Isaiah Stewart	19:50	3	6	0	0	2	4	0	6	6	0	0	2	2	4	8
+Memphis Grizzlies	Reserves	Scotty Pippen Jr.	18:30	4	9	2	3	1	1	1	0	1	1	0	0	1	3	11
+Memphis Grizzlies	Reserves	Olivier-Maxence Prosper	11:53	3	7	1	4	1	2	0	1	1	0	0	0	0	1	8
+Memphis Grizzlies	Reserves	Jahmai Mashack	10:51	0	1	0	0	0	0	0	2	2	2	0	0	0	1	0
+Memphis Grizzlies	Reserves	Javon Small	10:38	1	5	1	4	2	2	1	2	3	3	0	0	1	0	5
+Memphis Grizzlies	Reserves	Quinten Post	1:18	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0
+Memphis Grizzlies	Reserves	Cameron Boozer	Did Not Dress
+Memphis Grizzlies	Reserves	Jerami Grant	Did Not Dress
+Memphis Grizzlies	Reserves	GG Jackson	Did Not Dress
+Memphis Grizzlies	Reserves	Ty Jerome	Did Not Dress
+Memphis Grizzlies	Reserves	Richie Saunders	Did Not Dress
+Memphis Grizzlies	Reserves	Ty Jerome	Did Not Dress
+Memphis Grizzlies	Reserves	GG Jackson	Did Not Dress
+Memphis Grizzlies	Reserves	Cameron Boozer	Did Not Dress
+Memphis Grizzlies	Reserves	Karim López	Did Not Dress
+Memphis Grizzlies	Reserves	Jerami Grant	Did Not Dress
+Memphis Grizzlies	Reserves	Richie Saunders	Did Not Dress
+Memphis Grizzlies	Totals	Team Totals	240	34	91	10	40	13	17	15	36	51	21	4	3	15	27	91
+```

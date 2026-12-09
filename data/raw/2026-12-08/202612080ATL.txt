@@ -1,0 +1,42 @@
+Final: Boston Celtics 111, Atlanta Hawks 97
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Boston Celtics	Starters	Jayson Tatum	36:49	10	17	7	11	6	7	1	9	10	3	2	0	4	2	33
+Boston Celtics	Starters	Paul George	33:58	3	15	1	8	2	2	0	5	5	3	3	0	2	5	9
+Boston Celtics	Starters	Derrick White	32:13	5	12	2	7	4	6	0	1	1	5	1	1	0	3	16
+Boston Celtics	Starters	Neemias Queta	26:35	3	3	1	1	1	2	1	5	6	3	0	1	2	2	8
+Boston Celtics	Starters	Jordan Walsh	12:56	1	3	0	1	0	0	0	0	0	0	1	0	0	2	2
+Boston Celtics	Reserves	Payton Pritchard	32:45	9	19	2	6	0	0	1	1	2	5	1	0	2	2	20
+Boston Celtics	Reserves	Mitchell Robinson	21:25	2	3	0	0	3	4	4	11	15	0	1	1	1	2	7
+Boston Celtics	Reserves	Baylor Scheierman	19:00	1	2	0	0	0	0	0	2	2	2	1	0	1	1	2
+Boston Celtics	Reserves	Sam Hauser	12:48	1	5	1	5	0	0	0	2	2	1	2	0	0	1	3
+Boston Celtics	Reserves	Hugo González	11:31	3	3	2	2	3	4	0	1	1	0	0	1	0	2	11
+Boston Celtics	Reserves	Chris Cenac Jr.	Did Not Play
+Boston Celtics	Reserves	Mike Conley	Did Not Play
+Boston Celtics	Reserves	Luka Garza	Did Not Play
+Boston Celtics	Reserves	Ron Harper Jr.	Did Not Play
+Boston Celtics	Reserves	Dillon Mitchell	Did Not Dress
+Boston Celtics	Reserves	Devin Carter	Did Not Dress
+Boston Celtics	Reserves	Amari Williams	Did Not Dress
+Boston Celtics	Totals	Team Totals	240	38	82	16	41	19	25	7	37	44	22	12	4	12	22	111
+Atlanta Hawks	Starters	Jalen Johnson	37:26	5	14	1	5	3	3	3	4	7	4	0	0	5	0	14
+Atlanta Hawks	Starters	Onyeka Okongwu	37:19	7	15	5	12	0	0	4	10	14	8	0	0	4	2	19
+Atlanta Hawks	Starters	Dyson Daniels	36:10	4	10	0	2	3	3	3	7	10	4	2	0	4	4	11
+Atlanta Hawks	Starters	Nickeil Alexander-Walker	35:32	5	16	1	7	9	10	0	6	6	4	0	1	2	1	20
+Atlanta Hawks	Starters	Kingston Flemings	24:49	1	5	1	4	2	2	0	0	0	3	1	0	2	2	5
+Atlanta Hawks	Reserves	Aaron Wiggins	34:29	6	18	4	12	0	0	0	0	0	2	1	0	0	3	16
+Atlanta Hawks	Reserves	Corey Kispert	23:34	4	8	1	4	2	2	3	5	8	0	0	0	0	5	11
+Atlanta Hawks	Reserves	Zuby Ejiofor	10:41	0	2	0	1	1	2	1	0	1	0	0	0	0	2	1
+Atlanta Hawks	Reserves	RayJ Dennis	Did Not Play
+Atlanta Hawks	Reserves	Dorian Finney-Smith	Did Not Play
+Atlanta Hawks	Reserves	Jock Landale	Did Not Play
+Atlanta Hawks	Reserves	Jalen Wilson	Did Not Play
+Atlanta Hawks	Reserves	Henri Veesaar	Did Not Dress
+Atlanta Hawks	Reserves	Rafael Castro	Did Not Dress
+Atlanta Hawks	Reserves	Asa Newell	Did Not Dress
+Atlanta Hawks	Reserves	CJ McCollum	Did Not Dress
+Atlanta Hawks	Reserves	Luguentz Dort	Did Not Dress
+Atlanta Hawks	Reserves	Mouhamed Gueye	Did Not Dress
+Atlanta Hawks	Totals	Team Totals	240	32	88	13	47	20	22	14	32	46	25	4	1	17	19	97
+```

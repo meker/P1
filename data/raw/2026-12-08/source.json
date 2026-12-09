@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-08",
+ "updated_at": "2026-12-09T05:45:49Z",
+ "games": 2,
+ "final": 2,
+ "pending": 0,
+ "problems": 0,
+ "sources": [
+  "nba"
+ ],
+ "list": [
+  {
+   "boxid": "202612080ATL",
+   "away": "BOS",
+   "home": "ATL",
+   "status": "final",
+   "status_text": "Final",
+   "source": "nba",
+   "away_score": 111,
+   "home_score": 97,
+   "final_at": "2026-12-09T05:45:48Z",
+   "nba_game_id": "0022601229",
+   "espn_event_id": null,
+   "url": "https://www.nba.com/game/0022601229/box-score",
+   "problems": []
+  },
+  {
+   "boxid": "202612080MEM",
+   "away": "SAS",
+   "home": "MEM",
+   "status": "final",
+   "status_text": "Final",
+   "source": "nba",
+   "away_score": 109,
+   "home_score": 91,
+   "final_at": "2026-12-09T05:45:48Z",
+   "nba_game_id": "0022601230",
+   "espn_event_id": null,
+   "url": "https://www.nba.com/game/0022601230/box-score",
+   "problems": []
+  }
+ ]
+}

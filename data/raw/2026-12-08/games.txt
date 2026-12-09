@@ -1,0 +1,2 @@
+Boston Celtics|111|Atlanta Hawks|97|https://www.basketball-reference.com/boxscores/202612080ATL.html|final
+San Antonio Spurs|109|Memphis Grizzlies|91|https://www.basketball-reference.com/boxscores/202612080MEM.html|final
