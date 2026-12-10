@@ -1,0 +1,13 @@
+New York Knicks||Charlotte Hornets|||not final
+Chicago Bulls||Orlando Magic|||not final
+Indiana Pacers||Washington Wizards|||not final
+Detroit Pistons||Philadelphia 76ers|||not final
+New Orleans Pelicans||Brooklyn Nets|||not final
+Cleveland Cavaliers||Miami Heat|||not final
+Toronto Raptors||Milwaukee Bucks|||not final
+Portland Trail Blazers||Dallas Mavericks|||not final
+Oklahoma City Thunder||Phoenix Suns|||not final
+Minnesota Timberwolves||Sacramento Kings|||not final
+Utah Jazz||Los Angeles Lakers|||not final
+Denver Nuggets||Golden State Warriors|||not final
+Houston Rockets||Los Angeles Clippers|||not final
