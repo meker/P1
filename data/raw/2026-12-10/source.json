@@ -1,44 +1,14 @@
 {
  "date": "2026-12-10",
- "updated_at": "2026-12-11T05:45:56Z",
+ "updated_at": "2026-12-11T07:21:48Z",
  "games": 13,
- "final": 11,
- "pending": 2,
+ "final": 13,
+ "pending": 0,
  "problems": 0,
  "sources": [
   "nba"
  ],
  "list": [
-  {
-   "boxid": "202612100LAL",
-   "away": "UTA",
-   "home": "LAL",
-   "status": "in progress",
-   "status_text": "Q4 :00.0",
-   "source": null,
-   "away_score": null,
-   "home_score": null,
-   "final_at": null,
-   "nba_game_id": "0022601224",
-   "espn_event_id": null,
-   "url": null,
-   "problems": []
-  },
-  {
-   "boxid": "202612100LAC",
-   "away": "HOU",
-   "home": "LAC",
-   "status": "in progress",
-   "status_text": "Q4 5:31",
-   "source": null,
-   "away_score": null,
-   "home_score": null,
-   "final_at": null,
-   "nba_game_id": "0022601226",
-   "espn_event_id": null,
-   "url": null,
-   "problems": []
-  },
   {
    "boxid": "202612100CHO",
    "away": "NYK",
@@ -190,6 +160,21 @@
    "problems": []
   },
   {
+   "boxid": "202612100LAL",
+   "away": "UTA",
+   "home": "LAL",
+   "status": "final",
+   "status_text": "Final",
+   "source": "nba",
+   "away_score": 120,
+   "home_score": 119,
+   "final_at": "2026-12-11T07:21:47Z",
+   "nba_game_id": "0022601224",
+   "espn_event_id": null,
+   "url": "https://www.nba.com/game/0022601224/box-score",
+   "problems": []
+  },
+  {
    "boxid": "202612100GSW",
    "away": "DEN",
    "home": "GSW",
@@ -202,6 +187,21 @@
    "nba_game_id": "0022601223",
    "espn_event_id": null,
    "url": "https://www.nba.com/game/0022601223/box-score",
+   "problems": []
+  },
+  {
+   "boxid": "202612100LAC",
+   "away": "HOU",
+   "home": "LAC",
+   "status": "final",
+   "status_text": "Final",
+   "source": "nba",
+   "away_score": 127,
+   "home_score": 113,
+   "final_at": "2026-12-11T07:21:47Z",
+   "nba_game_id": "0022601226",
+   "espn_event_id": null,
+   "url": "https://www.nba.com/game/0022601226/box-score",
    "problems": []
   }
  ]

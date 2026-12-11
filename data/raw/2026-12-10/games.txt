@@ -1,5 +1,3 @@
-Utah Jazz||Los Angeles Lakers|||not final
-Houston Rockets||Los Angeles Clippers|||not final
 New York Knicks|114|Charlotte Hornets|103|https://www.basketball-reference.com/boxscores/202612100CHO.html|final
 Chicago Bulls|106|Orlando Magic|101|https://www.basketball-reference.com/boxscores/202612100ORL.html|final
 Indiana Pacers|105|Washington Wizards|106|https://www.basketball-reference.com/boxscores/202612100WAS.html|final
@@ -10,4 +8,6 @@ Toronto Raptors|130|Milwaukee Bucks|119|https://www.basketball-reference.com/box
 Portland Trail Blazers|95|Dallas Mavericks|129|https://www.basketball-reference.com/boxscores/202612100DAL.html|final
 Oklahoma City Thunder|123|Phoenix Suns|104|https://www.basketball-reference.com/boxscores/202612100PHO.html|final
 Minnesota Timberwolves|106|Sacramento Kings|109|https://www.basketball-reference.com/boxscores/202612100SAC.html|final
+Utah Jazz|120|Los Angeles Lakers|119|https://www.basketball-reference.com/boxscores/202612100LAL.html|final
 Denver Nuggets|117|Golden State Warriors|142|https://www.basketball-reference.com/boxscores/202612100GSW.html|final
+Houston Rockets|127|Los Angeles Clippers|113|https://www.basketball-reference.com/boxscores/202612100LAC.html|final

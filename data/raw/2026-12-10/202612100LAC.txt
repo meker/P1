@@ -1,0 +1,42 @@
+Final: Houston Rockets 127, Los Angeles Clippers 113
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Houston Rockets	Starters	Kevin Durant	33:52	11	20	5	10	6	6	0	3	3	8	1	1	1	3	33
+Houston Rockets	Starters	Alperen Şengün	32:52	8	13	0	2	5	7	3	7	10	11	0	0	6	4	21
+Houston Rockets	Starters	Jabari Smith Jr.	30:22	5	14	5	10	2	3	1	4	5	1	0	1	0	1	17
+Houston Rockets	Starters	Fred VanVleet	28:53	2	6	2	6	2	2	0	3	3	6	0	0	2	3	8
+Houston Rockets	Starters	Amen Thompson	27:28	4	9	0	1	4	6	1	7	8	1	2	0	1	5	12
+Houston Rockets	Reserves	Tari Eason	22:52	4	6	3	4	0	0	0	6	6	0	2	2	1	3	11
+Houston Rockets	Reserves	Marcus Smart	18:53	1	6	0	3	1	2	0	3	3	3	1	2	1	2	3
+Houston Rockets	Reserves	Reed Sheppard	17:47	5	9	4	7	0	0	0	2	2	1	1	0	1	1	14
+Houston Rockets	Reserves	Steven Adams	14:31	3	5	0	0	0	3	5	1	6	0	0	0	0	1	6
+Houston Rockets	Reserves	Bogdan Bogdanović	10:03	0	2	0	2	2	2	0	2	2	2	1	0	0	1	2
+Houston Rockets	Reserves	Bruce Thornton	0:37	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Houston Rockets	Reserves	Isaiah Crawford	0:37	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Houston Rockets	Reserves	Jae'Sean Tate	0:37	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Houston Rockets	Reserves	Clint Capela	0:37	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Houston Rockets	Reserves	Quadir Copeland	Did Not Dress
+Houston Rockets	Reserves	Julian Phillips	Did Not Dress
+Houston Rockets	Reserves	Oscar Tshiebwe	Did Not Dress
+Houston Rockets	Totals	Team Totals	240	43	90	19	45	22	31	10	38	48	33	8	6	13	24	127
+Los Angeles Clippers	Starters	Brandon Ingram	35:00	5	10	2	4	6	6	0	4	4	8	0	0	5	2	18
+Los Angeles Clippers	Starters	Darius Garland	34:26	9	15	3	6	1	2	0	1	1	7	0	0	1	3	22
+Los Angeles Clippers	Starters	Rui Hachimura	30:29	5	11	3	5	3	4	0	11	11	0	1	0	1	4	16
+Los Angeles Clippers	Starters	Derrick Jones Jr.	25:28	3	9	0	2	0	0	4	2	6	3	1	0	1	3	6
+Los Angeles Clippers	Starters	Brook Lopez	22:56	2	5	0	1	3	4	1	1	2	1	1	1	0	1	7
+Los Angeles Clippers	Reserves	Max Strus	21:01	2	9	1	6	0	0	1	3	4	1	0	0	0	2	5
+Los Angeles Clippers	Reserves	Keaton Wagler	16:25	2	9	1	4	5	6	2	6	8	1	1	0	2	3	10
+Los Angeles Clippers	Reserves	Kris Dunn	14:59	0	6	0	3	0	0	1	2	3	4	2	0	1	1	0
+Los Angeles Clippers	Reserves	Kobe Sanders	14:12	2	4	2	4	0	0	1	0	1	0	0	0	0	0	6
+Los Angeles Clippers	Reserves	Baba Miller	13:48	6	7	0	1	4	6	1	1	2	0	0	0	1	2	16
+Los Angeles Clippers	Reserves	Isaiah Jackson	11:16	3	4	0	0	1	1	1	2	3	0	0	1	1	6	7
+Los Angeles Clippers	Reserves	Gradey Dick	Did Not Play
+Los Angeles Clippers	Reserves	Jalen Pickett	Did Not Play
+Los Angeles Clippers	Reserves	Bradley Beal	Did Not Dress
+Los Angeles Clippers	Reserves	Jordan Miller	Did Not Dress
+Los Angeles Clippers	Reserves	Cam Christie	Did Not Dress
+Los Angeles Clippers	Reserves	Yanic Konan Niederhauser	Did Not Dress
+Los Angeles Clippers	Reserves	Nick Martinelli	Did Not Dress
+Los Angeles Clippers	Totals	Team Totals	240	39	89	12	36	23	29	12	33	45	25	6	2	13	27	113
+```
