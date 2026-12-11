@@ -1,0 +1,42 @@
+Final: Toronto Raptors 130, Milwaukee Bucks 119
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Toronto Raptors	Starters	Scottie Barnes	37:46	12	25	0	2	3	5	2	4	6	11	2	3	2	3	27
+Toronto Raptors	Starters	Immanuel Quickley	34:46	5	12	3	9	3	3	0	7	7	11	1	0	2	1	16
+Toronto Raptors	Starters	RJ Barrett	22:48	7	13	2	5	1	4	1	2	3	3	0	0	1	2	17
+Toronto Raptors	Starters	Jakob Poeltl	22:43	4	8	0	0	2	2	6	3	9	0	2	0	0	3	10
+Toronto Raptors	Starters	Allen Graves	15:59	1	4	0	2	0	0	0	3	3	1	0	1	0	3	2
+Toronto Raptors	Reserves	Ja'Kobe Walter	32:51	1	7	1	4	2	2	0	3	3	3	1	0	0	2	5
+Toronto Raptors	Reserves	Collin Murray-Boyles	25:06	5	8	1	1	4	4	2	3	5	1	0	1	1	2	15
+Toronto Raptors	Reserves	Jamison Battle	21:48	8	13	7	12	0	0	1	1	2	0	0	0	0	3	23
+Toronto Raptors	Reserves	Jamal Shead	21:03	4	6	1	2	1	2	0	2	2	4	0	0	1	2	10
+Toronto Raptors	Reserves	Alijah Martin	5:10	1	1	1	1	2	2	0	1	1	0	0	0	0	1	5
+Toronto Raptors	Reserves	Kyle Anderson	Did Not Play
+Toronto Raptors	Reserves	Nate Bittle	Did Not Play
+Toronto Raptors	Reserves	Jaden Bradley	Did Not Dress
+Toronto Raptors	Reserves	Kawhi Leonard	Did Not Dress
+Toronto Raptors	Reserves	Trayce Jackson-Davis	Did Not Dress
+Toronto Raptors	Reserves	Kevin McCullar Jr.	Did Not Dress
+Toronto Raptors	Reserves	Malachi Smith	Did Not Dress
+Toronto Raptors	Totals	Team Totals	240	48	97	16	38	18	24	12	29	41	34	6	5	7	22	130
+Milwaukee Bucks	Starters	Tyler Herro	38:11	8	16	5	8	4	4	0	5	5	7	0	0	5	2	25
+Milwaukee Bucks	Starters	Jaime Jaquez Jr.	32:06	7	10	2	4	4	6	1	6	7	5	1	0	2	4	20
+Milwaukee Bucks	Starters	Kel'el Ware	27:50	3	12	3	5	0	0	2	8	10	1	0	2	1	4	9
+Milwaukee Bucks	Starters	Kyle Kuzma	26:25	3	6	1	2	3	6	0	2	2	2	0	0	1	3	10
+Milwaukee Bucks	Starters	Ryan Rollins	16:35	2	7	0	3	0	0	0	1	1	2	1	0	1	2	4
+Milwaukee Bucks	Reserves	Brayden Burries	25:57	4	7	1	3	4	4	3	5	8	2	1	0	2	3	13
+Milwaukee Bucks	Reserves	Nate Ament	24:37	5	5	1	1	8	10	2	3	5	2	0	1	3	2	19
+Milwaukee Bucks	Reserves	Pete Nance	22:04	4	7	2	5	0	0	1	2	3	1	0	0	0	3	10
+Milwaukee Bucks	Reserves	AJ Green	14:53	1	2	1	2	2	2	0	1	1	1	0	0	0	0	5
+Milwaukee Bucks	Reserves	Ousmane Dieng	11:22	1	4	1	2	1	2	1	0	1	1	0	0	1	1	4
+Milwaukee Bucks	Reserves	Kasparas Jakučionis	Did Not Play
+Milwaukee Bucks	Reserves	Caris LeVert	Did Not Play
+Milwaukee Bucks	Reserves	Bogoljub Marković	Did Not Play
+Milwaukee Bucks	Reserves	Jericho Sims	Did Not Play
+Milwaukee Bucks	Reserves	Myles Turner	Did Not Dress
+Milwaukee Bucks	Reserves	Gary Trent Jr.	Did Not Dress
+Milwaukee Bucks	Reserves	Cormac Ryan	Did Not Dress
+Milwaukee Bucks	Reserves	Kam Jones	Did Not Dress
+Milwaukee Bucks	Totals	Team Totals	240	38	76	17	35	26	34	10	33	43	24	3	3	16	24	119
+```

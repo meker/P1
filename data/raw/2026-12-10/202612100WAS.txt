@@ -1,0 +1,42 @@
+Final: Indiana Pacers 105, Washington Wizards 106
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Indiana Pacers	Starters	Aaron Nesmith	33:02	4	12	2	7	0	0	1	5	6	4	1	1	0	3	10
+Indiana Pacers	Starters	Ivica Zubac	32:11	6	11	0	0	2	2	5	8	13	1	0	0	2	2	14
+Indiana Pacers	Starters	Andrew Nembhard	28:24	2	10	0	2	0	0	1	3	4	4	1	0	1	4	4
+Indiana Pacers	Starters	Pascal Siakam	28:15	7	16	4	6	2	2	2	4	6	3	1	1	1	1	20
+Indiana Pacers	Starters	Tyrese Haliburton	25:32	5	18	2	8	2	2	0	2	2	8	0	1	2	0	14
+Indiana Pacers	Reserves	Kelly Oubre Jr.	32:30	4	10	2	3	4	6	1	6	7	0	2	1	1	3	14
+Indiana Pacers	Reserves	Obi Toppin	19:52	4	7	1	3	0	0	0	5	5	0	1	0	1	1	9
+Indiana Pacers	Reserves	Jay Huff	15:36	4	6	3	3	2	2	1	4	5	1	0	0	0	0	13
+Indiana Pacers	Reserves	T.J. McConnell	15:25	2	7	0	1	0	0	1	0	1	4	1	0	1	1	4
+Indiana Pacers	Reserves	Jalen Slawson	9:13	1	3	1	1	0	0	0	0	0	2	2	0	0	0	3
+Indiana Pacers	Reserves	Larry Nance Jr.	Did Not Play
+Indiana Pacers	Reserves	Braden Smith	Did Not Play
+Indiana Pacers	Reserves	Jarace Walker	Did Not Play
+Indiana Pacers	Reserves	Quenton Jackson	Did Not Dress
+Indiana Pacers	Reserves	Kobe Brown	Did Not Dress
+Indiana Pacers	Reserves	Ben Sheppard	Did Not Dress
+Indiana Pacers	Reserves	Johnny Furphy	Did Not Dress
+Indiana Pacers	Totals	Team Totals	240	39	100	15	34	12	14	12	37	49	27	9	4	9	15	105
+Washington Wizards	Starters	Kyshawn George	35:46	7	14	3	7	0	1	2	6	8	2	3	6	4	3	17
+Washington Wizards	Starters	AJ Dybantsa	34:58	6	15	0	2	4	4	1	9	10	2	0	1	1	1	16
+Washington Wizards	Starters	Trae Young	33:15	8	15	5	11	5	6	0	5	5	12	0	2	0	0	26
+Washington Wizards	Starters	Anthony Davis	33:11	7	14	0	0	1	1	2	12	14	7	1	5	4	2	15
+Washington Wizards	Starters	Alex Sarr	28:42	3	10	0	5	0	0	1	4	5	2	0	4	2	1	6
+Washington Wizards	Reserves	Bilal Coulibaly	23:22	2	2	1	1	0	0	1	1	2	1	1	2	0	3	5
+Washington Wizards	Reserves	Tre Johnson	19:57	4	11	3	8	0	0	1	0	1	0	0	0	0	2	11
+Washington Wizards	Reserves	Khris Middleton	15:46	2	2	0	0	1	2	0	3	3	2	0	0	2	4	5
+Washington Wizards	Reserves	Will Riley	15:03	2	4	1	2	0	1	0	2	2	1	0	0	1	2	5
+Washington Wizards	Reserves	Deandre Ayton	Did Not Play
+Washington Wizards	Reserves	Bub Carrington	Did Not Play
+Washington Wizards	Reserves	Anthony Gill	Did Not Play
+Washington Wizards	Reserves	Tre Mann	Did Not Play
+Washington Wizards	Reserves	John Ukomadu	Did Not Play
+Washington Wizards	Reserves	Jamir Watkins	Did Not Dress
+Washington Wizards	Reserves	Felix Okpara	Did Not Dress
+Washington Wizards	Reserves	Justin Champagnie	Did Not Dress
+Washington Wizards	Reserves	Tristan Vukčević	Did Not Dress
+Washington Wizards	Totals	Team Totals	240	41	87	13	36	11	15	8	42	50	29	5	20	14	18	106
+```
