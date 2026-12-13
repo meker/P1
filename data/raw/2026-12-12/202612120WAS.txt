@@ -1,0 +1,43 @@
+Final: Charlotte Hornets 96, Washington Wizards 90
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Charlotte Hornets	Starters	Brandon Miller	36:08	9	17	4	10	3	3	3	6	9	1	1	2	1	3	25
+Charlotte Hornets	Starters	Coby White	33:02	6	20	2	9	2	2	0	2	2	8	2	1	3	2	16
+Charlotte Hornets	Starters	Naz Reid	32:21	2	10	2	7	2	2	2	12	14	1	2	0	5	3	8
+Charlotte Hornets	Starters	Moussa Diabaté	29:40	5	8	0	0	1	2	6	4	10	1	2	1	1	0	11
+Charlotte Hornets	Starters	Grayson Allen	26:53	3	10	2	6	2	3	0	5	5	1	0	1	1	0	10
+Charlotte Hornets	Reserves	Dennis Schröder	21:08	3	6	2	3	4	4	1	0	1	2	0	0	1	1	12
+Charlotte Hornets	Reserves	Christian Anderson	20:45	4	8	2	3	0	0	1	3	4	1	0	0	0	1	10
+Charlotte Hornets	Reserves	Grant Williams	19:10	1	4	0	2	0	0	2	2	4	4	0	1	4	2	2
+Charlotte Hornets	Reserves	Ryan Kalkbrenner	12:55	1	3	0	0	0	0	2	0	2	0	0	1	0	1	2
+Charlotte Hornets	Reserves	Sion James	7:59	0	3	0	2	0	0	1	0	1	1	0	0	0	1	0
+Charlotte Hornets	Reserves	Royce O'Neale	Did Not Play
+Charlotte Hornets	Reserves	Tidjane Salaün	Did Not Play
+Charlotte Hornets	Reserves	PJ Hall	Did Not Dress
+Charlotte Hornets	Reserves	Michael Ajayi	Did Not Dress
+Charlotte Hornets	Reserves	Kon Knueppel	Did Not Dress
+Charlotte Hornets	Reserves	Liam McNeeley	Did Not Dress
+Charlotte Hornets	Reserves	Hannes Steinbach	Did Not Dress
+Charlotte Hornets	Reserves	Kylan Boswell	Did Not Dress
+Charlotte Hornets	Totals	Team Totals	240	34	89	14	42	14	16	18	34	52	20	7	7	16	14	96
+Washington Wizards	Starters	AJ Dybantsa	35:11	4	13	0	3	4	4	1	9	10	1	0	1	4	2	12
+Washington Wizards	Starters	Trae Young	34:10	6	16	2	6	2	2	1	0	1	4	0	1	2	1	16
+Washington Wizards	Starters	Kyshawn George	32:42	3	11	2	6	4	4	0	7	7	5	3	2	4	6	12
+Washington Wizards	Starters	Anthony Davis	32:18	5	12	0	0	2	3	6	5	11	2	3	3	1	1	12
+Washington Wizards	Starters	Alex Sarr	26:58	6	10	1	3	0	1	3	1	4	4	0	3	1	0	13
+Washington Wizards	Reserves	Bilal Coulibaly	21:35	2	7	1	3	2	2	0	2	2	0	0	0	1	1	7
+Washington Wizards	Reserves	Khris Middleton	21:24	1	3	0	0	0	0	0	6	6	3	3	0	2	3	2
+Washington Wizards	Reserves	Will Riley	20:20	2	3	2	3	0	0	1	0	1	0	0	1	0	0	6
+Washington Wizards	Reserves	Tre Johnson	15:22	4	6	2	4	0	0	0	1	1	1	0	0	1	2	10
+Washington Wizards	Reserves	Deandre Ayton	Did Not Play
+Washington Wizards	Reserves	Bub Carrington	Did Not Play
+Washington Wizards	Reserves	Anthony Gill	Did Not Play
+Washington Wizards	Reserves	Tre Mann	Did Not Play
+Washington Wizards	Reserves	Felix Okpara	Did Not Play
+Washington Wizards	Reserves	John Ukomadu	Did Not Play
+Washington Wizards	Reserves	Jamir Watkins	Did Not Dress
+Washington Wizards	Reserves	Justin Champagnie	Did Not Dress
+Washington Wizards	Reserves	Tristan Vukčević	Did Not Dress
+Washington Wizards	Totals	Team Totals	240	33	81	10	28	14	16	12	31	43	20	9	11	16	16	90
+```

@@ -1,8 +1,8 @@
-Milwaukee Bucks||Memphis Grizzlies|||not final
-Charlotte Hornets||Washington Wizards|||not final
-Orlando Magic||Philadelphia 76ers|||not final
-Golden State Warriors||Cleveland Cavaliers|||not final
-New York Knicks||Miami Heat|||not final
-Minnesota Timberwolves||Phoenix Suns|||not final
-Denver Nuggets||Utah Jazz|||not final
-Atlanta Hawks||Portland Trail Blazers|||not final
+Milwaukee Bucks|103|Memphis Grizzlies|136|https://www.basketball-reference.com/boxscores/202612120MEM.html|final
+Charlotte Hornets|96|Washington Wizards|90|https://www.basketball-reference.com/boxscores/202612120WAS.html|final
+Orlando Magic|118|Philadelphia 76ers|100|https://www.basketball-reference.com/boxscores/202612120PHI.html|final
+Golden State Warriors|116|Cleveland Cavaliers|106|https://www.basketball-reference.com/boxscores/202612120CLE.html|final
+New York Knicks|98|Miami Heat|104|https://www.basketball-reference.com/boxscores/202612120MIA.html|final
+Minnesota Timberwolves|131|Phoenix Suns|119|https://www.basketball-reference.com/boxscores/202612120PHO.html|final
+Denver Nuggets|137|Utah Jazz|123|https://www.basketball-reference.com/boxscores/202612120UTA.html|final
+Atlanta Hawks|121|Portland Trail Blazers|114|https://www.basketball-reference.com/boxscores/202612120POR.html|final
