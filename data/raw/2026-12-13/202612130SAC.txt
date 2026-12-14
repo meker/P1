@@ -1,0 +1,42 @@
+Final: New Orleans Pelicans 122, Sacramento Kings 110
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+New Orleans Pelicans	Starters	Zion Williamson	35:29	11	19	0	0	1	2	2	1	3	3	0	3	4	2	23
+New Orleans Pelicans	Starters	Michael Porter Jr.	33:41	10	17	3	6	5	7	0	7	7	1	1	0	1	4	28
+New Orleans Pelicans	Starters	Jalen Green	26:03	2	11	0	3	0	1	0	3	3	2	2	1	2	0	4
+New Orleans Pelicans	Starters	Jeremiah Fears	22:52	3	9	2	4	4	4	1	4	5	4	0	1	2	5	12
+New Orleans Pelicans	Starters	Yves Missi	19:23	3	6	0	0	2	3	3	7	10	2	0	2	0	3	8
+New Orleans Pelicans	Reserves	Derik Queen	28:29	4	6	0	0	6	8	1	9	10	5	1	2	2	1	14
+New Orleans Pelicans	Reserves	Herbert Jones	24:01	3	7	1	3	1	1	1	2	3	1	2	0	1	3	8
+New Orleans Pelicans	Reserves	Bryce McGowens	23:12	4	6	2	3	3	4	0	2	2	3	3	0	1	2	13
+New Orleans Pelicans	Reserves	Saddiq Bey	15:58	1	3	1	2	4	4	0	3	3	2	0	0	0	0	7
+New Orleans Pelicans	Reserves	Trendon Watford	10:52	2	3	1	1	0	0	0	3	3	1	0	1	1	2	5
+New Orleans Pelicans	Reserves	DeAndre Jordan	Did Not Play
+New Orleans Pelicans	Reserves	Terance Mann	Did Not Play
+New Orleans Pelicans	Reserves	Jaron Pierre Jr.	Did Not Dress
+New Orleans Pelicans	Reserves	Malik Dia	Did Not Dress
+New Orleans Pelicans	Reserves	Julian Reese	Did Not Dress
+New Orleans Pelicans	Reserves	Karlo Matković	Did Not Dress
+New Orleans Pelicans	Reserves	AJ Johnson	Did Not Dress
+New Orleans Pelicans	Reserves	Bennedict Mathurin	Did Not Dress
+New Orleans Pelicans	Totals	Team Totals	240	43	87	10	22	26	34	8	41	49	24	9	10	14	22	122
+Sacramento Kings	Starters	Darius Acuff Jr.	38:23	11	23	7	10	7	8	0	5	5	5	2	0	3	1	36
+Sacramento Kings	Starters	De'Andre Hunter	34:14	4	12	3	6	3	4	0	2	2	1	1	0	2	3	14
+Sacramento Kings	Starters	Zach LaVine	32:17	6	12	3	8	5	7	0	8	8	3	1	1	2	3	20
+Sacramento Kings	Starters	Leaky Black	18:38	0	4	0	1	1	2	1	3	4	4	0	3	0	1	1
+Sacramento Kings	Starters	Domantas Sabonis	18:38	3	7	0	0	0	0	2	5	7	1	0	2	2	6	6
+Sacramento Kings	Reserves	Precious Achiuwa	24:38	3	11	0	1	2	2	4	2	6	0	0	0	1	0	8
+Sacramento Kings	Reserves	Maxime Raynaud	24:16	6	7	2	2	2	2	1	5	6	5	0	1	2	5	16
+Sacramento Kings	Reserves	Emanuel Sharp	18:55	1	4	0	3	0	0	0	1	1	1	1	1	1	5	2
+Sacramento Kings	Reserves	Gabe Vincent	15:17	0	2	0	2	0	0	1	3	4	1	0	1	3	0	0
+Sacramento Kings	Reserves	Malik Monk	7:47	0	2	0	0	0	0	0	0	0	0	0	0	1	3	0
+Sacramento Kings	Reserves	Dylan Cardwell	5:06	1	1	0	0	0	0	0	0	0	0	1	0	1	2	2
+Sacramento Kings	Reserves	Daeqwon Plowden	1:51	1	1	0	0	3	4	0	1	1	0	0	0	0	0	5
+Sacramento Kings	Reserves	Alex Karaban	Did Not Play
+Sacramento Kings	Reserves	Ben Simmons	Did Not Dress
+Sacramento Kings	Reserves	Keegan Murray	Did Not Dress
+Sacramento Kings	Reserves	Jonathan Mogbo	Did Not Dress
+Sacramento Kings	Reserves	Sean Pedulla	Did Not Dress
+Sacramento Kings	Totals	Team Totals	240	36	86	15	33	23	29	9	35	44	21	6	9	18	29	110
+```

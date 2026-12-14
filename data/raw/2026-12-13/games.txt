@@ -1,6 +1,6 @@
-Boston Celtics||Brooklyn Nets|||not final
-Toronto Raptors||Oklahoma City Thunder|||not final
-Detroit Pistons||Indiana Pacers|||not final
-Houston Rockets||Chicago Bulls|||not final
-Los Angeles Clippers||San Antonio Spurs|||not final
-New Orleans Pelicans||Sacramento Kings|||not final
+Boston Celtics|115|Brooklyn Nets|105|https://www.basketball-reference.com/boxscores/202612130BRK.html|final
+Toronto Raptors|110|Oklahoma City Thunder|116|https://www.basketball-reference.com/boxscores/202612130OKC.html|final
+Detroit Pistons|108|Indiana Pacers|122|https://www.basketball-reference.com/boxscores/202612130IND.html|final
+Houston Rockets|107|Chicago Bulls|115|https://www.basketball-reference.com/boxscores/202612130CHI.html|final
+Los Angeles Clippers|106|San Antonio Spurs|111|https://www.basketball-reference.com/boxscores/202612130SAS.html|final
+New Orleans Pelicans|122|Sacramento Kings|110|https://www.basketball-reference.com/boxscores/202612130SAC.html|final

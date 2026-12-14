@@ -1,0 +1,42 @@
+Final: Detroit Pistons 108, Indiana Pacers 122
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Detroit Pistons	Starters	Daniss Jenkins	32:41	6	13	5	9	6	6	1	1	2	4	1	0	2	3	23
+Detroit Pistons	Starters	John Collins	32:36	8	13	2	4	1	2	0	9	9	2	2	2	1	1	19
+Detroit Pistons	Starters	Isaiah Joe	32:06	2	8	1	6	0	2	0	3	3	4	0	1	3	2	5
+Detroit Pistons	Starters	Duncan Robinson	31:42	4	13	3	11	7	8	0	3	3	2	1	0	2	2	18
+Detroit Pistons	Starters	Ausar Thompson	30:09	4	10	0	0	1	2	2	6	8	2	0	5	4	3	9
+Detroit Pistons	Reserves	Kevin Huerter	24:36	4	9	2	5	0	0	1	0	1	2	0	2	3	2	10
+Detroit Pistons	Reserves	Tolu Smith	21:15	1	3	0	0	4	6	5	3	8	4	0	1	0	3	6
+Detroit Pistons	Reserves	Ronald Holland II	18:51	1	2	0	0	3	4	1	4	5	2	1	0	1	2	5
+Detroit Pistons	Reserves	Ebuka Okorie	15:19	5	7	0	1	3	5	0	1	1	1	1	0	0	1	13
+Detroit Pistons	Reserves	Chaz Lanier	0:15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Detroit Pistons	Reserves	Isaac Jones	0:15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Detroit Pistons	Reserves	Elijah Harkless	0:15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Detroit Pistons	Reserves	Ugonna Onyenso	Did Not Dress
+Detroit Pistons	Reserves	Taurean Prince	Did Not Dress
+Detroit Pistons	Reserves	Javonte Green	Did Not Dress
+Detroit Pistons	Reserves	Paul Reed	Did Not Dress
+Detroit Pistons	Reserves	Cade Cunningham	Did Not Dress
+Detroit Pistons	Reserves	Jalen Duren	Did Not Dress
+Detroit Pistons	Totals	Team Totals	240	35	78	13	36	25	35	10	30	40	23	6	11	16	19	108
+Indiana Pacers	Starters	Andrew Nembhard	37:34	4	11	3	7	0	0	0	3	3	10	1	0	4	4	11
+Indiana Pacers	Starters	Ivica Zubac	35:46	13	20	0	0	2	2	9	7	16	3	0	0	1	5	28
+Indiana Pacers	Starters	Aaron Nesmith	34:28	8	14	6	8	10	11	0	6	6	3	0	0	0	5	32
+Indiana Pacers	Starters	Pascal Siakam	30:15	6	17	2	5	5	5	3	2	5	3	2	2	1	1	19
+Indiana Pacers	Starters	Braden Smith	8:37	0	1	0	0	2	2	0	3	3	1	1	1	1	0	2
+Indiana Pacers	Reserves	Kelly Oubre Jr.	30:58	2	11	2	8	2	2	0	4	4	2	2	3	1	3	8
+Indiana Pacers	Reserves	T.J. McConnell	18:08	3	7	0	0	2	2	1	2	3	2	2	0	2	2	8
+Indiana Pacers	Reserves	Obi Toppin	17:45	4	8	1	3	0	0	3	1	4	3	3	0	1	2	9
+Indiana Pacers	Reserves	Jalen Slawson	14:15	2	3	1	1	0	0	0	2	2	0	0	0	0	0	5
+Indiana Pacers	Reserves	Larry Nance Jr.	9:53	0	1	0	1	0	0	0	0	0	2	1	0	0	0	0
+Indiana Pacers	Reserves	Jay Huff	2:22	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Indiana Pacers	Reserves	Tyrese Haliburton	Did Not Dress
+Indiana Pacers	Reserves	Jarace Walker	Did Not Play
+Indiana Pacers	Reserves	Quenton Jackson	Did Not Dress
+Indiana Pacers	Reserves	Kobe Brown	Did Not Dress
+Indiana Pacers	Reserves	Ben Sheppard	Did Not Dress
+Indiana Pacers	Reserves	Johnny Furphy	Did Not Dress
+Indiana Pacers	Totals	Team Totals	240	42	93	15	33	23	24	16	30	46	29	12	6	11	22	122
+```

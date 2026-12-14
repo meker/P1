@@ -1,0 +1,42 @@
+Final: Boston Celtics 115, Brooklyn Nets 105
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Boston Celtics	Starters	Jayson Tatum	37:58	10	24	5	13	11	13	1	5	6	11	1	0	6	2	36
+Boston Celtics	Starters	Derrick White	35:51	8	18	3	10	3	3	0	0	0	4	1	0	2	2	22
+Boston Celtics	Starters	Mitchell Robinson	27:38	3	4	0	0	1	2	2	5	7	0	1	2	2	5	7
+Boston Celtics	Starters	Jordan Walsh	13:28	2	3	1	2	0	0	0	3	3	1	1	0	0	1	5
+Boston Celtics	Starters	Ron Harper Jr.	12:34	2	3	2	3	0	0	1	0	1	0	0	0	0	1	6
+Boston Celtics	Reserves	Sam Hauser	30:04	5	8	4	6	2	2	0	3	3	3	0	1	0	3	16
+Boston Celtics	Reserves	Baylor Scheierman	29:53	4	11	4	7	0	0	0	5	5	3	1	0	3	4	12
+Boston Celtics	Reserves	Luka Garza	17:09	1	4	0	1	0	0	0	3	3	1	0	0	1	3	2
+Boston Celtics	Reserves	Hugo González	16:57	1	3	0	1	1	1	4	2	6	0	0	0	0	1	3
+Boston Celtics	Reserves	Mike Conley	15:28	2	4	2	3	0	0	0	1	1	5	0	0	1	1	6
+Boston Celtics	Reserves	Amari Williams	3:00	0	0	0	0	0	0	0	0	0	0	0	0	1	2	0
+Boston Celtics	Reserves	Devin Carter	Did Not Play
+Boston Celtics	Reserves	Chris Cenac Jr.	Did Not Play
+Boston Celtics	Reserves	Dillon Mitchell	Did Not Play
+Boston Celtics	Reserves	Neemias Queta	Did Not Dress
+Boston Celtics	Reserves	Payton Pritchard	Did Not Dress
+Boston Celtics	Reserves	Paul George	Did Not Dress
+Boston Celtics	Totals	Team Totals	240	38	82	21	46	18	21	8	27	35	28	5	3	16	25	115
+Brooklyn Nets	Starters	Trey Murphy III	34:24	3	9	2	7	4	4	0	4	4	3	0	0	2	1	12
+Brooklyn Nets	Starters	Julius Randle	32:25	8	12	2	3	8	10	1	7	8	4	0	0	6	4	26
+Brooklyn Nets	Starters	Danny Wolf	32:19	3	8	2	6	0	0	0	6	6	4	0	0	3	5	8
+Brooklyn Nets	Starters	Mikel Brown Jr.	29:54	6	17	4	11	2	2	0	5	5	4	0	0	3	2	18
+Brooklyn Nets	Starters	Day'Ron Sharpe	27:03	6	9	1	1	0	0	8	1	9	1	2	1	0	5	13
+Brooklyn Nets	Reserves	Noah Clowney	28:11	2	5	2	4	3	4	0	3	3	2	1	2	1	6	9
+Brooklyn Nets	Reserves	Egor Dëmin	17:10	3	8	2	4	2	2	0	0	0	4	1	0	2	2	10
+Brooklyn Nets	Reserves	Keon Ellis	9:39	0	2	0	2	0	0	0	1	1	0	0	0	1	0	0
+Brooklyn Nets	Reserves	Chaney Johnson	8:44	1	1	1	1	0	0	1	0	1	1	0	0	1	2	3
+Brooklyn Nets	Reserves	Jordan Poole	7:36	1	3	1	2	0	0	0	1	1	2	0	0	0	1	3
+Brooklyn Nets	Reserves	Josh Minott	7:33	1	3	1	3	0	0	0	0	0	0	1	0	0	0	3
+Brooklyn Nets	Reserves	Tyler Bilodeau	5:02	0	2	0	2	0	0	0	2	2	0	0	0	0	1	0
+Brooklyn Nets	Reserves	Moritz Wagner	Did Not Dress
+Brooklyn Nets	Reserves	Grant Nelson	Did Not Dress
+Brooklyn Nets	Reserves	Nolan Traoré	Did Not Dress
+Brooklyn Nets	Reserves	Ben Saraf	Did Not Dress
+Brooklyn Nets	Reserves	Drake Powell	Did Not Dress
+Brooklyn Nets	Reserves	Joshua Jefferson	Did Not Dress
+Brooklyn Nets	Totals	Team Totals	240	34	79	18	46	19	22	10	30	40	25	5	3	19	29	105
+```
