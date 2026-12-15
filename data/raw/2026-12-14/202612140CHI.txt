@@ -1,0 +1,42 @@
+Final: Miami Heat 125, Chicago Bulls 120
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Miami Heat	Starters	Bam Adebayo	35:28	12	18	2	6	4	4	2	5	7	1	0	1	1	2	30
+Miami Heat	Starters	Davion Mitchell	35:19	4	12	2	5	0	0	1	3	4	14	1	0	4	4	10
+Miami Heat	Starters	Giannis Antetokounmpo	32:48	11	16	0	2	6	12	3	10	13	10	1	1	4	3	28
+Miami Heat	Starters	Klay Thompson	28:07	5	11	4	9	0	0	0	3	3	3	0	2	1	2	14
+Miami Heat	Starters	Pelle Larsson	27:36	3	5	0	1	1	1	1	1	2	3	3	0	1	0	7
+Miami Heat	Reserves	Ryan Conwell	19:53	2	5	2	4	3	3	0	0	0	2	1	0	2	3	9
+Miami Heat	Reserves	Andrew Wiggins	17:52	0	5	0	4	6	6	2	1	3	0	1	0	2	2	6
+Miami Heat	Reserves	Nikola Jović	15:43	5	6	4	5	1	2	1	1	2	0	0	0	0	1	15
+Miami Heat	Reserves	Bobby Portis Jr.	14:33	1	7	1	5	0	0	4	0	4	0	0	1	0	2	3
+Miami Heat	Reserves	Dru Smith	12:41	1	5	1	2	0	0	2	0	2	0	0	0	0	2	3
+Miami Heat	Reserves	Tre Donaldson	Did Not Play
+Miami Heat	Reserves	Simone Fontecchio	Did Not Play
+Miami Heat	Reserves	Myron Gardner	Did Not Play
+Miami Heat	Reserves	Tim Hardaway Jr.	Did Not Play
+Miami Heat	Reserves	Nick Richards	Did Not Play
+Miami Heat	Reserves	Keshad Johnson	Did Not Dress
+Miami Heat	Reserves	Vladislav Goldin	Did Not Dress
+Miami Heat	Totals	Team Totals	240	44	90	16	43	21	28	16	24	40	33	7	5	15	21	125
+Chicago Bulls	Starters	Norman Powell	34:15	13	24	5	11	3	4	0	3	3	2	0	0	3	1	34
+Chicago Bulls	Starters	Josh Giddey	30:22	5	11	2	6	2	2	1	7	8	7	1	0	3	2	14
+Chicago Bulls	Starters	Jalen Smith	28:33	1	9	1	8	1	2	1	6	7	3	2	0	1	3	4
+Chicago Bulls	Starters	Isaac Okoro	27:12	4	9	0	3	4	6	3	1	4	2	1	0	1	0	12
+Chicago Bulls	Starters	Matas Buzelis	21:34	4	8	0	3	4	4	2	3	5	0	0	3	2	5	12
+Chicago Bulls	Reserves	Nic Claxton	24:56	3	5	0	0	0	0	3	3	6	3	1	1	0	1	6
+Chicago Bulls	Reserves	Patrick Williams	21:54	4	5	2	2	0	0	2	3	5	0	0	0	1	3	10
+Chicago Bulls	Reserves	Noa Essengue	20:10	4	8	1	3	0	0	1	1	2	2	2	0	0	1	9
+Chicago Bulls	Reserves	Tre Jones	17:42	5	9	0	0	3	3	2	1	3	4	0	1	1	1	13
+Chicago Bulls	Reserves	Buddy Hield	13:23	2	5	2	5	0	0	1	1	2	1	0	1	1	1	6
+Chicago Bulls	Reserves	Zach Collins	Did Not Play
+Chicago Bulls	Reserves	Drew Peterson	Did Not Play
+Chicago Bulls	Reserves	Dailyn Swain	Did Not Play
+Chicago Bulls	Reserves	Leonard Miller	Did Not Dress
+Chicago Bulls	Reserves	Jordan Hawkins	Did Not Dress
+Chicago Bulls	Reserves	Caleb Wilson	Did Not Dress
+Chicago Bulls	Reserves	Tobe Awaka	Did Not Dress
+Chicago Bulls	Reserves	Jaylin Sellers	Did Not Dress
+Chicago Bulls	Totals	Team Totals	240	45	93	13	41	17	21	16	29	45	24	7	6	13	18	120
+```

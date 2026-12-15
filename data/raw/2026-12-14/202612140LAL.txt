@@ -1,0 +1,43 @@
+Final: New Orleans Pelicans 103, Los Angeles Lakers 111
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+New Orleans Pelicans	Starters	Zion Williamson	33:45	8	14	2	3	6	10	2	3	5	3	0	2	1	6	24
+New Orleans Pelicans	Starters	Michael Porter Jr.	33:18	5	15	3	10	0	0	0	2	2	1	1	1	2	1	13
+New Orleans Pelicans	Starters	Jalen Green	29:51	8	17	0	4	5	5	1	5	6	4	0	1	1	3	21
+New Orleans Pelicans	Starters	Jeremiah Fears	29:39	5	9	2	3	2	2	1	0	1	5	0	1	4	4	14
+New Orleans Pelicans	Starters	Yves Missi	16:35	3	5	0	0	0	0	5	3	8	1	0	0	3	0	6
+New Orleans Pelicans	Reserves	Derik Queen	24:04	7	14	0	2	0	0	2	5	7	3	1	1	2	1	14
+New Orleans Pelicans	Reserves	Saddiq Bey	22:40	2	6	1	3	0	0	0	3	3	1	1	0	1	0	5
+New Orleans Pelicans	Reserves	Herbert Jones	17:50	0	5	0	2	0	0	0	1	1	1	3	0	2	1	0
+New Orleans Pelicans	Reserves	Bryce McGowens	16:42	0	0	0	0	2	2	1	0	1	0	0	0	0	2	2
+New Orleans Pelicans	Reserves	Trendon Watford	15:36	1	2	0	0	2	2	2	2	4	2	0	0	1	3	4
+New Orleans Pelicans	Reserves	DeAndre Jordan	Did Not Play
+New Orleans Pelicans	Reserves	Terance Mann	Did Not Play
+New Orleans Pelicans	Reserves	Jaron Pierre Jr.	Did Not Dress
+New Orleans Pelicans	Reserves	Malik Dia	Did Not Dress
+New Orleans Pelicans	Reserves	Bennedict Mathurin	Did Not Dress
+New Orleans Pelicans	Reserves	Karlo Matković	Did Not Dress
+New Orleans Pelicans	Reserves	AJ Johnson	Did Not Dress
+New Orleans Pelicans	Reserves	Julian Reese	Did Not Dress
+New Orleans Pelicans	Totals	Team Totals	240	39	87	8	27	17	21	14	24	38	21	6	6	17	21	103
+Los Angeles Lakers	Starters	Quentin Grimes	40:11	6	12	5	9	2	2	1	7	8	5	2	0	5	1	19
+Los Angeles Lakers	Starters	Austin Reaves	36:20	11	24	1	9	8	10	0	3	3	10	0	0	4	1	31
+Los Angeles Lakers	Starters	Walker Kessler	34:23	5	6	0	0	0	2	3	7	10	2	2	6	0	2	10
+Los Angeles Lakers	Starters	Jake LaRavia	29:27	6	11	2	5	1	2	2	6	8	3	0	1	1	4	15
+Los Angeles Lakers	Starters	Matisse Thybulle	26:44	4	8	1	5	0	0	0	2	2	0	4	0	0	2	9
+Los Angeles Lakers	Reserves	Sandro Mamukelashvili	22:06	4	9	0	3	1	1	0	3	3	1	0	1	1	3	9
+Los Angeles Lakers	Reserves	Collin Sexton	18:17	3	5	3	5	0	0	1	0	1	4	1	0	5	3	9
+Los Angeles Lakers	Reserves	Ziaire Williams	17:29	2	6	0	2	0	0	1	2	3	3	2	0	1	2	4
+Los Angeles Lakers	Reserves	Adou Thiero	11:14	1	1	0	0	1	2	0	1	1	1	1	1	0	0	3
+Los Angeles Lakers	Reserves	Jarred Vanderbilt	3:49	1	2	0	0	0	0	2	1	3	0	1	0	1	0	2
+Los Angeles Lakers	Reserves	Cameron Carr	Did Not Play
+Los Angeles Lakers	Reserves	Carson Cooper	Did Not Play
+Los Angeles Lakers	Reserves	Jaden Hardy	Did Not Play
+Los Angeles Lakers	Reserves	Kevon Looney	Did Not Play
+Los Angeles Lakers	Reserves	Arthur Kaluma	Did Not Dress
+Los Angeles Lakers	Reserves	Bronny James	Did Not Dress
+Los Angeles Lakers	Reserves	Luka Dončić	Did Not Dress
+Los Angeles Lakers	Reserves	Chris Mañon	Did Not Dress
+Los Angeles Lakers	Totals	Team Totals	240	43	84	12	38	13	19	10	32	42	29	13	9	18	18	111
+```
