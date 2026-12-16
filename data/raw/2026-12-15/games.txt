@@ -1,2 +1,2 @@
-San Antonio Spurs||Cleveland Cavaliers|||not final
 Denver Nuggets||Portland Trail Blazers|||not final
+San Antonio Spurs|117|Cleveland Cavaliers|113|https://www.basketball-reference.com/boxscores/202612150CLE.html|final

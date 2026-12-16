@@ -1,0 +1,41 @@
+Final: San Antonio Spurs 117, Cleveland Cavaliers 113
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+San Antonio Spurs	Starters	Devin Vassell	36:06	6	11	2	5	2	4	0	2	2	0	0	1	0	1	16
+San Antonio Spurs	Starters	Stephon Castle	35:49	8	18	3	7	4	8	3	3	6	14	2	0	5	1	23
+San Antonio Spurs	Starters	Julian Champagnie	32:06	1	6	1	5	3	3	1	3	4	2	0	0	0	3	6
+San Antonio Spurs	Starters	Victor Wembanyama	30:59	14	27	2	5	9	10	1	11	12	1	2	0	1	4	39
+San Antonio Spurs	Starters	Carter Bryant	26:17	2	6	1	4	0	0	0	3	3	3	0	0	0	5	5
+San Antonio Spurs	Reserves	Tobias Harris	21:35	4	9	1	3	2	2	2	4	6	2	2	0	1	1	11
+San Antonio Spurs	Reserves	Tarris Reed Jr.	18:09	3	4	0	0	2	2	1	3	4	0	1	1	0	3	8
+San Antonio Spurs	Reserves	Jordan McLaughlin	15:22	2	3	1	1	0	0	0	1	1	4	3	0	1	1	5
+San Antonio Spurs	Reserves	Harrison Barnes	13:05	1	4	1	2	1	2	2	0	2	1	0	0	0	1	4
+San Antonio Spurs	Reserves	Ja'Kobi Gillespie	10:32	0	2	0	1	0	0	0	1	1	2	0	0	0	2	0
+San Antonio Spurs	Reserves	Maliq Brown	Did Not Play
+San Antonio Spurs	Reserves	David Jones Garcia	Did Not Play
+San Antonio Spurs	Reserves	Jayden Quaintance	Did Not Dress
+San Antonio Spurs	Reserves	Dylan Harper	Did Not Dress
+San Antonio Spurs	Reserves	De'Aaron Fox	Did Not Dress
+San Antonio Spurs	Reserves	Luke Kornet	Did Not Dress
+San Antonio Spurs	Reserves	Keldon Johnson	Did Not Dress
+San Antonio Spurs	Totals	Team Totals	240	41	90	12	33	23	31	10	31	41	29	10	2	8	22	117
+Cleveland Cavaliers	Starters	Donovan Mitchell	36:25	8	20	2	7	5	6	1	5	6	7	4	0	4	2	23
+Cleveland Cavaliers	Starters	James Harden	35:53	5	12	3	8	11	12	1	4	5	9	0	0	2	5	24
+Cleveland Cavaliers	Starters	Evan Mobley	35:16	3	4	2	2	4	6	1	7	8	4	0	1	3	1	12
+Cleveland Cavaliers	Starters	Jarrett Allen	31:55	7	10	0	0	1	3	3	9	12	2	0	1	2	3	15
+Cleveland Cavaliers	Starters	Sam Merrill	30:22	4	7	4	6	0	0	0	2	2	2	0	0	0	4	12
+Cleveland Cavaliers	Reserves	Peyton Watson	21:00	3	8	0	3	4	4	0	2	2	0	0	1	3	3	10
+Cleveland Cavaliers	Reserves	Meleek Thomas	16:39	5	9	2	4	1	1	1	1	2	1	0	0	0	1	13
+Cleveland Cavaliers	Reserves	Norchad Omier	14:50	1	3	0	0	2	2	1	4	5	0	0	0	1	3	4
+Cleveland Cavaliers	Reserves	Jaylon Tyson	12:30	0	3	0	2	0	0	0	0	0	0	0	0	0	3	0
+Cleveland Cavaliers	Reserves	Tyrese Proctor	5:10	0	1	0	0	0	0	0	1	1	0	0	1	1	0	0
+Cleveland Cavaliers	Reserves	Thomas Bryant	Did Not Play
+Cleveland Cavaliers	Reserves	Mario Hezonja	Did Not Play
+Cleveland Cavaliers	Reserves	Craig Porter Jr.	Did Not Play
+Cleveland Cavaliers	Reserves	Khalifa Diop	Did Not Dress
+Cleveland Cavaliers	Reserves	Nae'Qwan Tomlin	Did Not Dress
+Cleveland Cavaliers	Reserves	Zack Austin	Did Not Dress
+Cleveland Cavaliers	Reserves	Ernest Udeh Jr.	Did Not Dress
+Cleveland Cavaliers	Totals	Team Totals	240	36	77	13	32	28	34	8	35	43	25	4	4	16	25	113
+```

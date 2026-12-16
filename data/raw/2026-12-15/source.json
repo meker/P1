@@ -1,33 +1,20 @@
 {
  "date": "2026-12-15",
- "updated_at": "2026-12-15T19:59:59Z",
+ "updated_at": "2026-12-16T05:45:58Z",
  "games": 2,
- "final": 0,
- "pending": 2,
+ "final": 1,
+ "pending": 1,
  "problems": 0,
- "sources": [],
+ "sources": [
+  "nba"
+ ],
  "list": [
-  {
-   "boxid": "202612150CLE",
-   "away": "SAS",
-   "home": "CLE",
-   "status": "not started",
-   "status_text": "8:00 pm ET",
-   "source": null,
-   "away_score": null,
-   "home_score": null,
-   "final_at": null,
-   "nba_game_id": "0022600366",
-   "espn_event_id": null,
-   "url": null,
-   "problems": []
-  },
   {
    "boxid": "202612150POR",
    "away": "DEN",
    "home": "POR",
-   "status": "not started",
-   "status_text": "11:00 pm ET",
+   "status": "in progress",
+   "status_text": "Q3 6:34",
    "source": null,
    "away_score": null,
    "home_score": null,
@@ -35,6 +22,21 @@
    "nba_game_id": "0022600367",
    "espn_event_id": null,
    "url": null,
+   "problems": []
+  },
+  {
+   "boxid": "202612150CLE",
+   "away": "SAS",
+   "home": "CLE",
+   "status": "final",
+   "status_text": "Final",
+   "source": "nba",
+   "away_score": 117,
+   "home_score": 113,
+   "final_at": "2026-12-16T05:45:56Z",
+   "nba_game_id": "0022600366",
+   "espn_event_id": null,
+   "url": "https://www.nba.com/game/0022600366/box-score",
    "problems": []
   }
  ]
