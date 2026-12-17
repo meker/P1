@@ -1,0 +1,42 @@
+Final: Washington Wizards 114, Boston Celtics 119
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Washington Wizards	Starters	Anthony Davis	38:07	12	26	1	3	6	7	7	12	19	3	1	1	2	1	31
+Washington Wizards	Starters	Trae Young	35:57	5	12	0	4	7	9	2	0	2	12	1	0	6	1	17
+Washington Wizards	Starters	AJ Dybantsa	31:48	7	16	1	2	4	5	1	4	5	4	0	0	2	2	19
+Washington Wizards	Starters	Kyshawn George	29:28	4	11	0	4	1	2	0	2	2	1	4	0	2	5	9
+Washington Wizards	Starters	Alex Sarr	18:13	2	9	0	2	1	1	3	5	8	1	0	1	1	4	5
+Washington Wizards	Reserves	Will Riley	28:14	7	12	1	2	0	0	1	0	1	0	2	0	0	3	15
+Washington Wizards	Reserves	Bilal Coulibaly	24:24	3	7	0	4	0	0	0	3	3	1	3	0	1	4	6
+Washington Wizards	Reserves	Bub Carrington	13:32	3	3	3	3	0	0	2	2	4	1	0	0	2	5	9
+Washington Wizards	Reserves	Khris Middleton	13:27	1	2	1	1	0	0	0	0	0	1	1	0	0	2	3
+Washington Wizards	Reserves	Tre Johnson	6:24	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+Washington Wizards	Reserves	John Ukomadu	0:26	0	0	0	0	0	0	0	0	0	0	0	1	0	1	0
+Washington Wizards	Reserves	Deandre Ayton	Did Not Play
+Washington Wizards	Reserves	Anthony Gill	Did Not Play
+Washington Wizards	Reserves	Tre Mann	Did Not Play
+Washington Wizards	Reserves	Felix Okpara	Did Not Play
+Washington Wizards	Reserves	Tristan Vukčević	Did Not Dress
+Washington Wizards	Reserves	Jamir Watkins	Did Not Dress
+Washington Wizards	Reserves	Justin Champagnie	Did Not Dress
+Washington Wizards	Totals	Team Totals	240	44	98	7	25	19	24	16	28	44	24	12	3	17	28	114
+Boston Celtics	Starters	Jayson Tatum	40:04	12	27	4	13	8	10	3	4	7	6	2	0	6	1	36
+Boston Celtics	Starters	Sam Hauser	34:07	5	12	3	8	0	0	2	2	4	1	0	0	2	2	13
+Boston Celtics	Starters	Neemias Queta	28:25	6	12	0	1	6	8	3	8	11	6	2	4	1	2	18
+Boston Celtics	Starters	Jordan Walsh	25:03	4	5	2	3	2	2	0	4	4	0	0	0	3	2	12
+Boston Celtics	Starters	Devin Carter	6:20	0	2	0	1	0	0	1	1	2	0	0	0	0	1	0
+Boston Celtics	Reserves	Baylor Scheierman	29:49	4	8	2	5	4	4	0	7	7	2	1	0	3	2	14
+Boston Celtics	Reserves	Mike Conley	28:13	3	7	0	2	6	6	2	2	4	8	2	0	3	4	12
+Boston Celtics	Reserves	Mitchell Robinson	19:34	1	1	0	0	7	10	2	3	5	2	1	4	1	2	9
+Boston Celtics	Reserves	Ron Harper Jr.	17:16	2	4	1	3	0	0	0	1	1	2	2	0	0	1	5
+Boston Celtics	Reserves	Hugo González	11:10	0	1	0	1	0	0	1	1	2	0	1	0	2	1	0
+Boston Celtics	Reserves	Chris Cenac Jr.	Did Not Play
+Boston Celtics	Reserves	Luka Garza	Did Not Play
+Boston Celtics	Reserves	Paul George	Did Not Dress
+Boston Celtics	Reserves	Payton Pritchard	Not With Team
+Boston Celtics	Reserves	Derrick White	Did Not Dress
+Boston Celtics	Reserves	Dillon Mitchell	Did Not Dress
+Boston Celtics	Reserves	Amari Williams	Did Not Dress
+Boston Celtics	Totals	Team Totals	240	37	79	12	37	33	40	14	33	47	27	11	8	21	18	119
+```

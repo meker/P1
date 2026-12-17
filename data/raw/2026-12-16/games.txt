@@ -1,0 +1,13 @@
+Washington Wizards|114|Boston Celtics|119|https://www.basketball-reference.com/boxscores/202612160BOS.html|final
+Los Angeles Clippers|86|Charlotte Hornets|109|https://www.basketball-reference.com/boxscores/202612160CHO.html|final
+Phoenix Suns|120|Detroit Pistons|108|https://www.basketball-reference.com/boxscores/202612160DET.html|final
+Cleveland Cavaliers|130|Orlando Magic|112|https://www.basketball-reference.com/boxscores/202612160ORL.html|final
+Golden State Warriors|106|Indiana Pacers|129|https://www.basketball-reference.com/boxscores/202612160IND.html|final
+Dallas Mavericks|124|Brooklyn Nets|118|https://www.basketball-reference.com/boxscores/202612160BRK.html|final
+San Antonio Spurs|106|Toronto Raptors|93|https://www.basketball-reference.com/boxscores/202612160TOR.html|final
+Miami Heat|106|Memphis Grizzlies|113|https://www.basketball-reference.com/boxscores/202612160MEM.html|final
+Utah Jazz|96|Chicago Bulls|131|https://www.basketball-reference.com/boxscores/202612160CHI.html|final
+New York Knicks|114|New Orleans Pelicans|113|https://www.basketball-reference.com/boxscores/202612160NOP.html|final
+Sacramento Kings|102|Oklahoma City Thunder|113|https://www.basketball-reference.com/boxscores/202612160OKC.html|final
+Milwaukee Bucks|111|Houston Rockets|122|https://www.basketball-reference.com/boxscores/202612160HOU.html|final
+Los Angeles Lakers|121|Minnesota Timberwolves|118|https://www.basketball-reference.com/boxscores/202612160MIN.html|final

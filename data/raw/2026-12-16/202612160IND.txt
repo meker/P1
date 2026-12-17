@@ -1,0 +1,42 @@
+Final: Golden State Warriors 106, Indiana Pacers 129
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Golden State Warriors	Starters	Brandin Podziemski	30:46	7	11	2	5	10	11	0	4	4	4	3	0	3	2	26
+Golden State Warriors	Starters	Yaxel Lendeborg	28:57	6	16	1	4	2	4	1	4	5	4	0	0	5	0	15
+Golden State Warriors	Starters	Draymond Green	24:53	0	4	0	4	0	0	2	0	2	5	1	0	2	1	0
+Golden State Warriors	Starters	Gui Santos	24:35	6	12	2	7	2	2	0	2	2	2	0	0	0	2	16
+Golden State Warriors	Starters	Charles Bassey	18:31	2	7	0	0	0	0	3	3	6	2	0	0	0	1	4
+Golden State Warriors	Reserves	Will Richard	21:22	2	4	0	2	2	2	1	2	3	0	2	1	0	1	6
+Golden State Warriors	Reserves	Gary Payton II	17:13	2	5	0	2	0	0	1	3	4	1	0	0	1	1	4
+Golden State Warriors	Reserves	Brandon Williams	16:46	3	6	1	3	4	4	1	2	3	1	1	0	1	1	11
+Golden State Warriors	Reserves	Al Horford	15:28	2	4	1	3	0	0	0	0	0	1	1	0	1	1	5
+Golden State Warriors	Reserves	LJ Cryer	14:47	3	6	2	4	2	2	1	3	4	0	0	0	1	2	10
+Golden State Warriors	Reserves	Georges Niang	13:42	1	6	0	4	0	0	1	2	3	0	0	0	1	2	2
+Golden State Warriors	Reserves	Malevy Leons	7:24	2	3	1	1	1	2	0	0	0	1	2	1	0	2	6
+Golden State Warriors	Reserves	Graham Ike	5:36	0	1	0	1	1	2	1	0	1	2	0	0	1	3	1
+Golden State Warriors	Reserves	Stephen Curry	Did Not Dress
+Golden State Warriors	Reserves	De'Anthony Melton	Did Not Dress
+Golden State Warriors	Reserves	Jimmy Butler III	Did Not Dress
+Golden State Warriors	Reserves	Kristaps Porziņģis	Did Not Dress
+Golden State Warriors	Reserves	Moses Moody	Did Not Dress
+Golden State Warriors	Totals	Team Totals	240	36	85	10	40	24	29	12	25	37	23	10	2	16	19	106
+Indiana Pacers	Starters	Andrew Nembhard	29:12	4	5	0	1	0	0	0	2	2	6	1	0	2	2	8
+Indiana Pacers	Starters	Ivica Zubac	24:05	3	5	0	0	1	2	0	8	8	2	1	0	3	2	7
+Indiana Pacers	Starters	Pascal Siakam	23:24	5	9	1	3	3	4	0	2	2	2	0	1	0	0	14
+Indiana Pacers	Starters	Aaron Nesmith	22:47	5	7	3	5	0	0	1	0	1	2	0	0	4	4	13
+Indiana Pacers	Starters	Tyrese Haliburton	18:52	5	10	2	4	1	2	0	2	2	7	0	1	3	1	13
+Indiana Pacers	Reserves	Kelly Oubre Jr.	30:15	12	18	8	12	1	1	0	2	2	1	0	0	0	1	33
+Indiana Pacers	Reserves	Obi Toppin	23:57	6	7	3	4	0	0	0	4	4	2	1	1	1	2	15
+Indiana Pacers	Reserves	Jalen Slawson	21:09	2	3	1	1	0	0	2	5	7	4	2	1	2	3	5
+Indiana Pacers	Reserves	T.J. McConnell	15:57	4	7	0	0	0	0	0	3	3	7	1	0	2	0	8
+Indiana Pacers	Reserves	Jarace Walker	10:28	2	3	0	1	2	2	0	2	2	2	0	0	1	4	6
+Indiana Pacers	Reserves	Larry Nance Jr.	10:01	0	2	0	1	2	2	1	0	1	1	0	0	0	0	2
+Indiana Pacers	Reserves	Jay Huff	9:53	1	3	0	1	3	3	0	3	3	0	0	0	1	1	5
+Indiana Pacers	Reserves	Quenton Jackson	Did Not Dress
+Indiana Pacers	Reserves	Kobe Brown	Did Not Dress
+Indiana Pacers	Reserves	Ben Sheppard	Did Not Dress
+Indiana Pacers	Reserves	Johnny Furphy	Did Not Dress
+Indiana Pacers	Reserves	Braden Smith	Did Not Dress
+Indiana Pacers	Totals	Team Totals	240	49	79	18	33	13	16	4	33	37	36	6	4	19	20	129
+```
