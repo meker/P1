@@ -2,42 +2,31 @@ Final: Atlanta Hawks 122, Denver Nuggets 115
 
 ```
 team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
-Atlanta Hawks	Starters	Dyson Daniels	35:26	5	9	0	2	2	2	5	6	11	8	5	0	0	3	12
-Atlanta Hawks	Starters	Kingston Flemings	34:30	8	13	2	5	1	1	0	6	6	3	2	0	6	5	19
-Atlanta Hawks	Starters	Nickeil Alexander-Walker	33:25	10	23	5	12	7	7	1	3	4	4	0	1	3	2	32
-Atlanta Hawks	Starters	Luguentz Dort	32:50	3	10	0	6	5	6	2	3	5	4	2	0	2	2	11
-Atlanta Hawks	Starters	Onyeka Okongwu	29:02	7	17	3	8	0	0	2	6	8	2	2	3	1	4	17
-Atlanta Hawks	Reserves	Corey Kispert	24:32	5	12	2	7	4	4	1	3	4	2	0	0	0	1	16
-Atlanta Hawks	Reserves	Zuby Ejiofor	20:15	3	6	2	3	1	4	4	4	8	1	0	3	0	1	9
-Atlanta Hawks	Reserves	Jock Landale	18:42	2	5	0	3	0	2	3	2	5	1	2	0	0	0	4
-Atlanta Hawks	Reserves	Aaron Wiggins	11:18	0	3	0	1	2	2	0	0	0	1	1	0	2	2	2
-Atlanta Hawks	Reserves	RayJ Dennis	Did Not Play
+Atlanta Hawks	Starters	Dyson Daniels	35:00	5	9	0	2	2	2	5	6	11	8	5	0	0	3	12
+Atlanta Hawks	Starters	Kingston Flemings	35:00	8	13	2	5	1	1	0	6	6	3	2	0	6	5	19
+Atlanta Hawks	Starters	Nickeil Alexander-Walker	33:00	10	23	5	12	7	7	1	3	4	4	0	1	3	2	32
+Atlanta Hawks	Starters	Luguentz Dort	33:00	3	10	0	6	5	6	2	3	5	4	2	0	2	2	11
+Atlanta Hawks	Starters	Onyeka Okongwu	29:00	7	17	3	8	0	0	2	6	8	2	2	3	1	4	17
+Atlanta Hawks	Reserves	Corey Kispert	25:00	5	12	2	7	4	4	1	3	4	2	0	0	0	1	16
+Atlanta Hawks	Reserves	Zuby Ejiofor	20:00	3	6	2	3	1	4	4	4	8	1	0	3	0	1	9
+Atlanta Hawks	Reserves	Jock Landale	19:00	2	5	0	3	0	2	3	2	5	1	2	0	0	0	4
+Atlanta Hawks	Reserves	Aaron Wiggins	11:00	0	3	0	1	2	2	0	0	0	1	1	0	2	2	2
 Atlanta Hawks	Reserves	Dorian Finney-Smith	Did Not Play
 Atlanta Hawks	Reserves	Jalen Wilson	Did Not Play
-Atlanta Hawks	Reserves	CJ McCollum	Did Not Dress
-Atlanta Hawks	Reserves	Jalen Johnson	Did Not Dress
-Atlanta Hawks	Reserves	Mouhamed Gueye	Did Not Dress
-Atlanta Hawks	Reserves	Asa Newell	Did Not Dress
-Atlanta Hawks	Reserves	Henri Veesaar	Did Not Dress
-Atlanta Hawks	Reserves	Rafael Castro	Did Not Dress
+Atlanta Hawks	Reserves	RayJ Dennis	Did Not Play
 Atlanta Hawks	Totals	Team Totals	240	43	98	14	47	22	28	18	33	51	26	14	7	14	20	122
-Denver Nuggets	Starters	Jamal Murray	39:07	11	27	4	12	7	7	0	5	5	10	2	1	3	2	33
-Denver Nuggets	Starters	Nikola Jokić	38:52	12	20	2	5	3	5	2	9	11	9	2	1	10	4	29
-Denver Nuggets	Starters	Christian Braun	33:08	3	6	0	1	0	0	2	1	3	3	1	0	2	0	6
-Denver Nuggets	Starters	Trevon Brazile	30:15	5	7	1	3	0	0	2	7	9	0	0	2	0	3	11
-Denver Nuggets	Starters	Cameron Johnson	27:09	3	10	2	7	0	0	1	2	3	1	3	0	0	2	8
-Denver Nuggets	Reserves	Julian Strawther	21:46	4	8	2	5	0	0	0	1	1	2	1	0	2	5	10
-Denver Nuggets	Reserves	DeMar DeRozan	20:51	2	6	0	0	8	9	0	4	4	4	0	1	1	2	12
-Denver Nuggets	Reserves	Marvin Bagley III	19:43	3	4	0	1	0	0	1	4	5	0	0	0	0	3	6
-Denver Nuggets	Reserves	Ryan Nembhard	9:09	0	2	0	2	0	0	0	2	2	2	0	0	0	4	0
+Denver Nuggets	Starters	Nikola Jokić	39:00	12	20	2	5	3	5	2	9	11	9	2	1	10	4	29
+Denver Nuggets	Starters	Jamal Murray	39:00	11	27	4	12	7	7	0	5	5	10	2	1	3	2	33
+Denver Nuggets	Starters	Christian Braun	33:00	3	6	0	1	0	0	2	1	3	3	1	0	2	0	6
+Denver Nuggets	Starters	Trevon Brazile	30:00	5	7	1	3	0	0	2	7	9	0	0	2	0	3	11
+Denver Nuggets	Starters	Cameron Johnson	27:00	3	10	2	7	0	0	1	2	3	1	3	0	0	2	8
+Denver Nuggets	Reserves	Julian Strawther	22:00	4	8	2	5	0	0	0	1	1	2	1	0	2	5	10
+Denver Nuggets	Reserves	DeMar DeRozan	21:00	2	6	0	0	8	9	0	4	4	4	0	1	1	2	12
+Denver Nuggets	Reserves	Marvin Bagley III	20:00	3	4	0	1	0	0	1	4	5	0	0	0	0	3	6
+Denver Nuggets	Reserves	Ryan Nembhard	9:00	0	2	0	2	0	0	0	2	2	2	0	0	0	4	0
 Denver Nuggets	Reserves	Alpha Diallo	Did Not Play
 Denver Nuggets	Reserves	DaRon Holmes	Did Not Play
 Denver Nuggets	Reserves	Bryce Hopkins	Did Not Play
 Denver Nuggets	Reserves	Tyus Jones	Did Not Play
-Denver Nuggets	Reserves	Cam Whitmore	Did Not Dress
-Denver Nuggets	Reserves	Spencer Jones	Did Not Dress
-Denver Nuggets	Reserves	Kris Dunn	Did Not Dress
-Denver Nuggets	Reserves	Derrick Jones Jr.	Did Not Dress
-Denver Nuggets	Reserves	Rui Hachimura	Did Not Dress
 Denver Nuggets	Totals	Team Totals	240	43	90	11	36	18	21	8	35	43	31	9	5	18	25	115
 ```

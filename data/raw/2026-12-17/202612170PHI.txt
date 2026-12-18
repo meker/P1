@@ -2,41 +2,30 @@ Final: Dallas Mavericks 108, Philadelphia 76ers 111
 
 ```
 team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
-Dallas Mavericks	Starters	Cooper Flagg	39:18	7	20	1	4	4	4	4	9	13	13	1	2	10	3	19
+Dallas Mavericks	Starters	Cooper Flagg	39:00	7	20	1	4	4	4	4	9	13	13	1	2	10	3	19
 Dallas Mavericks	Starters	Daniel Gafford	27:00	8	9	0	0	2	2	6	2	8	0	0	0	1	3	18
-Dallas Mavericks	Starters	Caleb Martin	24:09	1	5	0	2	0	0	0	3	3	3	1	0	1	3	2
-Dallas Mavericks	Starters	Zaccharie Risacher	21:43	4	8	2	4	2	2	1	2	3	1	0	1	0	1	12
-Dallas Mavericks	Starters	Morez Johnson Jr.	7:53	1	6	0	0	1	2	2	0	2	1	0	0	0	1	3
-Dallas Mavericks	Reserves	Santi Aldama	39:12	10	15	3	6	0	0	4	5	9	5	0	0	2	3	23
-Dallas Mavericks	Reserves	Naji Marshall	25:22	5	12	1	5	4	4	0	4	4	1	1	0	2	0	15
-Dallas Mavericks	Reserves	Moussa Cissé	19:02	1	2	0	0	0	0	2	7	9	0	1	1	0	3	2
-Dallas Mavericks	Reserves	Walter Clayton Jr.	15:15	4	8	3	7	0	0	0	1	1	4	0	0	2	2	11
-Dallas Mavericks	Reserves	Max Christie	11:50	1	3	1	2	0	0	0	1	1	0	0	0	0	1	3
-Dallas Mavericks	Reserves	Marcus Sasser	9:18	0	3	0	2	0	0	0	0	0	0	1	0	0	1	0
+Dallas Mavericks	Starters	Caleb Martin	24:00	1	5	0	2	0	0	0	3	3	3	1	0	1	3	2
+Dallas Mavericks	Starters	Zaccharie Risacher	22:00	4	8	2	4	2	2	1	2	3	1	0	1	0	1	12
+Dallas Mavericks	Starters	Morez Johnson Jr.	8:00	1	6	0	0	1	2	2	0	2	1	0	0	0	1	3
+Dallas Mavericks	Reserves	Santi Aldama	39:00	10	15	3	6	0	0	4	5	9	5	0	0	2	3	23
+Dallas Mavericks	Reserves	Naji Marshall	25:00	5	12	1	5	4	4	0	4	4	1	1	0	2	0	15
+Dallas Mavericks	Reserves	Moussa Cissé	19:00	1	2	0	0	0	0	2	7	9	0	1	1	0	3	2
+Dallas Mavericks	Reserves	Walter Clayton Jr.	15:00	4	8	3	7	0	0	0	1	1	4	0	0	2	2	11
+Dallas Mavericks	Reserves	Max Christie	12:00	1	3	1	2	0	0	0	1	1	0	0	0	0	1	3
+Dallas Mavericks	Reserves	Marcus Sasser	9:00	0	3	0	2	0	0	0	0	0	0	1	0	0	1	0
 Dallas Mavericks	Reserves	Sergio de Larrea	Did Not Dress
-Dallas Mavericks	Reserves	Jett Howard	Did Not Dress
-Dallas Mavericks	Reserves	Dereck Lively II	Did Not Dress
-Dallas Mavericks	Reserves	Tarik Biberovic	Did Not Dress
-Dallas Mavericks	Reserves	Tobi Lawal	Did Not Dress
-Dallas Mavericks	Reserves	Kyrie Irving	Did Not Dress
-Dallas Mavericks	Reserves	P.J. Washington	Did Not Dress
 Dallas Mavericks	Totals	Team Totals	240	42	91	11	32	13	14	19	34	53	28	5	4	18	21	108
-Philadelphia 76ers	Starters	VJ Edgecombe	39:37	6	13	3	6	1	2	3	2	5	4	4	0	0	2	16
-Philadelphia 76ers	Starters	LeBron James	37:49	7	11	3	4	4	5	0	7	7	6	1	1	2	1	21
-Philadelphia 76ers	Starters	Tyrese Maxey	33:23	9	16	5	8	8	8	0	2	2	4	0	0	0	3	31
-Philadelphia 76ers	Starters	Joel Embiid	31:04	11	19	1	5	7	8	1	2	3	1	3	0	3	5	30
-Philadelphia 76ers	Starters	Jaylen Brown	25:22	3	11	0	4	0	0	0	3	3	2	0	0	1	2	6
-Philadelphia 76ers	Reserves	Dean Wade	23:06	1	1	1	1	0	0	0	5	5	4	1	0	1	1	3
-Philadelphia 76ers	Reserves	Dominick Barlow	17:57	1	3	0	1	0	0	2	2	4	0	0	2	0	1	2
-Philadelphia 76ers	Reserves	Kentavious Caldwell-Pope	15:31	0	3	0	2	0	0	1	0	1	2	1	0	0	0	0
-Philadelphia 76ers	Reserves	Anfernee Simons	11:43	1	4	0	3	0	0	0	1	1	0	0	0	1	1	2
-Philadelphia 76ers	Reserves	Adem Bona	4:28	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Philadelphia 76ers	Starters	VJ Edgecombe	40:00	6	13	3	6	1	2	3	2	5	4	4	0	0	2	16
+Philadelphia 76ers	Starters	LeBron James	38:00	7	11	3	4	4	5	0	7	7	6	1	1	2	1	21
+Philadelphia 76ers	Starters	Tyrese Maxey	33:00	9	16	5	8	8	8	0	2	2	4	0	0	0	3	31
+Philadelphia 76ers	Starters	Joel Embiid	31:00	11	19	1	5	7	8	1	2	3	1	3	0	3	5	30
+Philadelphia 76ers	Starters	Jaylen Brown	25:00	3	11	0	4	0	0	0	3	3	2	0	0	1	2	6
+Philadelphia 76ers	Reserves	Dean Wade	23:00	1	1	1	1	0	0	0	5	5	4	1	0	1	1	3
+Philadelphia 76ers	Reserves	Dominick Barlow	18:00	1	3	0	1	0	0	2	2	4	0	0	2	0	1	2
+Philadelphia 76ers	Reserves	Kentavious Caldwell-Pope	16:00	0	3	0	2	0	0	1	0	1	2	1	0	0	0	0
+Philadelphia 76ers	Reserves	Anfernee Simons	12:00	1	4	0	3	0	0	0	1	1	0	0	0	1	1	2
+Philadelphia 76ers	Reserves	Adem Bona	4:00	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
 Philadelphia 76ers	Reserves	Justin Edwards	Did Not Play
 Philadelphia 76ers	Reserves	Labaron Philon Jr.	Did Not Play
-Philadelphia 76ers	Reserves	Tacko Fall	Did Not Dress
-Philadelphia 76ers	Reserves	Ariel Hukporti	Did Not Dress
-Philadelphia 76ers	Reserves	Caleb Love	Did Not Dress
-Philadelphia 76ers	Reserves	Jabari Walker	Did Not Dress
-Philadelphia 76ers	Reserves	Rayan Rupert	Did Not Dress
 Philadelphia 76ers	Totals	Team Totals	240	39	81	13	34	20	23	7	24	31	23	10	3	8	16	111
 ```

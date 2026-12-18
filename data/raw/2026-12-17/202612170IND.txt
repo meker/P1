@@ -2,40 +2,33 @@ Final: Portland Trail Blazers 108, Indiana Pacers 100
 
 ```
 team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
-Portland Trail Blazers	Starters	Toumani Camara	36:59	6	10	6	10	0	0	0	6	6	0	0	0	2	2	18
-Portland Trail Blazers	Starters	Ja Morant	36:19	10	17	1	4	0	0	1	4	5	13	2	0	5	4	21
-Portland Trail Blazers	Starters	Deni Avdija	36:06	8	20	1	8	5	9	2	8	10	7	0	0	3	3	22
-Portland Trail Blazers	Starters	Jayson Kent	33:55	4	10	4	10	2	2	1	3	4	1	0	0	2	3	14
-Portland Trail Blazers	Starters	Donovan Clingan	30:03	3	7	0	1	3	4	3	6	9	3	1	5	2	3	9
-Portland Trail Blazers	Reserves	Sidy Cissoko	27:22	2	4	2	4	2	2	1	3	4	0	0	0	0	2	8
-Portland Trail Blazers	Reserves	Scoot Henderson	21:58	2	10	2	8	0	0	0	1	1	4	2	0	2	4	6
-Portland Trail Blazers	Reserves	Robert Williams III	15:19	5	6	0	0	0	0	4	3	7	1	1	1	2	2	10
-Portland Trail Blazers	Reserves	Chris Youngblood	1:59	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Portland Trail Blazers	Starters	Toumani Camara	37:00	6	10	6	10	0	0	0	6	6	0	0	0	2	2	18
+Portland Trail Blazers	Starters	Deni Avdija	36:00	8	20	1	8	5	9	2	8	10	7	0	0	3	3	22
+Portland Trail Blazers	Starters	Ja Morant	36:00	10	17	1	4	0	0	1	4	5	13	2	0	5	4	21
+Portland Trail Blazers	Starters	Jayson Kent	34:00	4	10	4	10	2	2	1	3	4	1	0	0	2	3	14
+Portland Trail Blazers	Starters	Donovan Clingan	30:00	3	7	0	1	3	4	3	6	9	3	1	5	2	3	9
+Portland Trail Blazers	Reserves	Sidy Cissoko	27:00	2	4	2	4	2	2	1	3	4	0	0	0	0	2	8
+Portland Trail Blazers	Reserves	Scoot Henderson	22:00	2	10	2	8	0	0	0	1	1	4	2	0	2	4	6
+Portland Trail Blazers	Reserves	Robert Williams III	15:00	5	6	0	0	0	0	4	3	7	1	1	1	2	2	10
+Portland Trail Blazers	Reserves	Chris Youngblood	2:00	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Portland Trail Blazers	Reserves	John Tonje	Did Not Play
+Portland Trail Blazers	Reserves	Micah Potter	Did Not Play
 Portland Trail Blazers	Reserves	Branden Carlson	Did Not Play
 Portland Trail Blazers	Reserves	Yang Hansen	Did Not Dress
 Portland Trail Blazers	Reserves	Jrue Holiday	Did Not Dress
-Portland Trail Blazers	Reserves	Micah Potter	Did Not Play
-Portland Trail Blazers	Reserves	John Tonje	Did Not Play
-Portland Trail Blazers	Reserves	Vít Krejčí	Did Not Dress
-Portland Trail Blazers	Reserves	Shaedon Sharpe	Did Not Dress
-Portland Trail Blazers	Reserves	Damian Lillard	Did Not Dress
-Portland Trail Blazers	Totals	Team Totals	240	40	84	16	45	12	17	12	34	46	29	6	6	18	23	108
-Indiana Pacers	Starters	Andrew Nembhard	36:41	2	8	2	6	4	4	1	4	5	9	1	0	2	0	10
-Indiana Pacers	Starters	Pascal Siakam	36:26	7	16	1	6	3	4	0	1	1	3	0	1	2	3	18
-Indiana Pacers	Starters	Aaron Nesmith	32:59	7	11	3	4	5	6	1	1	2	1	1	0	1	3	22
-Indiana Pacers	Starters	Ivica Zubac	27:46	7	12	0	0	2	2	3	7	10	2	1	0	1	2	16
-Indiana Pacers	Starters	Braden Smith	6:10	0	0	0	0	0	0	0	1	1	1	0	0	2	0	0
-Indiana Pacers	Reserves	Jalen Slawson	27:07	3	6	1	2	1	2	4	5	9	4	2	1	0	2	8
-Indiana Pacers	Reserves	Kelly Oubre Jr.	24:18	4	11	0	6	1	4	0	3	3	0	2	0	1	4	9
-Indiana Pacers	Reserves	Obi Toppin	21:06	3	9	3	8	0	0	0	1	1	2	0	0	2	2	9
-Indiana Pacers	Reserves	T.J. McConnell	15:38	3	6	0	0	0	1	0	1	1	3	2	0	1	0	6
-Indiana Pacers	Reserves	Jay Huff	9:35	0	3	0	3	0	0	0	1	1	1	0	1	0	0	0
-Indiana Pacers	Reserves	Jarace Walker	1:07	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-Indiana Pacers	Reserves	Kobe Brown	1:07	1	2	0	0	0	0	1	0	1	0	0	0	0	0	2
+Portland Trail Blazers	Totals	Team Totals	240	40	84	16	45	12	17	12	34	46	29	6	6	19	23	108
+Indiana Pacers	Starters	Andrew Nembhard	37:00	2	8	2	6	4	4	1	4	5	9	1	0	2	0	10
+Indiana Pacers	Starters	Pascal Siakam	36:00	7	16	1	6	3	4	0	1	1	3	0	1	2	3	18
+Indiana Pacers	Starters	Aaron Nesmith	33:00	7	11	3	4	5	6	1	1	2	1	1	0	1	3	22
+Indiana Pacers	Starters	Ivica Zubac	28:00	7	12	0	0	2	2	3	7	10	2	1	0	1	2	16
+Indiana Pacers	Starters	Braden Smith	6:00	0	0	0	0	0	0	0	1	1	1	0	0	2	0	0
+Indiana Pacers	Reserves	Jalen Slawson	27:00	3	6	1	2	1	2	4	5	9	4	2	1	0	2	8
+Indiana Pacers	Reserves	Kelly Oubre Jr.	24:00	4	11	0	6	1	4	0	3	3	0	2	0	1	4	9
+Indiana Pacers	Reserves	Obi Toppin	21:00	3	9	3	8	0	0	0	1	1	2	0	0	2	2	9
+Indiana Pacers	Reserves	T.J. McConnell	16:00	3	6	0	0	0	1	0	1	1	3	2	0	1	0	6
+Indiana Pacers	Reserves	Jay Huff	10:00	0	3	0	3	0	0	0	1	1	1	0	1	0	0	0
+Indiana Pacers	Reserves	Jarace Walker	1:00	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Indiana Pacers	Reserves	Kobe Brown	1:00	1	2	0	0	0	0	1	0	1	0	0	0	0	0	2
 Indiana Pacers	Reserves	Larry Nance Jr.	Did Not Play
-Indiana Pacers	Reserves	Tyrese Haliburton	Did Not Dress
-Indiana Pacers	Reserves	Quenton Jackson	Did Not Dress
-Indiana Pacers	Reserves	Ben Sheppard	Did Not Dress
-Indiana Pacers	Reserves	Johnny Furphy	Did Not Dress
 Indiana Pacers	Totals	Team Totals	240	37	84	10	35	16	23	10	25	35	26	9	3	12	16	100
 ```
