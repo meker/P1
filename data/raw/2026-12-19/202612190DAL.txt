@@ -1,0 +1,43 @@
+Final: Chicago Bulls 107, Dallas Mavericks 128
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Chicago Bulls	Starters	Norman Powell	25:34	5	13	2	4	4	5	1	3	4	0	2	0	2	1	16
+Chicago Bulls	Starters	Matas Buzelis	24:50	5	8	3	4	6	6	1	2	3	0	2	1	1	5	19
+Chicago Bulls	Starters	Isaac Okoro	24:06	1	5	0	3	0	0	0	4	4	0	0	0	1	4	2
+Chicago Bulls	Starters	Josh Giddey	23:59	1	11	0	7	0	0	2	2	4	6	0	0	3	0	2
+Chicago Bulls	Starters	Nic Claxton	21:43	2	5	0	1	2	2	3	1	4	1	0	0	1	2	6
+Chicago Bulls	Reserves	Patrick Williams	26:58	3	7	2	3	0	0	2	4	6	5	1	3	0	2	8
+Chicago Bulls	Reserves	Tre Jones	20:59	7	9	1	2	8	10	0	1	1	5	0	0	1	1	23
+Chicago Bulls	Reserves	Leonard Miller	20:32	7	10	1	3	0	0	1	3	4	2	2	1	1	4	15
+Chicago Bulls	Reserves	Buddy Hield	17:49	1	7	1	5	0	0	0	4	4	3	1	2	1	3	3
+Chicago Bulls	Reserves	Zach Collins	15:34	2	3	2	3	0	0	0	1	1	0	0	0	2	1	6
+Chicago Bulls	Reserves	Jordan Hawkins	10:17	2	3	0	1	0	0	0	0	0	1	1	0	1	0	4
+Chicago Bulls	Reserves	Dailyn Swain	7:39	0	1	0	1	3	4	0	0	0	1	1	0	0	1	3
+Chicago Bulls	Reserves	Jalen Smith	Did Not Dress
+Chicago Bulls	Reserves	Drew Peterson	Did Not Dress
+Chicago Bulls	Reserves	Noa Essengue	Did Not Dress
+Chicago Bulls	Reserves	Caleb Wilson	Did Not Dress
+Chicago Bulls	Reserves	Tobe Awaka	Did Not Dress
+Chicago Bulls	Reserves	Jaylin Sellers	Did Not Dress
+Chicago Bulls	Totals	Team Totals	240	36	82	12	37	23	27	10	25	35	24	10	7	14	24	107
+Dallas Mavericks	Starters	Morez Johnson Jr.	34:46	6	10	0	1	2	2	2	7	9	5	1	3	0	2	14
+Dallas Mavericks	Starters	Cooper Flagg	33:27	18	24	2	5	10	12	0	7	7	8	3	2	4	5	48
+Dallas Mavericks	Starters	Zaccharie Risacher	33:04	7	10	1	3	0	0	3	2	5	2	1	0	0	4	15
+Dallas Mavericks	Starters	Caleb Martin	28:07	3	10	1	6	0	0	0	3	3	5	1	2	0	1	7
+Dallas Mavericks	Starters	Daniel Gafford	19:56	2	4	1	1	2	4	1	4	5	0	1	0	2	0	7
+Dallas Mavericks	Reserves	Santi Aldama	24:50	3	10	1	3	0	0	1	7	8	4	1	0	2	3	7
+Dallas Mavericks	Reserves	Naji Marshall	23:01	5	10	0	2	0	0	1	4	5	2	2	0	1	1	10
+Dallas Mavericks	Reserves	Walter Clayton Jr.	18:36	3	6	2	4	6	6	0	0	0	2	0	1	2	3	14
+Dallas Mavericks	Reserves	Max Christie	12:18	1	1	0	0	1	2	0	2	2	0	0	0	1	0	3
+Dallas Mavericks	Reserves	Moussa Cissé	10:11	1	6	0	0	1	2	6	0	6	1	0	0	0	0	3
+Dallas Mavericks	Reserves	Marcus Sasser	1:44	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+Dallas Mavericks	Reserves	Sergio de Larrea	Did Not Dress
+Dallas Mavericks	Reserves	Tobi Lawal	Did Not Dress
+Dallas Mavericks	Reserves	Tarik Biberovic	Did Not Dress
+Dallas Mavericks	Reserves	Jett Howard	Did Not Dress
+Dallas Mavericks	Reserves	Dereck Lively II	Did Not Dress
+Dallas Mavericks	Reserves	Kyrie Irving	Did Not Dress
+Dallas Mavericks	Reserves	P.J. Washington	Did Not Dress
+Dallas Mavericks	Totals	Team Totals	240	49	91	8	25	22	28	14	36	50	29	10	8	13	19	128
+```

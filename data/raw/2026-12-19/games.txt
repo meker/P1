@@ -1,0 +1,4 @@
+Portland Trail Blazers|119|Charlotte Hornets|108|https://www.basketball-reference.com/boxscores/202612190CHO.html|final
+Orlando Magic|91|Atlanta Hawks|99|https://www.basketball-reference.com/boxscores/202612190ATL.html|final
+Chicago Bulls|107|Dallas Mavericks|128|https://www.basketball-reference.com/boxscores/202612190DAL.html|final
+Los Angeles Lakers|114|Denver Nuggets|106|https://www.basketball-reference.com/boxscores/202612190DEN.html|final
