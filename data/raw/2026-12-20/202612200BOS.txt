@@ -1,0 +1,42 @@
+Final: Detroit Pistons 115, Boston Celtics 118
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Detroit Pistons	Starters	Duncan Robinson	34:01	5	10	5	8	0	0	1	2	3	6	1	0	0	1	15
+Detroit Pistons	Starters	Daniss Jenkins	31:10	8	12	4	8	3	3	0	1	1	4	1	0	4	1	23
+Detroit Pistons	Starters	John Collins	30:10	5	14	3	7	3	4	3	7	10	4	0	0	1	2	16
+Detroit Pistons	Starters	Ausar Thompson	29:51	5	12	0	0	2	4	2	6	8	7	2	0	2	5	12
+Detroit Pistons	Starters	Isaiah Joe	26:38	1	6	0	3	4	4	1	3	4	1	0	0	1	2	6
+Detroit Pistons	Reserves	Kevin Huerter	28:42	6	9	3	5	0	0	0	2	2	6	2	1	1	2	15
+Detroit Pistons	Reserves	Ronald Holland II	18:24	3	8	1	3	0	0	0	4	4	2	0	0	1	3	7
+Detroit Pistons	Reserves	Paul Reed	17:51	2	7	0	3	0	0	2	3	5	1	1	1	0	4	4
+Detroit Pistons	Reserves	Ebuka Okorie	16:24	5	9	2	3	2	4	0	0	0	1	1	0	1	2	14
+Detroit Pistons	Reserves	Javonte Green	6:49	1	5	0	2	1	1	0	0	0	0	0	0	0	1	3
+Detroit Pistons	Reserves	Elijah Harkless	Did Not Play
+Detroit Pistons	Reserves	Chaz Lanier	Did Not Play
+Detroit Pistons	Reserves	Tolu Smith	Did Not Play
+Detroit Pistons	Reserves	Taurean Prince	Did Not Dress
+Detroit Pistons	Reserves	Cade Cunningham	Did Not Dress
+Detroit Pistons	Reserves	Jalen Duren	Did Not Dress
+Detroit Pistons	Reserves	Ugonna Onyenso	Did Not Dress
+Detroit Pistons	Reserves	Isaac Jones	Did Not Dress
+Detroit Pistons	Totals	Team Totals	240	41	92	18	42	15	20	9	28	37	32	8	2	11	23	115
+Boston Celtics	Starters	Jayson Tatum	35:56	11	26	4	10	9	11	2	7	9	4	1	1	4	2	35
+Boston Celtics	Starters	Derrick White	35:30	6	16	3	9	1	1	0	5	5	7	0	1	2	2	16
+Boston Celtics	Starters	Paul George	32:27	12	18	6	11	0	0	0	4	4	2	1	0	4	4	30
+Boston Celtics	Starters	Luka Garza	19:54	2	2	2	2	0	0	1	2	3	0	1	1	0	3	6
+Boston Celtics	Starters	Jordan Walsh	19:06	0	0	0	0	2	2	2	2	4	1	0	0	1	0	2
+Boston Celtics	Reserves	Payton Pritchard	30:38	4	12	2	6	2	4	0	2	2	4	1	0	0	2	12
+Boston Celtics	Reserves	Mitchell Robinson	26:25	4	4	0	0	4	6	4	7	11	4	0	5	1	2	12
+Boston Celtics	Reserves	Baylor Scheierman	18:29	1	2	0	1	0	0	2	7	9	1	0	0	1	3	2
+Boston Celtics	Reserves	Sam Hauser	12:30	1	4	1	3	0	0	0	0	0	4	0	0	1	0	3
+Boston Celtics	Reserves	Hugo González	9:05	0	4	0	1	0	0	1	4	5	0	0	0	1	0	0
+Boston Celtics	Reserves	Mike Conley	Did Not Play
+Boston Celtics	Reserves	Ron Harper Jr.	Did Not Play
+Boston Celtics	Reserves	Amari Williams	Did Not Play
+Boston Celtics	Reserves	Dillon Mitchell	Did Not Dress
+Boston Celtics	Reserves	Devin Carter	Did Not Dress
+Boston Celtics	Reserves	Neemias Queta	Did Not Dress
+Boston Celtics	Reserves	Christopher Cenac Jr.	Did Not Dress
+Boston Celtics	Totals	Team Totals	240	41	88	18	43	18	24	12	40	52	27	4	8	15	18	118
+```

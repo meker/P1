@@ -1,0 +1,10 @@
+Washington Wizards|102|Brooklyn Nets|105|https://www.basketball-reference.com/boxscores/202612200BRK.html|final
+Houston Rockets|106|Toronto Raptors|108|https://www.basketball-reference.com/boxscores/202612200TOR.html|final
+Phoenix Suns|105|Memphis Grizzlies|96|https://www.basketball-reference.com/boxscores/202612200MEM.html|final
+Sacramento Kings|107|Miami Heat|119|https://www.basketball-reference.com/boxscores/202612200MIA.html|final
+Utah Jazz|115|Cleveland Cavaliers|119|https://www.basketball-reference.com/boxscores/202612200CLE.html|final
+Oklahoma City Thunder|120|Atlanta Hawks|110|https://www.basketball-reference.com/boxscores/202612200ATL.html|final
+San Antonio Spurs|109|New Orleans Pelicans|96|https://www.basketball-reference.com/boxscores/202612200NOP.html|final
+Detroit Pistons|115|Boston Celtics|118|https://www.basketball-reference.com/boxscores/202612200BOS.html|final
+Golden State Warriors|116|Milwaukee Bucks|101|https://www.basketball-reference.com/boxscores/202612200MIL.html|final
+Indiana Pacers|132|Los Angeles Clippers|124|https://www.basketball-reference.com/boxscores/202612200LAC.html|final

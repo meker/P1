@@ -1,0 +1,43 @@
+Final: Washington Wizards 102, Brooklyn Nets 105
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Washington Wizards	Starters	Trae Young	37:23	6	15	5	12	4	5	1	2	3	9	0	0	5	1	21
+Washington Wizards	Starters	AJ Dybantsa	36:34	2	8	0	1	6	9	1	8	9	6	3	1	4	1	10
+Washington Wizards	Starters	Anthony Davis	35:23	8	15	0	1	7	8	3	6	9	3	3	3	1	1	23
+Washington Wizards	Starters	Kyshawn George	33:17	6	13	3	6	3	4	1	2	3	1	0	1	4	5	18
+Washington Wizards	Starters	Alex Sarr	28:01	4	10	2	5	1	2	1	8	9	2	1	2	1	4	11
+Washington Wizards	Reserves	Will Riley	22:03	2	4	0	1	0	0	0	1	1	0	0	0	0	3	4
+Washington Wizards	Reserves	Bilal Coulibaly	16:56	1	1	0	0	0	0	0	2	2	1	0	0	1	2	2
+Washington Wizards	Reserves	Bub Carrington	14:49	3	6	2	4	0	0	0	2	2	0	1	0	0	2	8
+Washington Wizards	Reserves	Khris Middleton	13:04	1	3	0	2	0	0	0	3	3	0	2	0	3	0	2
+Washington Wizards	Reserves	Tre Mann	2:32	1	1	1	1	0	0	0	0	0	0	0	0	0	0	3
+Washington Wizards	Reserves	Deandre Ayton	Did Not Play
+Washington Wizards	Reserves	Anthony Gill	Did Not Play
+Washington Wizards	Reserves	Felix Okpara	Did Not Dress
+Washington Wizards	Reserves	Justin Champagnie	Did Not Dress
+Washington Wizards	Reserves	Tristan Vukčević	Did Not Dress
+Washington Wizards	Reserves	Jamir Watkins	Did Not Dress
+Washington Wizards	Reserves	John Ukomadu	Did Not Dress
+Washington Wizards	Reserves	Tre Johnson	Did Not Dress
+Washington Wizards	Totals	Team Totals	240	34	76	13	33	21	28	7	34	41	22	10	7	19	19	102
+Brooklyn Nets	Starters	Julius Randle	37:49	6	16	2	6	1	4	0	8	8	8	0	0	3	1	15
+Brooklyn Nets	Starters	Trey Murphy III	33:18	6	9	5	8	5	6	0	0	0	2	2	0	1	3	22
+Brooklyn Nets	Starters	Mikel Brown Jr.	31:59	7	14	4	7	2	2	1	7	8	4	1	0	3	2	20
+Brooklyn Nets	Starters	Day'Ron Sharpe	26:39	5	7	1	1	0	0	3	3	6	2	0	0	2	5	11
+Brooklyn Nets	Starters	Danny Wolf	21:09	2	8	1	3	0	0	0	3	3	1	3	0	0	1	5
+Brooklyn Nets	Reserves	Egor Dëmin	25:15	6	13	5	8	0	0	3	3	6	4	2	1	1	3	17
+Brooklyn Nets	Reserves	Keon Ellis	18:04	1	2	0	1	1	2	0	0	0	0	2	0	2	2	3
+Brooklyn Nets	Reserves	Jordan Poole	15:48	1	4	1	2	0	0	0	1	1	1	0	1	4	1	3
+Brooklyn Nets	Reserves	Moritz Wagner	12:48	2	7	0	1	1	2	2	4	6	4	1	1	0	2	5
+Brooklyn Nets	Reserves	Noah Clowney	8:38	0	3	0	1	0	0	0	1	1	0	0	0	0	1	0
+Brooklyn Nets	Reserves	Grant Nelson	8:33	2	2	0	0	0	0	1	0	1	1	1	0	0	3	4
+Brooklyn Nets	Reserves	Tyler Bilodeau	Did Not Play
+Brooklyn Nets	Reserves	Josh Minott	Did Not Play
+Brooklyn Nets	Reserves	Nolan Traoré	Did Not Dress
+Brooklyn Nets	Reserves	Ben Saraf	Did Not Dress
+Brooklyn Nets	Reserves	Drake Powell	Did Not Dress
+Brooklyn Nets	Reserves	Chaney Johnson	Did Not Dress
+Brooklyn Nets	Reserves	Joshua Jefferson	Did Not Dress
+Brooklyn Nets	Totals	Team Totals	240	38	85	19	38	10	16	10	30	40	27	12	3	16	24	105
+```

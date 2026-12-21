@@ -1,0 +1,42 @@
+Final: San Antonio Spurs 109, New Orleans Pelicans 96
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+San Antonio Spurs	Starters	Victor Wembanyama	34:48	8	17	0	3	11	12	2	10	12	1	0	4	3	4	27
+San Antonio Spurs	Starters	Dylan Harper	33:41	5	13	0	4	3	4	1	6	7	7	0	0	3	1	13
+San Antonio Spurs	Starters	Julian Champagnie	33:19	6	12	4	10	8	9	2	7	9	1	1	0	1	1	24
+San Antonio Spurs	Starters	Stephon Castle	31:38	7	17	2	4	0	0	0	4	4	9	2	1	3	3	16
+San Antonio Spurs	Starters	Devin Vassell	31:12	8	15	3	7	2	2	1	5	6	5	2	0	0	2	21
+San Antonio Spurs	Reserves	Carter Bryant	29:59	2	9	1	7	0	0	5	2	7	2	3	1	1	2	5
+San Antonio Spurs	Reserves	Harrison Barnes	19:30	1	4	1	4	0	0	1	0	1	1	2	0	0	0	3
+San Antonio Spurs	Reserves	Luke Kornet	12:33	0	1	0	0	0	0	0	3	3	0	0	0	0	4	0
+San Antonio Spurs	Reserves	Jordan McLaughlin	8:02	0	3	0	1	0	0	2	1	3	1	1	0	0	1	0
+San Antonio Spurs	Reserves	Ja'Kobi Gillespie	4:00	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+San Antonio Spurs	Reserves	Tarris Reed Jr.	0:39	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0
+San Antonio Spurs	Reserves	David Jones Garcia	0:39	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+San Antonio Spurs	Reserves	Maliq Brown	Did Not Dress
+San Antonio Spurs	Reserves	Tobias Harris	Did Not Dress
+San Antonio Spurs	Reserves	De'Aaron Fox	Did Not Dress
+San Antonio Spurs	Reserves	Keldon Johnson	Did Not Dress
+San Antonio Spurs	Reserves	Jayden Quaintance	Did Not Dress
+San Antonio Spurs	Totals	Team Totals	240	37	91	11	40	24	27	14	39	53	27	11	6	11	18	109
+New Orleans Pelicans	Starters	Zion Williamson	39:40	7	16	1	1	2	4	1	3	4	3	1	2	2	4	17
+New Orleans Pelicans	Starters	Jeremiah Fears	36:35	5	16	2	4	0	0	0	3	3	2	0	0	3	3	12
+New Orleans Pelicans	Starters	Jalen Green	31:57	5	17	3	9	2	2	0	5	5	5	2	0	1	1	15
+New Orleans Pelicans	Starters	Michael Porter Jr.	29:49	4	10	0	4	4	4	4	7	11	3	1	0	2	1	12
+New Orleans Pelicans	Starters	Yves Missi	19:18	4	8	0	0	1	2	6	3	9	1	0	1	1	0	9
+New Orleans Pelicans	Reserves	Derik Queen	24:28	3	8	0	2	2	6	2	8	10	1	0	1	1	3	8
+New Orleans Pelicans	Reserves	Bryce McGowens	22:38	4	7	1	1	4	5	0	3	3	3	0	0	2	3	13
+New Orleans Pelicans	Reserves	Saddiq Bey	16:30	3	7	1	3	1	1	1	1	2	0	0	0	0	2	8
+New Orleans Pelicans	Reserves	Terance Mann	9:36	1	1	0	0	0	0	0	1	1	0	0	0	0	2	2
+New Orleans Pelicans	Reserves	Herbert Jones	9:29	0	0	0	0	0	0	0	0	0	1	0	0	1	3	0
+New Orleans Pelicans	Reserves	DeAndre Jordan	Did Not Play
+New Orleans Pelicans	Reserves	Trendon Watford	Did Not Dress
+New Orleans Pelicans	Reserves	Bennedict Mathurin	Did Not Dress
+New Orleans Pelicans	Reserves	Karlo Matković	Did Not Dress
+New Orleans Pelicans	Reserves	AJ Johnson	Did Not Dress
+New Orleans Pelicans	Reserves	Julian Reese	Did Not Dress
+New Orleans Pelicans	Reserves	Jaron Pierre Jr.	Did Not Dress
+New Orleans Pelicans	Reserves	Malik Dia	Did Not Dress
+New Orleans Pelicans	Totals	Team Totals	240	36	90	8	24	16	24	14	34	48	19	4	4	13	22	96
+```
