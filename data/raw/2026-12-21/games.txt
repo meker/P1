@@ -1,4 +1,3 @@
-Denver Nuggets||Los Angeles Clippers|||not final
 Philadelphia 76ers|96|Charlotte Hornets|107|https://www.basketball-reference.com/boxscores/202612210CHO.html|final
 New York Knicks|100|Cleveland Cavaliers|107|https://www.basketball-reference.com/boxscores/202612210CLE.html|final
 Sacramento Kings|103|Orlando Magic|136|https://www.basketball-reference.com/boxscores/202612210ORL.html|final
@@ -8,3 +7,4 @@ Phoenix Suns|119|Minnesota Timberwolves|113|https://www.basketball-reference.com
 Milwaukee Bucks|103|San Antonio Spurs|118|https://www.basketball-reference.com/boxscores/202612210SAS.html|final
 Memphis Grizzlies|102|New Orleans Pelicans|90|https://www.basketball-reference.com/boxscores/202612210NOP.html|final
 Indiana Pacers|108|Los Angeles Lakers|109|https://www.basketball-reference.com/boxscores/202612210LAL.html|final
+Denver Nuggets|126|Los Angeles Clippers|88|https://www.basketball-reference.com/boxscores/202612210LAC.html|final
