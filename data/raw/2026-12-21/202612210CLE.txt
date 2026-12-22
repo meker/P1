@@ -1,0 +1,41 @@
+Final: New York Knicks 100, Cleveland Cavaliers 107
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+New York Knicks	Starters	Karl-Anthony Towns	36:25	8	12	2	4	4	5	5	14	19	6	0	1	4	1	22
+New York Knicks	Starters	Mikal Bridges	36:20	6	15	2	8	0	0	1	5	6	5	3	1	1	1	14
+New York Knicks	Starters	Josh Hart	34:44	2	11	2	9	3	4	2	6	8	4	2	1	3	4	9
+New York Knicks	Starters	OG Anunoby	34:24	6	15	3	9	0	0	1	4	5	3	0	0	1	1	15
+New York Knicks	Starters	Tyler Kolek	19:56	4	11	3	6	2	2	1	0	1	2	0	0	1	3	13
+New York Knicks	Reserves	Jose Alvarado	29:11	4	6	2	4	0	0	2	1	3	5	1	1	2	4	10
+New York Knicks	Reserves	Dalton Knecht	17:26	1	5	1	4	0	0	0	3	3	0	0	0	0	0	3
+New York Knicks	Reserves	Pacôme Dadiet	13:50	3	8	3	8	3	4	0	0	0	1	1	0	0	0	12
+New York Knicks	Reserves	James Wiseman	11:35	1	2	0	0	0	0	0	2	2	0	0	0	1	1	2
+New York Knicks	Reserves	Jaden Akins	6:10	0	1	0	1	0	0	0	0	0	0	0	0	0	1	0
+New York Knicks	Reserves	Andre Drummond	Did Not Play
+New York Knicks	Reserves	Tyler Nickel	Did Not Dress
+New York Knicks	Reserves	Mohamed Diawara	Did Not Dress
+New York Knicks	Reserves	Jordan Clarkson	Did Not Dress
+New York Knicks	Reserves	Jalen Brunson	Did Not Dress
+New York Knicks	Reserves	Landry Shamet	Did Not Dress
+New York Knicks	Reserves	Miles McBride	Did Not Dress
+New York Knicks	Totals	Team Totals	240	35	86	18	53	12	15	12	35	47	26	7	4	13	16	100
+Cleveland Cavaliers	Starters	Evan Mobley	35:43	9	12	4	4	0	0	3	9	12	3	0	0	2	3	22
+Cleveland Cavaliers	Starters	Donovan Mitchell	35:18	6	17	2	9	4	4	1	3	4	7	0	0	3	2	18
+Cleveland Cavaliers	Starters	James Harden	35:00	4	11	3	9	6	7	0	2	2	7	1	1	4	1	17
+Cleveland Cavaliers	Starters	Sam Merrill	34:19	9	14	8	13	0	0	1	1	2	2	1	0	0	0	26
+Cleveland Cavaliers	Starters	Jarrett Allen	31:47	4	7	0	2	3	4	1	10	11	5	1	1	0	0	11
+Cleveland Cavaliers	Reserves	Craig Porter Jr.	28:48	0	6	0	4	0	0	1	7	8	3	0	1	2	1	0
+Cleveland Cavaliers	Reserves	Meleek Thomas	18:24	2	10	1	8	0	0	1	3	4	3	1	0	0	1	5
+Cleveland Cavaliers	Reserves	Thomas Bryant	17:18	3	6	2	4	0	0	1	1	2	0	0	0	0	2	8
+Cleveland Cavaliers	Reserves	Norchad Omier	3:23	0	1	0	1	0	0	0	2	2	0	0	0	0	1	0
+Cleveland Cavaliers	Reserves	Mario Hezonja	Did Not Play
+Cleveland Cavaliers	Reserves	Tyrese Proctor	Did Not Play
+Cleveland Cavaliers	Reserves	Jaylon Tyson	Did Not Play
+Cleveland Cavaliers	Reserves	Peyton Watson	Did Not Dress
+Cleveland Cavaliers	Reserves	Khalifa Diop	Did Not Dress
+Cleveland Cavaliers	Reserves	Nae'Qwan Tomlin	Did Not Dress
+Cleveland Cavaliers	Reserves	Zack Austin	Did Not Dress
+Cleveland Cavaliers	Reserves	Ernest Udeh Jr.	Did Not Dress
+Cleveland Cavaliers	Totals	Team Totals	240	37	84	20	54	13	15	9	38	47	30	4	3	11	11	107
+```

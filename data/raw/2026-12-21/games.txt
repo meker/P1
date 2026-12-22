@@ -1,10 +1,10 @@
-Philadelphia 76ers||Charlotte Hornets|||not final
-New York Knicks||Cleveland Cavaliers|||not final
-Sacramento Kings||Orlando Magic|||not final
-Portland Trail Blazers||Brooklyn Nets|||not final
-Chicago Bulls||Miami Heat|||not final
-Phoenix Suns||Minnesota Timberwolves|||not final
-Milwaukee Bucks||San Antonio Spurs|||not final
-Memphis Grizzlies||New Orleans Pelicans|||not final
-Indiana Pacers||Los Angeles Lakers|||not final
 Denver Nuggets||Los Angeles Clippers|||not final
+Philadelphia 76ers|96|Charlotte Hornets|107|https://www.basketball-reference.com/boxscores/202612210CHO.html|final
+New York Knicks|100|Cleveland Cavaliers|107|https://www.basketball-reference.com/boxscores/202612210CLE.html|final
+Sacramento Kings|103|Orlando Magic|136|https://www.basketball-reference.com/boxscores/202612210ORL.html|final
+Portland Trail Blazers|95|Brooklyn Nets|112|https://www.basketball-reference.com/boxscores/202612210BRK.html|final
+Chicago Bulls|122|Miami Heat|128|https://www.basketball-reference.com/boxscores/202612210MIA.html|final
+Phoenix Suns|119|Minnesota Timberwolves|113|https://www.basketball-reference.com/boxscores/202612210MIN.html|final
+Milwaukee Bucks|103|San Antonio Spurs|118|https://www.basketball-reference.com/boxscores/202612210SAS.html|final
+Memphis Grizzlies|102|New Orleans Pelicans|90|https://www.basketball-reference.com/boxscores/202612210NOP.html|final
+Indiana Pacers|108|Los Angeles Lakers|109|https://www.basketball-reference.com/boxscores/202612210LAL.html|final

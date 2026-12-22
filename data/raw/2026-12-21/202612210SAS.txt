@@ -1,0 +1,42 @@
+Final: Milwaukee Bucks 103, San Antonio Spurs 118
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Milwaukee Bucks	Starters	Ryan Rollins	33:01	8	17	2	7	2	2	0	3	3	6	3	0	3	3	20
+Milwaukee Bucks	Starters	Brayden Burries	32:47	6	14	3	7	3	3	3	2	5	1	0	0	2	4	18
+Milwaukee Bucks	Starters	AJ Green	31:16	5	14	5	13	0	0	1	3	4	1	0	0	0	1	15
+Milwaukee Bucks	Starters	Pete Nance	29:33	2	6	0	4	1	1	2	1	3	2	0	0	2	2	5
+Milwaukee Bucks	Starters	Kel'el Ware	25:25	5	9	1	3	1	5	2	8	10	2	2	0	1	1	12
+Milwaukee Bucks	Reserves	Ousmane Dieng	27:14	5	10	0	3	2	2	1	3	4	6	1	0	4	2	12
+Milwaukee Bucks	Reserves	Jericho Sims	19:48	3	3	0	0	0	0	2	6	8	0	2	0	1	3	6
+Milwaukee Bucks	Reserves	Nate Ament	18:40	0	4	0	2	4	4	1	0	1	4	0	0	0	0	4
+Milwaukee Bucks	Reserves	Gary Trent Jr.	18:31	3	11	1	5	2	2	0	1	1	1	1	0	1	0	9
+Milwaukee Bucks	Reserves	Cormac Ryan	1:15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Milwaukee Bucks	Reserves	Kam Jones	1:15	1	1	0	0	0	0	0	0	0	1	0	0	0	0	2
+Milwaukee Bucks	Reserves	Bogoljub Marković	1:15	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0
+Milwaukee Bucks	Reserves	Kasparas Jakučionis	Did Not Play
+Milwaukee Bucks	Reserves	Kyle Kuzma	Did Not Dress
+Milwaukee Bucks	Reserves	Tyler Herro	Did Not Dress
+Milwaukee Bucks	Reserves	Jaime Jaquez Jr.	Did Not Dress
+Milwaukee Bucks	Reserves	Myles Turner	Did Not Dress
+Milwaukee Bucks	Reserves	Caris LeVert	Did Not Dress
+Milwaukee Bucks	Totals	Team Totals	240	38	89	12	44	15	19	12	28	40	24	9	0	14	16	103
+San Antonio Spurs	Starters	Julian Champagnie	35:22	3	12	2	10	0	0	2	5	7	4	0	0	1	0	8
+San Antonio Spurs	Starters	Dylan Harper	31:44	11	21	2	4	6	6	1	4	5	7	1	0	3	3	30
+San Antonio Spurs	Starters	Stephon Castle	30:32	9	22	4	12	3	5	0	3	3	6	1	0	3	1	25
+San Antonio Spurs	Starters	Carter Bryant	27:23	7	9	4	5	1	1	3	5	8	1	5	0	1	4	19
+San Antonio Spurs	Starters	Luke Kornet	22:24	1	3	0	0	4	4	2	3	5	3	0	0	0	0	6
+San Antonio Spurs	Reserves	Tobias Harris	26:15	6	10	3	4	1	1	1	2	3	2	2	0	2	1	16
+San Antonio Spurs	Reserves	Tarris Reed Jr.	21:28	3	5	0	0	0	0	4	5	9	2	2	2	0	6	6
+San Antonio Spurs	Reserves	Ja'Kobi Gillespie	14:48	1	3	0	2	0	0	1	0	1	1	0	0	0	1	2
+San Antonio Spurs	Reserves	Jordan McLaughlin	14:02	1	1	1	1	1	2	0	1	1	1	0	1	4	1	4
+San Antonio Spurs	Reserves	David Jones Garcia	10:27	1	2	0	1	0	0	0	4	4	3	0	1	1	0	2
+San Antonio Spurs	Reserves	Harrison Barnes	5:35	0	2	0	2	0	0	0	0	0	0	0	0	0	0	0
+San Antonio Spurs	Reserves	De'Aaron Fox	Did Not Dress
+San Antonio Spurs	Reserves	Victor Wembanyama	Did Not Dress
+San Antonio Spurs	Reserves	Jayden Quaintance	Did Not Dress
+San Antonio Spurs	Reserves	Maliq Brown	Did Not Dress
+San Antonio Spurs	Reserves	Keldon Johnson	Did Not Dress
+San Antonio Spurs	Reserves	Devin Vassell	Did Not Dress
+San Antonio Spurs	Totals	Team Totals	240	43	90	16	41	16	19	14	32	46	30	11	4	15	17	118
+```

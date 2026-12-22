@@ -1,0 +1,43 @@
+Final: Memphis Grizzlies 102, New Orleans Pelicans 90
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Memphis Grizzlies	Starters	Cam Spencer	33:48	5	11	3	8	1	2	1	2	3	7	3	1	7	1	14
+Memphis Grizzlies	Starters	Cedric Coward	31:27	5	13	4	7	4	4	3	6	9	6	2	0	7	3	18
+Memphis Grizzlies	Starters	Kris Murray	27:45	3	5	1	2	0	0	1	6	7	6	1	0	1	2	7
+Memphis Grizzlies	Starters	Zach Edey	14:56	5	7	0	0	1	3	3	5	8	1	0	1	2	3	11
+Memphis Grizzlies	Starters	Jaylen Wells	10:48	3	4	1	2	0	0	0	2	2	0	0	0	1	3	7
+Memphis Grizzlies	Reserves	Jerami Grant	25:32	3	9	3	6	0	0	0	4	4	2	2	0	1	1	9
+Memphis Grizzlies	Reserves	Isaiah Stewart	20:56	5	8	0	1	2	2	1	4	5	0	0	3	0	1	12
+Memphis Grizzlies	Reserves	Cameron Boozer	20:15	3	9	0	4	5	6	1	5	6	2	0	1	2	1	11
+Memphis Grizzlies	Reserves	Scotty Pippen Jr.	16:33	0	6	0	4	0	0	0	3	3	2	0	1	2	3	0
+Memphis Grizzlies	Reserves	Javon Small	14:12	4	7	2	5	0	0	3	1	4	1	1	0	1	0	10
+Memphis Grizzlies	Reserves	Taylor Hendricks	12:08	1	1	0	0	1	2	1	1	2	1	0	0	0	0	3
+Memphis Grizzlies	Reserves	Olivier-Maxence Prosper	11:40	0	4	0	2	0	0	0	1	1	1	0	0	0	0	0
+Memphis Grizzlies	Reserves	Ty Jerome	Did Not Dress
+Memphis Grizzlies	Reserves	GG Jackson	Did Not Dress
+Memphis Grizzlies	Reserves	Quinten Post	Did Not Dress
+Memphis Grizzlies	Reserves	Jahmai Mashack	Did Not Dress
+Memphis Grizzlies	Reserves	Karim López	Did Not Dress
+Memphis Grizzlies	Reserves	Richie Saunders	Did Not Dress
+Memphis Grizzlies	Totals	Team Totals	240	37	84	14	41	14	19	14	40	54	29	9	7	24	18	102
+New Orleans Pelicans	Starters	Jeremiah Fears	35:35	8	16	0	2	0	2	0	3	3	5	6	1	2	2	16
+New Orleans Pelicans	Starters	Jalen Green	34:10	5	15	2	7	4	4	0	4	4	5	1	1	2	2	16
+New Orleans Pelicans	Starters	Michael Porter Jr.	30:57	3	20	2	10	3	3	3	7	10	4	1	0	3	4	11
+New Orleans Pelicans	Starters	Zion Williamson	28:35	2	5	0	0	4	4	0	3	3	0	3	1	3	4	8
+New Orleans Pelicans	Starters	Yves Missi	22:42	3	6	0	0	1	2	5	1	6	0	1	2	1	1	7
+New Orleans Pelicans	Reserves	Saddiq Bey	26:07	5	11	3	7	0	0	1	3	4	1	1	0	1	1	13
+New Orleans Pelicans	Reserves	Trendon Watford	20:24	5	5	2	2	0	1	1	2	3	0	0	0	1	2	12
+New Orleans Pelicans	Reserves	Derik Queen	15:50	1	5	0	1	0	0	0	4	4	3	2	1	1	1	2
+New Orleans Pelicans	Reserves	Bryce McGowens	14:03	1	4	0	1	0	0	1	2	3	1	2	0	2	2	2
+New Orleans Pelicans	Reserves	Herbert Jones	11:37	1	4	1	3	0	0	0	1	1	2	0	1	2	1	3
+New Orleans Pelicans	Reserves	DeAndre Jordan	Did Not Play
+New Orleans Pelicans	Reserves	Terance Mann	Did Not Play
+New Orleans Pelicans	Reserves	Malik Dia	Did Not Dress
+New Orleans Pelicans	Reserves	Jaron Pierre Jr.	Did Not Dress
+New Orleans Pelicans	Reserves	Julian Reese	Did Not Dress
+New Orleans Pelicans	Reserves	AJ Johnson	Did Not Dress
+New Orleans Pelicans	Reserves	Bennedict Mathurin	Did Not Dress
+New Orleans Pelicans	Reserves	Karlo Matković	Did Not Dress
+New Orleans Pelicans	Totals	Team Totals	240	34	91	10	33	12	16	11	30	41	21	17	7	18	20	90
+```
