@@ -1,29 +1,14 @@
 {
  "date": "2026-12-22",
- "updated_at": "2026-12-23T05:46:17Z",
+ "updated_at": "2026-12-23T06:53:24Z",
  "games": 3,
- "final": 2,
- "pending": 1,
+ "final": 3,
+ "pending": 0,
  "problems": 0,
  "sources": [
   "nba"
  ],
  "list": [
-  {
-   "boxid": "202612220GSW",
-   "away": "DAL",
-   "home": "GSW",
-   "status": "in progress",
-   "status_text": "Q4 5:47",
-   "source": null,
-   "away_score": null,
-   "home_score": null,
-   "final_at": null,
-   "nba_game_id": "0022600422",
-   "espn_event_id": null,
-   "url": null,
-   "problems": []
-  },
   {
    "boxid": "202612220WAS",
    "away": "TOR",
@@ -52,6 +37,21 @@
    "nba_game_id": "0022600421",
    "espn_event_id": null,
    "url": "https://www.nba.com/game/0022600421/box-score",
+   "problems": []
+  },
+  {
+   "boxid": "202612220GSW",
+   "away": "DAL",
+   "home": "GSW",
+   "status": "final",
+   "status_text": "Final",
+   "source": "nba",
+   "away_score": 128,
+   "home_score": 118,
+   "final_at": "2026-12-23T06:53:23Z",
+   "nba_game_id": "0022600422",
+   "espn_event_id": null,
+   "url": "https://www.nba.com/game/0022600422/box-score",
    "problems": []
   }
  ]
