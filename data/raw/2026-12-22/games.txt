@@ -1,3 +1,3 @@
-Toronto Raptors||Washington Wizards|||not final
-Detroit Pistons||Oklahoma City Thunder|||not final
 Dallas Mavericks||Golden State Warriors|||not final
+Toronto Raptors|102|Washington Wizards|109|https://www.basketball-reference.com/boxscores/202612220WAS.html|final
+Detroit Pistons|127|Oklahoma City Thunder|117|https://www.basketball-reference.com/boxscores/202612220OKC.html|final

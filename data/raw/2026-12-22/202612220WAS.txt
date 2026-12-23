@@ -1,0 +1,42 @@
+Final: Toronto Raptors 102, Washington Wizards 109
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Toronto Raptors	Starters	Collin Murray-Boyles	35:29	10	19	1	1	1	2	5	6	11	4	4	2	0	1	22
+Toronto Raptors	Starters	Immanuel Quickley	35:28	10	26	4	11	16	16	0	3	3	6	2	0	1	2	40
+Toronto Raptors	Starters	Jamal Shead	33:08	2	5	0	3	4	4	1	4	5	4	1	1	4	2	8
+Toronto Raptors	Starters	RJ Barrett	32:56	4	16	1	3	0	0	3	2	5	3	1	0	4	5	9
+Toronto Raptors	Starters	Allen Graves	23:59	1	7	0	3	0	0	3	1	4	0	0	0	0	1	2
+Toronto Raptors	Reserves	Ja'Kobe Walter	30:33	1	6	1	2	2	2	1	4	5	2	0	0	0	5	5
+Toronto Raptors	Reserves	Jamison Battle	24:17	4	9	3	7	0	0	1	2	3	0	1	0	0	0	11
+Toronto Raptors	Reserves	Alijah Martin	16:19	1	2	1	2	0	0	0	4	4	0	1	0	1	3	3
+Toronto Raptors	Reserves	Nate Bittle	4:10	1	2	0	1	0	0	1	2	3	0	0	1	0	1	2
+Toronto Raptors	Reserves	Malachi Smith	3:41	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toronto Raptors	Reserves	Kyle Anderson	Did Not Play
+Toronto Raptors	Reserves	Tyreke Key	Did Not Play
+Toronto Raptors	Reserves	Scottie Barnes	Did Not Dress
+Toronto Raptors	Reserves	Trayce Jackson-Davis	Did Not Dress
+Toronto Raptors	Reserves	Kawhi Leonard	Did Not Dress
+Toronto Raptors	Reserves	Jakob Poeltl	Did Not Dress
+Toronto Raptors	Reserves	Jaden Bradley	Did Not Dress
+Toronto Raptors	Totals	Team Totals	240	34	92	11	33	23	24	15	28	43	19	10	4	10	20	102
+Washington Wizards	Starters	Kyshawn George	36:42	8	16	2	6	5	5	1	4	5	3	1	1	5	0	23
+Washington Wizards	Starters	AJ Dybantsa	35:25	9	15	1	4	4	6	1	5	6	5	1	1	3	1	23
+Washington Wizards	Starters	Trae Young	33:37	4	9	1	5	3	5	1	3	4	11	1	0	3	5	12
+Washington Wizards	Starters	Anthony Davis	33:09	6	8	1	1	2	2	2	14	16	1	0	3	1	2	15
+Washington Wizards	Starters	Alex Sarr	26:50	5	9	2	2	0	2	0	5	5	1	0	2	1	4	12
+Washington Wizards	Reserves	Bilal Coulibaly	25:38	2	5	1	2	3	4	1	1	2	0	0	0	1	3	8
+Washington Wizards	Reserves	Will Riley	25:30	6	8	1	2	0	0	1	3	4	2	0	1	2	2	13
+Washington Wizards	Reserves	Tre Johnson	12:52	1	4	1	2	0	0	0	2	2	0	0	0	2	4	3
+Washington Wizards	Reserves	Khris Middleton	5:57	0	2	0	1	0	0	0	1	1	0	0	0	0	1	0
+Washington Wizards	Reserves	Bub Carrington	4:20	0	1	0	1	0	0	0	1	1	0	0	0	0	1	0
+Washington Wizards	Reserves	Deandre Ayton	Did Not Play
+Washington Wizards	Reserves	Anthony Gill	Did Not Play
+Washington Wizards	Reserves	Tre Mann	Did Not Play
+Washington Wizards	Reserves	Felix Okpara	Did Not Play
+Washington Wizards	Reserves	John Ukomadu	Did Not Play
+Washington Wizards	Reserves	Justin Champagnie	Did Not Dress
+Washington Wizards	Reserves	Tristan Vukčević	Did Not Dress
+Washington Wizards	Reserves	Jamir Watkins	Did Not Dress
+Washington Wizards	Totals	Team Totals	240	41	77	10	26	17	24	7	39	46	23	3	8	18	23	109
+```
