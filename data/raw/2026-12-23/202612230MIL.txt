@@ -1,0 +1,51 @@
+Final: Minnesota Timberwolves 104, Milwaukee Bucks 96
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Minnesota Timberwolves	Starters	Rudy Gobert	39:57	9	10	0	0	5	18	8	10	18	3	1	2	0	0	23
+Minnesota Timberwolves	Starters	Jonathan Kuminga	37:17	9	14	2	4	3	5	1	7	8	2	2	0	3	2	23
+Minnesota Timberwolves	Starters	Jaden McDaniels	35:57	4	14	0	6	1	2	0	6	6	2	0	1	1	5	9
+Minnesota Timberwolves	Starters	Ayo Dosunmu	35:36	7	15	0	4	0	0	0	2	2	6	2	0	1	4	14
+Minnesota Timberwolves	Starters	LaMelo Ball	31:23	5	11	1	5	0	0	0	5	5	8	0	0	6	2	11
+Minnesota Timberwolves	Reserves	Trey Lyles	19:43	3	7	2	5	0	0	3	0	3	0	0	0	0	1	8
+Minnesota Timberwolves	Reserves	Bones Hyland	18:40	5	14	4	11	2	3	1	2	3	1	2	0	1	2	16
+Minnesota Timberwolves	Reserves	Jaylen Clark	13:48	0	3	0	2	0	0	2	3	5	1	0	0	1	1	0
+Minnesota Timberwolves	Reserves	Zyon Pullin	4:53	0	0	0	0	0	0	0	2	2	3	0	0	0	0	0
+Minnesota Timberwolves	Reserves	Rocco Zikarsky	2:46	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Minnesota Timberwolves	Reserves	Isaiah Evans	Did Not Play
+Minnesota Timberwolves	Reserves	Cody Williams	Did Not Play
+Minnesota Timberwolves	Reserves	Joan Beringer	Did Not Dress
+Minnesota Timberwolves	Reserves	Donte DiVincenzo	Did Not Dress
+Minnesota Timberwolves	Reserves	Anthony Edwards	Did Not Dress
+Minnesota Timberwolves	Reserves	Terrence Shannon Jr	Did Not Dress
+Minnesota Timberwolves	Reserves	Johni Broome	Did Not Dress
+Minnesota Timberwolves	Reserves	Joan Beringer	Did Not Dress
+Minnesota Timberwolves	Reserves	Anthony Edwards	Did Not Dress
+Minnesota Timberwolves	Reserves	Terrence Shannon Jr	Did Not Dress
+Minnesota Timberwolves	Reserves	Donte DiVincenzo	Did Not Dress
+Minnesota Timberwolves	Totals	Team Totals	240	42	88	9	37	11	28	15	37	52	26	7	3	15	17	104
+Milwaukee Bucks	Starters	Ryan Rollins	37:21	9	24	2	9	1	1	2	3	5	4	2	0	2	4	21
+Milwaukee Bucks	Starters	Brayden Burries	36:06	5	18	1	6	4	6	4	3	7	2	3	1	2	3	15
+Milwaukee Bucks	Starters	Kel'el Ware	33:26	8	13	1	4	2	2	6	13	19	2	2	2	1	4	19
+Milwaukee Bucks	Starters	Kyle Kuzma	31:11	10	19	1	5	2	3	3	3	6	4	2	0	4	1	23
+Milwaukee Bucks	Starters	Pete Nance	26:15	1	6	1	5	1	2	1	2	3	1	1	0	1	6	4
+Milwaukee Bucks	Reserves	AJ Green	31:47	3	10	3	10	3	3	0	5	5	2	0	0	1	2	12
+Milwaukee Bucks	Reserves	Ousmane Dieng	23:13	0	3	0	1	0	0	1	0	1	4	0	0	1	0	0
+Milwaukee Bucks	Reserves	Jericho Sims	13:40	1	1	0	0	0	0	0	1	1	2	0	0	1	2	2
+Milwaukee Bucks	Reserves	Bogoljub Marković	7:01	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0
+Milwaukee Bucks	Reserves	Kasparas Jakučionis	Did Not Play
+Milwaukee Bucks	Reserves	Kam Jones	Did Not Play
+Milwaukee Bucks	Reserves	Cormac Ryan	Did Not Play
+Milwaukee Bucks	Reserves	Gary Trent Jr.	Did Not Play
+Milwaukee Bucks	Reserves	Nate Ament	Did Not Dress
+Milwaukee Bucks	Reserves	Tyler Herro	Did Not Dress
+Milwaukee Bucks	Reserves	Jaime Jaquez Jr.	Did Not Dress
+Milwaukee Bucks	Reserves	Caris LeVert	Did Not Dress
+Milwaukee Bucks	Reserves	Myles Turner	Did Not Dress
+Milwaukee Bucks	Reserves	Myles Turner	Did Not Dress
+Milwaukee Bucks	Reserves	Caris LeVert	Did Not Dress
+Milwaukee Bucks	Reserves	Tyler Herro	Did Not Dress
+Milwaukee Bucks	Reserves	Jaime Jaquez Jr.	Did Not Dress
+Milwaukee Bucks	Reserves	Nate Ament	Did Not Dress
+Milwaukee Bucks	Totals	Team Totals	240	37	94	9	40	13	17	17	31	48	21	10	3	15	22	96
+```

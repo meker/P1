@@ -1,15 +1,15 @@
-Charlotte Hornets||Orlando Magic|||not final
-Detroit Pistons||Atlanta Hawks|||not final
-Cleveland Cavaliers||Washington Wizards|||not final
-Portland Trail Blazers||Boston Celtics|||not final
-San Antonio Spurs||Brooklyn Nets|||not final
-Chicago Bulls||Miami Heat|||not final
-Utah Jazz||New York Knicks|||not final
-Houston Rockets||Philadelphia 76ers|||not final
-Toronto Raptors||Memphis Grizzlies|||not final
-Minnesota Timberwolves||Milwaukee Bucks|||not final
-Oklahoma City Thunder||New Orleans Pelicans|||not final
-Indiana Pacers||Phoenix Suns|||not final
-Denver Nuggets||Los Angeles Lakers|||not final
-Dallas Mavericks||Sacramento Kings|||not final
 Golden State Warriors||Los Angeles Clippers|||not final
+Charlotte Hornets|129|Orlando Magic|114|https://www.basketball-reference.com/boxscores/202612230ORL.html|final
+Detroit Pistons|102|Atlanta Hawks|129|https://www.basketball-reference.com/boxscores/202612230ATL.html|final
+Cleveland Cavaliers|125|Washington Wizards|112|https://www.basketball-reference.com/boxscores/202612230WAS.html|final
+Portland Trail Blazers|104|Boston Celtics|107|https://www.basketball-reference.com/boxscores/202612230BOS.html|final
+San Antonio Spurs|94|Brooklyn Nets|90|https://www.basketball-reference.com/boxscores/202612230BRK.html|final
+Chicago Bulls|143|Miami Heat|110|https://www.basketball-reference.com/boxscores/202612230MIA.html|final
+Utah Jazz|127|New York Knicks|114|https://www.basketball-reference.com/boxscores/202612230NYK.html|final
+Houston Rockets|124|Philadelphia 76ers|97|https://www.basketball-reference.com/boxscores/202612230PHI.html|final
+Toronto Raptors|104|Memphis Grizzlies|141|https://www.basketball-reference.com/boxscores/202612230MEM.html|final
+Minnesota Timberwolves|104|Milwaukee Bucks|96|https://www.basketball-reference.com/boxscores/202612230MIL.html|final
+Oklahoma City Thunder|108|New Orleans Pelicans|98|https://www.basketball-reference.com/boxscores/202612230NOP.html|final
+Indiana Pacers|111|Phoenix Suns|82|https://www.basketball-reference.com/boxscores/202612230PHO.html|final
+Denver Nuggets|132|Los Angeles Lakers|110|https://www.basketball-reference.com/boxscores/202612230LAL.html|final
+Dallas Mavericks|117|Sacramento Kings|111|https://www.basketball-reference.com/boxscores/202612230SAC.html|final

@@ -1,0 +1,42 @@
+Final: Cleveland Cavaliers 125, Washington Wizards 112
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Cleveland Cavaliers	Starters	James Harden	36:14	8	15	5	8	5	8	1	1	2	11	1	1	4	3	26
+Cleveland Cavaliers	Starters	Donovan Mitchell	34:25	9	15	2	6	1	2	1	1	2	6	4	0	4	4	21
+Cleveland Cavaliers	Starters	Evan Mobley	33:00	3	9	0	2	8	12	2	8	10	4	1	0	0	1	14
+Cleveland Cavaliers	Starters	Sam Merrill	30:12	3	7	2	6	0	0	0	1	1	3	1	0	1	2	8
+Cleveland Cavaliers	Starters	Jarrett Allen	26:14	8	9	0	0	3	4	2	9	11	2	0	1	0	1	19
+Cleveland Cavaliers	Reserves	Peyton Watson	24:58	5	9	1	2	2	2	3	2	5	2	2	2	0	1	13
+Cleveland Cavaliers	Reserves	Meleek Thomas	20:24	2	8	1	5	0	0	0	3	3	1	0	0	0	0	5
+Cleveland Cavaliers	Reserves	Craig Porter Jr.	19:35	3	3	2	2	0	0	0	3	3	3	0	0	1	5	8
+Cleveland Cavaliers	Reserves	Thomas Bryant	14:59	4	8	2	6	1	2	1	5	6	0	0	0	0	1	11
+Cleveland Cavaliers	Reserves	Khalifa Diop	Did Not Play
+Cleveland Cavaliers	Reserves	Mario Hezonja	Did Not Play
+Cleveland Cavaliers	Reserves	Tyrese Proctor	Did Not Play
+Cleveland Cavaliers	Reserves	Nae'Qwan Tomlin	Did Not Dress
+Cleveland Cavaliers	Reserves	Norchad Omier	Did Not Dress
+Cleveland Cavaliers	Reserves	Jaylon Tyson	Did Not Dress
+Cleveland Cavaliers	Reserves	Zack Austin	Did Not Dress
+Cleveland Cavaliers	Reserves	Ernest Udeh Jr.	Did Not Dress
+Cleveland Cavaliers	Totals	Team Totals	240	45	83	15	37	20	30	10	33	43	32	9	4	10	18	125
+Washington Wizards	Starters	Kyshawn George	34:35	11	18	3	6	1	4	0	2	2	5	1	0	2	4	26
+Washington Wizards	Starters	Trae Young	33:20	5	16	2	8	7	7	1	2	3	6	1	0	3	2	19
+Washington Wizards	Starters	AJ Dybantsa	32:56	6	14	1	4	5	6	0	5	5	4	0	0	3	2	18
+Washington Wizards	Starters	Alex Sarr	30:52	3	8	3	4	0	0	0	4	4	2	1	3	0	5	9
+Washington Wizards	Starters	Bilal Coulibaly	25:10	6	8	3	5	0	0	2	4	6	2	1	3	0	1	15
+Washington Wizards	Reserves	Will Riley	26:14	2	4	1	2	1	4	0	1	1	3	4	0	0	0	6
+Washington Wizards	Reserves	Tre Johnson	24:22	6	10	3	6	0	0	0	3	3	3	0	0	1	2	15
+Washington Wizards	Reserves	Deandre Ayton	17:10	2	3	0	0	0	0	2	3	5	1	0	0	2	2	4
+Washington Wizards	Reserves	Khris Middleton	9:13	0	2	0	1	0	0	0	1	1	0	0	0	1	1	0
+Washington Wizards	Reserves	Bub Carrington	6:08	0	1	0	0	0	0	0	1	1	0	0	0	0	1	0
+Washington Wizards	Reserves	Anthony Gill	Did Not Play
+Washington Wizards	Reserves	Tre Mann	Did Not Play
+Washington Wizards	Reserves	Felix Okpara	Did Not Play
+Washington Wizards	Reserves	John Ukomadu	Did Not Play
+Washington Wizards	Reserves	Jamir Watkins	Did Not Dress
+Washington Wizards	Reserves	Tristan Vukčević	Did Not Dress
+Washington Wizards	Reserves	Anthony Davis	Did Not Dress
+Washington Wizards	Reserves	Justin Champagnie	Did Not Dress
+Washington Wizards	Totals	Team Totals	240	41	84	16	36	14	21	5	26	31	26	8	6	12	20	112
+```

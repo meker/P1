@@ -1,0 +1,42 @@
+Final: Toronto Raptors 104, Memphis Grizzlies 141
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Toronto Raptors	Starters	Allen Graves	29:07	0	5	0	3	3	4	2	6	8	1	0	0	3	1	3
+Toronto Raptors	Starters	RJ Barrett	28:47	8	17	2	7	1	1	0	3	3	3	0	0	3	3	19
+Toronto Raptors	Starters	Collin Murray-Boyles	24:53	6	9	1	1	1	3	4	2	6	4	3	0	3	2	14
+Toronto Raptors	Starters	Jamal Shead	22:47	4	11	1	5	5	6	1	1	2	4	1	0	1	3	14
+Toronto Raptors	Starters	Immanuel Quickley	21:15	3	6	2	5	4	4	1	3	4	4	0	0	1	4	12
+Toronto Raptors	Reserves	Nate Bittle	25:15	7	9	6	7	0	0	0	2	2	1	0	1	1	4	20
+Toronto Raptors	Reserves	Alijah Martin	22:17	4	7	2	3	1	2	2	1	3	1	0	0	0	1	11
+Toronto Raptors	Reserves	Ja'Kobe Walter	20:51	1	5	1	5	2	2	0	0	0	0	0	0	2	3	5
+Toronto Raptors	Reserves	Tyreke Key	18:00	0	3	0	2	3	4	2	0	2	1	2	0	1	2	3
+Toronto Raptors	Reserves	Malachi Smith	14:48	1	5	1	4	0	0	1	1	2	4	2	0	0	1	3
+Toronto Raptors	Reserves	Kyle Anderson	12:00	0	3	0	0	0	0	0	1	1	2	0	0	2	2	0
+Toronto Raptors	Reserves	Jamison Battle	Did Not Dress
+Toronto Raptors	Reserves	Jaden Bradley	Did Not Dress
+Toronto Raptors	Reserves	Scottie Barnes	Did Not Dress
+Toronto Raptors	Reserves	Trayce Jackson-Davis	Did Not Dress
+Toronto Raptors	Reserves	Kawhi Leonard	Did Not Dress
+Toronto Raptors	Reserves	Jakob Poeltl	Did Not Dress
+Toronto Raptors	Totals	Team Totals	240	34	80	16	42	20	26	13	20	33	25	8	1	17	26	104
+Memphis Grizzlies	Starters	Cam Spencer	31:32	7	12	4	8	3	3	0	2	2	11	3	0	2	4	21
+Memphis Grizzlies	Starters	Jaylen Wells	26:53	5	7	1	2	3	4	1	1	2	2	2	0	0	4	14
+Memphis Grizzlies	Starters	Cedric Coward	24:54	7	11	5	8	5	6	1	2	3	2	1	0	0	1	24
+Memphis Grizzlies	Starters	Kris Murray	22:09	2	3	2	3	0	0	0	1	1	2	1	1	2	2	6
+Memphis Grizzlies	Starters	Zach Edey	22:07	3	4	0	0	3	4	0	5	5	2	0	1	3	4	9
+Memphis Grizzlies	Reserves	Scotty Pippen Jr.	22:18	8	11	2	5	2	3	1	2	3	4	4	0	0	3	20
+Memphis Grizzlies	Reserves	Cameron Boozer	21:08	2	5	0	1	5	6	1	4	5	6	0	0	5	2	9
+Memphis Grizzlies	Reserves	Jerami Grant	19:42	6	6	5	5	2	2	1	3	4	1	0	0	0	1	19
+Memphis Grizzlies	Reserves	Javon Small	16:28	0	2	0	2	0	0	0	2	2	3	0	0	1	3	0
+Memphis Grizzlies	Reserves	Taylor Hendricks	15:18	3	5	2	4	2	2	0	4	4	0	0	1	1	1	10
+Memphis Grizzlies	Reserves	Isaiah Stewart	12:23	4	7	1	2	0	0	1	4	5	0	0	2	1	3	9
+Memphis Grizzlies	Reserves	Olivier-Maxence Prosper	5:08	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+Memphis Grizzlies	Reserves	Ty Jerome	Did Not Dress
+Memphis Grizzlies	Reserves	GG Jackson	Did Not Dress
+Memphis Grizzlies	Reserves	Quinten Post	Did Not Dress
+Memphis Grizzlies	Reserves	Jahmai Mashack	Did Not Dress
+Memphis Grizzlies	Reserves	Karim López	Did Not Dress
+Memphis Grizzlies	Reserves	Richie Saunders	Did Not Dress
+Memphis Grizzlies	Totals	Team Totals	240	47	73	22	40	25	30	6	30	36	33	11	5	15	29	141
+```

@@ -1,0 +1,43 @@
+Final: Oklahoma City Thunder 108, New Orleans Pelicans 98
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Oklahoma City Thunder	Starters	Shai Gilgeous-Alexander	34:52	7	16	3	5	3	3	1	3	4	4	0	2	3	3	20
+Oklahoma City Thunder	Starters	Jared McCain	33:52	9	16	4	10	0	0	0	5	5	3	2	0	2	1	22
+Oklahoma City Thunder	Starters	Isaiah Hartenstein	32:13	6	9	1	2	0	0	3	8	11	6	0	2	1	2	13
+Oklahoma City Thunder	Starters	Kenrich Williams	32:06	4	9	2	5	0	0	0	8	8	5	0	0	0	3	10
+Oklahoma City Thunder	Starters	Bennett Stirtz	24:23	4	10	2	8	0	0	0	5	5	3	0	0	1	4	10
+Oklahoma City Thunder	Reserves	Aday Mara	31:08	11	15	0	0	3	7	4	3	7	7	1	3	0	1	25
+Oklahoma City Thunder	Reserves	Nique Clifford	22:54	2	4	0	0	2	2	0	2	2	1	0	1	0	2	6
+Oklahoma City Thunder	Reserves	Nikola Topić	13:04	1	3	0	0	0	0	0	4	4	2	0	0	3	1	2
+Oklahoma City Thunder	Reserves	Josh Dix	11:24	0	2	0	2	0	0	0	0	0	1	0	0	0	0	0
+Oklahoma City Thunder	Reserves	Micah Peavy	4:04	0	0	0	0	0	0	1	0	1	0	0	0	0	2	0
+Oklahoma City Thunder	Reserves	Brooks Barnhizer	Did Not Play
+Oklahoma City Thunder	Reserves	Alex Caruso	Did Not Dress
+Oklahoma City Thunder	Reserves	Thomas Sorber	Did Not Dress
+Oklahoma City Thunder	Reserves	Cason Wallace	Did Not Dress
+Oklahoma City Thunder	Reserves	Ajay Mitchell	Did Not Dress
+Oklahoma City Thunder	Reserves	Jalen Williams	Did Not Dress
+Oklahoma City Thunder	Reserves	Jaylin Williams	Did Not Dress
+Oklahoma City Thunder	Reserves	Chet Holmgren	Did Not Dress
+Oklahoma City Thunder	Totals	Team Totals	240	44	84	12	32	8	12	9	38	47	32	3	8	10	19	108
+New Orleans Pelicans	Starters	Jeremiah Fears	39:29	9	13	2	3	4	4	0	5	5	6	1	0	1	3	24
+New Orleans Pelicans	Starters	Jalen Green	34:53	8	21	2	8	1	1	0	0	0	1	0	0	3	0	19
+New Orleans Pelicans	Starters	Michael Porter Jr.	28:03	5	14	1	5	0	0	2	7	9	1	0	0	0	0	11
+New Orleans Pelicans	Starters	Bryce McGowens	23:27	4	8	0	2	1	2	0	1	1	1	0	0	1	1	9
+New Orleans Pelicans	Starters	Yves Missi	18:44	0	4	0	0	2	4	4	2	6	4	0	0	0	3	2
+New Orleans Pelicans	Reserves	Saddiq Bey	30:59	7	15	2	7	0	0	3	3	6	2	4	1	1	0	16
+New Orleans Pelicans	Reserves	Derik Queen	24:34	3	6	1	1	0	0	0	6	6	3	3	2	2	2	7
+New Orleans Pelicans	Reserves	Trendon Watford	21:43	1	5	0	2	3	5	3	3	6	3	0	0	1	3	5
+New Orleans Pelicans	Reserves	Herbert Jones	17:14	2	3	1	2	0	0	0	2	2	0	0	1	1	3	5
+New Orleans Pelicans	Reserves	DeAndre Jordan	0:54	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+New Orleans Pelicans	Reserves	Terance Mann	Did Not Play
+New Orleans Pelicans	Reserves	Zion Williamson	Did Not Dress
+New Orleans Pelicans	Reserves	Bennedict Mathurin	Did Not Dress
+New Orleans Pelicans	Reserves	Karlo Matković	Did Not Dress
+New Orleans Pelicans	Reserves	AJ Johnson	Did Not Dress
+New Orleans Pelicans	Reserves	Julian Reese	Did Not Dress
+New Orleans Pelicans	Reserves	Jaron Pierre Jr.	Did Not Dress
+New Orleans Pelicans	Reserves	Malik Dia	Did Not Dress
+New Orleans Pelicans	Totals	Team Totals	240	39	89	9	30	11	16	12	29	41	21	8	4	10	15	98
+```
