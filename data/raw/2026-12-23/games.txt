@@ -1,4 +1,3 @@
-Golden State Warriors||Los Angeles Clippers|||not final
 Charlotte Hornets|129|Orlando Magic|114|https://www.basketball-reference.com/boxscores/202612230ORL.html|final
 Detroit Pistons|102|Atlanta Hawks|129|https://www.basketball-reference.com/boxscores/202612230ATL.html|final
 Cleveland Cavaliers|125|Washington Wizards|112|https://www.basketball-reference.com/boxscores/202612230WAS.html|final
@@ -13,3 +12,4 @@ Oklahoma City Thunder|108|New Orleans Pelicans|98|https://www.basketball-referen
 Indiana Pacers|111|Phoenix Suns|82|https://www.basketball-reference.com/boxscores/202612230PHO.html|final
 Denver Nuggets|132|Los Angeles Lakers|110|https://www.basketball-reference.com/boxscores/202612230LAL.html|final
 Dallas Mavericks|117|Sacramento Kings|111|https://www.basketball-reference.com/boxscores/202612230SAC.html|final
+Golden State Warriors|109|Los Angeles Clippers|114|https://www.basketball-reference.com/boxscores/202612230LAC.html|final
