@@ -1,5 +1,5 @@
-San Antonio Spurs||New York Knicks|||not final
-Miami Heat||Boston Celtics|||not final
-Philadelphia 76ers||Los Angeles Lakers|||not final
-Oklahoma City Thunder||Minnesota Timberwolves|||not final
 Denver Nuggets||Golden State Warriors|||not final
+San Antonio Spurs|93|New York Knicks|91|https://www.basketball-reference.com/boxscores/202612250NYK.html|final
+Miami Heat|85|Boston Celtics|131|https://www.basketball-reference.com/boxscores/202612250BOS.html|final
+Philadelphia 76ers|126|Los Angeles Lakers|104|https://www.basketball-reference.com/boxscores/202612250LAL.html|final
+Oklahoma City Thunder|114|Minnesota Timberwolves|107|https://www.basketball-reference.com/boxscores/202612250MIN.html|final
