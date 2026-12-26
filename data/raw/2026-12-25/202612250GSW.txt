@@ -1,0 +1,43 @@
+Final: Denver Nuggets 116, Golden State Warriors 108
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Denver Nuggets	Starters	Jamal Murray	36:45	9	24	5	14	4	5	1	2	3	7	2	1	1	1	27
+Denver Nuggets	Starters	Nikola Jokić	36:21	8	13	0	3	6	9	6	8	14	14	3	1	5	2	22
+Denver Nuggets	Starters	Derrick Jones Jr.	33:23	3	11	1	3	3	5	6	2	8	0	3	2	1	2	10
+Denver Nuggets	Starters	Cameron Johnson	32:26	6	11	1	5	2	2	1	4	5	2	2	1	1	4	15
+Denver Nuggets	Starters	Christian Braun	30:24	6	10	1	2	0	0	0	3	3	0	1	0	2	2	13
+Denver Nuggets	Reserves	Kris Dunn	25:47	0	2	0	2	0	0	1	0	1	3	4	0	1	5	0
+Denver Nuggets	Reserves	Julian Strawther	24:30	7	13	2	6	3	3	0	3	3	2	1	0	2	2	19
+Denver Nuggets	Reserves	Marvin Bagley III	11:34	3	4	0	0	0	0	1	2	3	1	0	1	0	0	6
+Denver Nuggets	Reserves	Bryce Hopkins	8:49	2	2	0	0	0	0	3	2	5	0	0	0	1	2	4
+Denver Nuggets	Reserves	Alpha Diallo	Did Not Play
+Denver Nuggets	Reserves	DaRon Holmes	Did Not Play
+Denver Nuggets	Reserves	Tyus Jones	Did Not Play
+Denver Nuggets	Reserves	Ryan Nembhard	Did Not Play
+Denver Nuggets	Reserves	Cam Whitmore	Did Not Play
+Denver Nuggets	Reserves	DeMar DeRozan	Did Not Dress
+Denver Nuggets	Reserves	Rui Hachimura	Did Not Dress
+Denver Nuggets	Reserves	Trevon Brazile	Did Not Dress
+Denver Nuggets	Reserves	Spencer Jones	Did Not Dress
+Denver Nuggets	Totals	Team Totals	240	44	90	10	35	18	24	19	26	45	29	16	6	14	20	116
+Golden State Warriors	Starters	Yaxel Lendeborg	35:58	6	11	1	4	2	4	3	4	7	8	1	0	2	1	15
+Golden State Warriors	Starters	Brandin Podziemski	33:42	5	11	3	7	3	4	2	3	5	3	2	0	0	3	16
+Golden State Warriors	Starters	Gui Santos	30:17	7	12	1	3	2	4	1	5	6	3	0	0	0	2	17
+Golden State Warriors	Starters	Stephen Curry	30:01	6	13	4	10	7	7	0	3	3	2	0	1	6	2	23
+Golden State Warriors	Starters	Draymond Green	20:07	1	6	0	4	1	1	1	1	2	2	0	1	4	2	3
+Golden State Warriors	Reserves	Al Horford	23:42	5	9	2	6	0	0	1	6	7	2	1	0	1	2	12
+Golden State Warriors	Reserves	Brandon Williams	19:59	3	8	0	1	3	4	1	3	4	3	1	0	0	0	9
+Golden State Warriors	Reserves	Gary Payton II	14:28	2	6	0	1	0	0	4	1	5	1	2	0	2	1	4
+Golden State Warriors	Reserves	Will Richard	14:18	0	2	0	0	0	0	2	0	2	2	1	1	0	0	0
+Golden State Warriors	Reserves	Georges Niang	12:02	3	7	1	5	0	0	0	0	0	2	0	0	2	2	7
+Golden State Warriors	Reserves	Charles Bassey	5:26	1	2	0	0	0	0	1	1	2	0	0	0	1	3	2
+Golden State Warriors	Reserves	LJ Cryer	Did Not Play
+Golden State Warriors	Reserves	Malevy Leons	Did Not Play
+Golden State Warriors	Reserves	De'Anthony Melton	Did Not Play
+Golden State Warriors	Reserves	Graham Ike	Did Not Dress
+Golden State Warriors	Reserves	Moses Moody	Did Not Dress
+Golden State Warriors	Reserves	Jimmy Butler III	Did Not Dress
+Golden State Warriors	Reserves	Kristaps Porziņģis	Did Not Dress
+Golden State Warriors	Totals	Team Totals	240	39	87	12	41	18	24	16	27	43	28	8	3	18	18	108
+```
