@@ -1,8 +1,8 @@
-Portland Trail Blazers||Washington Wizards|||not final
-Charlotte Hornets||Atlanta Hawks|||not final
-Indiana Pacers||Utah Jazz|||not final
-New Orleans Pelicans||Brooklyn Nets|||not final
-Toronto Raptors||Orlando Magic|||not final
-Detroit Pistons||Chicago Bulls|||not final
-Phoenix Suns||Dallas Mavericks|||not final
 Memphis Grizzlies||Los Angeles Clippers|||not final
+Portland Trail Blazers|113|Washington Wizards|123|https://www.basketball-reference.com/boxscores/202612260WAS.html|final
+Charlotte Hornets|111|Atlanta Hawks|107|https://www.basketball-reference.com/boxscores/202612260ATL.html|final
+Indiana Pacers|118|Utah Jazz|114|https://www.basketball-reference.com/boxscores/202612260UTA.html|final
+New Orleans Pelicans|110|Brooklyn Nets|113|https://www.basketball-reference.com/boxscores/202612260BRK.html|final
+Toronto Raptors|84|Orlando Magic|94|https://www.basketball-reference.com/boxscores/202612260ORL.html|final
+Detroit Pistons|115|Chicago Bulls|106|https://www.basketball-reference.com/boxscores/202612260CHI.html|final
+Phoenix Suns|109|Dallas Mavericks|117|https://www.basketball-reference.com/boxscores/202612260DAL.html|final

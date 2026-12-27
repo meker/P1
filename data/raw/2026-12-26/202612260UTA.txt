@@ -1,0 +1,42 @@
+Final: Indiana Pacers 118, Utah Jazz 114
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Indiana Pacers	Starters	Ivica Zubac	33:54	6	9	0	0	2	4	4	10	14	2	1	0	3	6	14
+Indiana Pacers	Starters	Pascal Siakam	33:46	6	16	2	7	6	6	1	4	5	8	0	1	4	2	20
+Indiana Pacers	Starters	Aaron Nesmith	33:37	4	6	4	5	6	7	0	1	1	3	0	0	3	5	18
+Indiana Pacers	Starters	Andrew Nembhard	31:12	4	16	1	7	1	2	1	3	4	6	2	0	1	0	10
+Indiana Pacers	Starters	Kelly Oubre Jr.	29:59	5	8	2	3	6	6	3	5	8	0	1	0	1	2	18
+Indiana Pacers	Reserves	T.J. McConnell	16:48	5	10	0	0	0	0	1	2	3	4	1	1	0	0	10
+Indiana Pacers	Reserves	Obi Toppin	16:32	1	4	1	2	3	4	0	2	2	1	0	0	1	1	6
+Indiana Pacers	Reserves	Blake Wesley	14:23	1	2	1	1	2	2	0	0	0	0	0	1	0	1	5
+Indiana Pacers	Reserves	Larry Nance Jr.	11:45	2	3	1	2	0	0	0	3	3	0	0	1	1	2	5
+Indiana Pacers	Reserves	Johnny Furphy	11:30	4	6	0	1	1	3	0	5	5	0	2	0	1	1	9
+Indiana Pacers	Reserves	Jalen Slawson	6:34	1	2	1	2	0	0	1	2	3	0	0	1	0	1	3
+Indiana Pacers	Reserves	Jay Huff	Did Not Play
+Indiana Pacers	Reserves	Jarace Walker	Did Not Play
+Indiana Pacers	Reserves	Braden Smith	Did Not Dress
+Indiana Pacers	Reserves	Tyrese Haliburton	Did Not Dress
+Indiana Pacers	Reserves	Quenton Jackson	Did Not Dress
+Indiana Pacers	Reserves	Kobe Brown	Did Not Dress
+Indiana Pacers	Reserves	Ben Sheppard	Did Not Dress
+Indiana Pacers	Totals	Team Totals	240	39	82	13	30	27	34	11	37	48	24	7	5	15	21	118
+Utah Jazz	Starters	Lauri Markkanen	36:46	5	10	3	7	6	6	1	7	8	2	1	0	1	2	19
+Utah Jazz	Starters	Keyonte George	34:57	6	16	2	7	3	3	0	3	3	8	0	0	4	4	17
+Utah Jazz	Starters	Ace Bailey	33:22	6	17	1	7	0	0	6	3	9	2	1	1	2	2	13
+Utah Jazz	Starters	Jaren Jackson Jr.	21:37	5	10	2	3	3	5	0	4	4	1	0	0	0	5	15
+Utah Jazz	Starters	Brice Sensabaugh	21:23	3	4	1	1	0	0	0	1	1	3	1	0	1	1	7
+Utah Jazz	Reserves	Jaxson Hayes	26:20	5	7	0	0	2	2	1	5	6	1	0	1	0	4	12
+Utah Jazz	Reserves	Cam Thomas	24:03	7	14	2	5	2	4	1	1	2	5	0	0	1	4	18
+Utah Jazz	Reserves	Svi Mykhailiuk	20:56	2	7	2	6	0	0	0	0	0	0	0	1	1	0	6
+Utah Jazz	Reserves	Josh Okogie	14:32	1	5	1	5	0	0	1	4	5	1	0	1	0	1	3
+Utah Jazz	Reserves	Isaiah Collier	6:01	2	3	0	0	0	0	0	1	1	1	0	0	0	0	4
+Utah Jazz	Reserves	Mo Bamba	0:03	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Utah Jazz	Reserves	Kyle Filipowski	Did Not Play
+Utah Jazz	Reserves	Josh Green	Did Not Dress
+Utah Jazz	Reserves	Harrison Ingram	Did Not Dress
+Utah Jazz	Reserves	Jusuf Nurkić	Did Not Dress
+Utah Jazz	Reserves	Jonas Aidoo	Did Not Dress
+Utah Jazz	Reserves	Darryn Peterson	Did Not Dress
+Utah Jazz	Totals	Team Totals	240	42	93	14	41	16	20	10	29	39	24	3	4	10	23	114
+```
