@@ -1,0 +1,42 @@
+Final: Memphis Grizzlies 122, Los Angeles Clippers 100
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Memphis Grizzlies	Starters	Cam Spencer	30:57	7	14	3	7	3	3	2	2	4	11	3	0	0	2	20
+Memphis Grizzlies	Starters	Cedric Coward	28:05	5	14	2	8	3	3	0	6	6	6	0	0	2	3	15
+Memphis Grizzlies	Starters	Jaylen Wells	24:33	2	5	0	2	0	0	1	4	5	2	0	0	0	3	4
+Memphis Grizzlies	Starters	Kris Murray	23:38	2	5	0	3	0	0	0	3	3	3	1	0	2	2	4
+Memphis Grizzlies	Starters	Zach Edey	17:20	3	5	0	0	3	5	1	3	4	0	0	3	1	6	9
+Memphis Grizzlies	Reserves	Scotty Pippen Jr.	22:42	8	14	2	4	0	0	0	3	3	1	2	0	0	3	18
+Memphis Grizzlies	Reserves	Cameron Boozer	19:46	3	9	1	4	4	5	0	6	6	1	0	0	2	2	11
+Memphis Grizzlies	Reserves	Jerami Grant	19:14	1	1	0	0	5	7	0	4	4	2	2	2	1	0	7
+Memphis Grizzlies	Reserves	Javon Small	19:10	2	4	1	3	0	0	0	2	2	4	1	0	0	2	5
+Memphis Grizzlies	Reserves	Taylor Hendricks	18:56	10	15	0	2	3	4	1	3	4	1	0	0	0	4	23
+Memphis Grizzlies	Reserves	Isaiah Stewart	11:44	2	3	0	1	0	0	1	0	1	0	1	0	1	1	4
+Memphis Grizzlies	Reserves	Olivier-Maxence Prosper	3:55	0	1	0	1	2	2	0	0	0	0	0	0	0	0	2
+Memphis Grizzlies	Reserves	Jahmai Mashack	Did Not Play
+Memphis Grizzlies	Reserves	Quinten Post	Did Not Dress
+Memphis Grizzlies	Reserves	Karim López	Did Not Dress
+Memphis Grizzlies	Reserves	Richie Saunders	Did Not Dress
+Memphis Grizzlies	Reserves	GG Jackson	Did Not Dress
+Memphis Grizzlies	Reserves	Ty Jerome	Did Not Dress
+Memphis Grizzlies	Totals	Team Totals	240	45	90	9	35	23	29	6	36	42	31	10	5	9	28	122
+Los Angeles Clippers	Starters	Baba Miller	29:55	4	8	1	2	1	2	1	9	10	0	0	1	3	2	10
+Los Angeles Clippers	Starters	Brandon Ingram	28:41	5	12	2	3	7	8	1	0	1	0	0	0	3	1	19
+Los Angeles Clippers	Starters	Aaron Gordon	22:19	4	10	0	1	2	2	3	3	6	3	0	0	2	0	10
+Los Angeles Clippers	Starters	Keaton Wagler	16:42	1	4	0	2	5	6	2	2	4	1	0	1	1	5	7
+Los Angeles Clippers	Starters	Yanic Konan Niederhäuser	14:09	2	3	0	0	3	6	2	3	5	2	0	0	1	3	7
+Los Angeles Clippers	Reserves	Jalen Pickett	24:59	2	5	2	4	1	2	0	3	3	7	2	1	1	1	7
+Los Angeles Clippers	Reserves	Brook Lopez	22:29	3	10	1	6	7	8	1	1	2	0	2	2	0	2	14
+Los Angeles Clippers	Reserves	Gradey Dick	19:55	3	7	0	2	1	1	2	4	6	2	0	1	1	3	7
+Los Angeles Clippers	Reserves	Max Strus	19:36	1	5	0	4	3	3	0	3	3	2	1	0	3	1	5
+Los Angeles Clippers	Reserves	Kobe Sanders	18:15	1	4	1	2	1	2	1	1	2	2	0	0	2	3	4
+Los Angeles Clippers	Reserves	Cam Christie	9:06	1	4	0	2	0	0	1	0	1	1	1	0	0	0	2
+Los Angeles Clippers	Reserves	Nick Martinelli	7:17	3	5	0	1	0	1	1	1	2	0	0	1	0	1	6
+Los Angeles Clippers	Reserves	Zeke Nnaji	6:37	1	3	0	1	0	0	1	2	3	0	0	1	0	1	2
+Los Angeles Clippers	Reserves	Bradley Beal	Did Not Dress
+Los Angeles Clippers	Reserves	Darius Garland	Did Not Dress
+Los Angeles Clippers	Reserves	Isaiah Jackson	Did Not Dress
+Los Angeles Clippers	Reserves	Jordan Miller	Did Not Dress
+Los Angeles Clippers	Totals	Team Totals	240	31	80	7	30	31	41	16	32	48	20	6	8	17	23	100
+```
