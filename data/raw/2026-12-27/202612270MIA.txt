@@ -1,0 +1,42 @@
+Final: Charlotte Hornets 129, Miami Heat 123
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Charlotte Hornets	Starters	Brandon Miller	35:44	10	20	4	10	9	9	0	5	5	4	0	0	0	2	33
+Charlotte Hornets	Starters	Dennis Schröder	34:23	6	10	1	3	4	4	0	2	2	7	0	0	0	0	17
+Charlotte Hornets	Starters	Grayson Allen	34:11	7	14	4	9	6	8	0	6	6	2	0	0	2	2	24
+Charlotte Hornets	Starters	Grant Williams	31:25	7	12	4	7	1	1	0	6	6	0	1	0	1	6	19
+Charlotte Hornets	Starters	Ryan Kalkbrenner	27:44	2	4	0	0	2	2	2	2	4	1	0	1	0	2	6
+Charlotte Hornets	Reserves	Christian Anderson	20:11	2	5	1	3	2	2	0	1	1	6	0	0	1	1	7
+Charlotte Hornets	Reserves	Hannes Steinbach	18:53	1	4	0	0	2	2	2	5	7	2	0	0	0	1	4
+Charlotte Hornets	Reserves	Tidjane Salaün	16:10	3	4	3	4	2	4	0	5	5	0	1	1	0	2	11
+Charlotte Hornets	Reserves	Sion James	15:07	3	6	2	4	0	0	0	2	2	1	1	0	0	3	8
+Charlotte Hornets	Reserves	Royce O'Neale	6:12	0	1	0	1	0	0	0	0	0	0	0	0	1	0	0
+Charlotte Hornets	Reserves	Michael Ajayi	Did Not Play
+Charlotte Hornets	Reserves	Kylan Boswell	Did Not Play
+Charlotte Hornets	Reserves	PJ Hall	Did Not Play
+Charlotte Hornets	Reserves	Liam McNeeley	Did Not Play
+Charlotte Hornets	Reserves	Kon Knueppel	Did Not Dress
+Charlotte Hornets	Reserves	Coby White	Did Not Dress
+Charlotte Hornets	Reserves	Naz Reid	Did Not Dress
+Charlotte Hornets	Reserves	Moussa Diabaté	Did Not Dress
+Charlotte Hornets	Totals	Team Totals	240	41	80	19	41	28	32	4	34	38	23	3	2	5	19	129
+Miami Heat	Starters	Davion Mitchell	36:31	5	9	1	4	0	0	0	2	2	6	0	0	1	5	11
+Miami Heat	Starters	Bam Adebayo	36:12	9	14	1	4	7	8	1	9	10	6	0	1	0	2	26
+Miami Heat	Starters	Giannis Antetokounmpo	35:23	10	17	3	5	4	10	5	5	10	5	0	1	2	5	27
+Miami Heat	Starters	Pelle Larsson	24:38	4	10	1	5	4	4	2	2	4	2	0	0	0	4	13
+Miami Heat	Starters	Klay Thompson	21:58	5	11	3	6	3	3	0	1	1	0	0	0	0	2	16
+Miami Heat	Reserves	Ryan Conwell	26:11	3	7	2	6	1	1	0	1	1	2	1	0	0	3	9
+Miami Heat	Reserves	Andrew Wiggins	24:24	3	7	2	2	0	0	1	1	2	0	0	0	1	2	8
+Miami Heat	Reserves	Nikola Jović	12:22	0	2	0	2	2	2	0	2	2	3	0	0	0	1	2
+Miami Heat	Reserves	Bobby Portis Jr.	12:03	3	5	3	5	2	2	0	4	4	1	0	0	1	0	11
+Miami Heat	Reserves	Dru Smith	10:18	0	3	0	2	0	0	1	1	2	6	1	0	0	2	0
+Miami Heat	Reserves	Simone Fontecchio	Did Not Play
+Miami Heat	Reserves	Myron Gardner	Did Not Play
+Miami Heat	Reserves	Vladislav Goldin	Did Not Play
+Miami Heat	Reserves	Tim Hardaway Jr.	Did Not Play
+Miami Heat	Reserves	Nick Richards	Did Not Play
+Miami Heat	Reserves	Keshad Johnson	Did Not Dress
+Miami Heat	Reserves	Tre Donaldson	Did Not Dress
+Miami Heat	Totals	Team Totals	240	42	85	16	41	23	30	10	28	38	31	2	2	5	26	123
+```

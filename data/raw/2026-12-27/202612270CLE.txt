@@ -1,0 +1,42 @@
+Final: Washington Wizards 104, Cleveland Cavaliers 123
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Washington Wizards	Starters	Trae Young	34:10	9	21	5	11	1	1	1	4	5	13	1	0	3	2	24
+Washington Wizards	Starters	Anthony Davis	33:41	10	17	2	4	0	0	1	9	10	1	0	1	4	3	22
+Washington Wizards	Starters	AJ Dybantsa	32:02	5	12	0	2	2	2	2	2	4	3	1	0	4	3	12
+Washington Wizards	Starters	Alex Sarr	31:22	2	10	2	7	0	0	0	4	4	1	0	3	0	3	6
+Washington Wizards	Starters	Bub Carrington	25:39	4	6	4	5	2	3	1	3	4	2	1	0	2	4	14
+Washington Wizards	Reserves	Will Riley	22:20	2	4	1	2	1	1	2	0	2	3	0	0	1	2	6
+Washington Wizards	Reserves	Bilal Coulibaly	19:54	1	3	0	2	0	0	0	1	1	2	2	0	0	1	2
+Washington Wizards	Reserves	Tre Johnson	17:47	2	8	1	4	2	2	0	2	2	1	0	0	1	2	7
+Washington Wizards	Reserves	John Ukomadu	14:14	3	6	2	3	0	0	2	7	9	1	3	0	2	0	8
+Washington Wizards	Reserves	Tre Mann	8:52	1	3	1	3	0	0	0	1	1	1	0	0	1	2	3
+Washington Wizards	Reserves	Deandre Ayton	Did Not Play
+Washington Wizards	Reserves	Anthony Gill	Did Not Play
+Washington Wizards	Reserves	Khris Middleton	Did Not Play
+Washington Wizards	Reserves	Justin Champagnie	Did Not Dress
+Washington Wizards	Reserves	Felix Okpara	Did Not Dress
+Washington Wizards	Reserves	Jamir Watkins	Did Not Dress
+Washington Wizards	Reserves	Kyshawn George	Did Not Dress
+Washington Wizards	Reserves	Tristan Vukčević	Did Not Dress
+Washington Wizards	Totals	Team Totals	240	39	90	18	43	8	9	9	33	42	28	8	4	18	22	104
+Cleveland Cavaliers	Starters	Donovan Mitchell	36:32	14	24	5	12	1	1	0	4	4	5	1	0	2	0	34
+Cleveland Cavaliers	Starters	James Harden	35:56	9	15	2	8	9	9	1	4	5	7	2	0	4	2	29
+Cleveland Cavaliers	Starters	Evan Mobley	33:18	7	14	0	3	3	6	0	6	6	4	1	2	0	2	17
+Cleveland Cavaliers	Starters	Jarrett Allen	31:18	6	9	0	0	4	6	3	7	10	2	2	0	0	3	16
+Cleveland Cavaliers	Starters	Sam Merrill	28:38	4	8	2	4	0	0	3	5	8	2	1	0	3	0	10
+Cleveland Cavaliers	Reserves	Peyton Watson	23:16	1	3	1	2	0	0	0	3	3	0	1	1	0	1	3
+Cleveland Cavaliers	Reserves	Craig Porter Jr.	19:52	2	4	1	1	0	0	0	3	3	1	3	0	1	1	5
+Cleveland Cavaliers	Reserves	Meleek Thomas	16:45	4	9	1	3	0	0	0	1	1	5	0	0	2	3	9
+Cleveland Cavaliers	Reserves	Thomas Bryant	12:05	0	2	0	1	0	0	1	3	4	1	0	0	0	1	0
+Cleveland Cavaliers	Reserves	Tyrese Proctor	1:30	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0
+Cleveland Cavaliers	Reserves	Khalifa Diop	0:51	0	0	0	0	0	0	0	1	1	0	0	0	0	0	0
+Cleveland Cavaliers	Reserves	Mario Hezonja	Did Not Play
+Cleveland Cavaliers	Reserves	Nae'Qwan Tomlin	Did Not Dress
+Cleveland Cavaliers	Reserves	Norchad Omier	Did Not Dress
+Cleveland Cavaliers	Reserves	Jaylon Tyson	Did Not Dress
+Cleveland Cavaliers	Reserves	Zack Austin	Did Not Dress
+Cleveland Cavaliers	Reserves	Ernest Udeh Jr.	Did Not Dress
+Cleveland Cavaliers	Totals	Team Totals	240	47	88	12	34	17	22	8	37	45	28	11	3	12	13	123
+```

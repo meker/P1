@@ -1,0 +1,43 @@
+Final: Indiana Pacers 102, Denver Nuggets 125
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Indiana Pacers	Starters	Kelly Oubre Jr.	28:30	5	13	3	8	1	2	0	2	2	0	0	1	1	3	14
+Indiana Pacers	Starters	Andrew Nembhard	25:48	0	7	0	2	2	4	0	2	2	7	0	0	5	0	2
+Indiana Pacers	Starters	Ivica Zubac	25:14	6	10	0	0	1	2	1	10	11	2	0	0	3	3	13
+Indiana Pacers	Starters	Obi Toppin	22:40	4	5	3	3	2	2	1	3	4	2	1	0	2	0	13
+Indiana Pacers	Starters	Blake Wesley	18:55	1	7	0	3	0	0	0	1	1	1	0	0	0	5	2
+Indiana Pacers	Reserves	Jay Huff	22:46	9	13	3	7	0	0	2	1	3	1	1	1	1	3	21
+Indiana Pacers	Reserves	Jarace Walker	22:31	5	7	2	4	1	1	0	4	4	4	0	0	3	1	13
+Indiana Pacers	Reserves	Jalen Slawson	21:11	4	5	2	3	1	2	1	4	5	3	0	1	1	1	11
+Indiana Pacers	Reserves	Braden Smith	21:08	1	2	0	0	2	3	0	2	2	3	1	0	2	3	4
+Indiana Pacers	Reserves	Kobe Brown	15:23	2	3	0	1	1	2	3	2	5	1	0	0	1	0	5
+Indiana Pacers	Reserves	T.J. McConnell	10:02	1	4	0	0	0	0	0	3	3	5	0	0	0	0	2
+Indiana Pacers	Reserves	Larry Nance Jr.	5:52	1	3	0	1	0	0	1	0	1	0	0	0	0	0	2
+Indiana Pacers	Reserves	Pascal Siakam	Did Not Dress
+Indiana Pacers	Reserves	Tyrese Haliburton	Did Not Dress
+Indiana Pacers	Reserves	Aaron Nesmith	Did Not Dress
+Indiana Pacers	Reserves	Quenton Jackson	Did Not Dress
+Indiana Pacers	Reserves	Ben Sheppard	Did Not Dress
+Indiana Pacers	Reserves	Johnny Furphy	Did Not Dress
+Indiana Pacers	Totals	Team Totals	240	39	79	13	32	11	18	9	34	43	29	3	3	19	19	102
+Denver Nuggets	Starters	Jamal Murray	36:42	14	25	4	9	6	7	0	4	4	3	2	0	2	3	38
+Denver Nuggets	Starters	Nikola Jokić	30:04	9	18	1	4	5	6	0	7	7	12	1	1	0	2	24
+Denver Nuggets	Starters	Derrick Jones Jr.	28:38	3	8	1	2	0	0	1	3	4	0	2	0	0	1	7
+Denver Nuggets	Starters	Cameron Johnson	28:21	1	6	1	5	3	3	0	3	3	2	1	0	3	1	6
+Denver Nuggets	Starters	Christian Braun	19:43	4	6	1	3	0	0	2	2	4	2	3	1	1	4	9
+Denver Nuggets	Reserves	Kris Dunn	26:11	2	6	0	2	0	0	3	5	8	4	1	0	0	3	4
+Denver Nuggets	Reserves	Julian Strawther	25:21	5	10	1	4	7	7	2	1	3	3	1	0	2	0	18
+Denver Nuggets	Reserves	Marvin Bagley III	15:00	3	7	0	1	0	0	2	3	5	0	1	1	0	0	6
+Denver Nuggets	Reserves	Bryce Hopkins	14:25	2	4	0	0	0	0	2	5	7	0	0	0	0	1	4
+Denver Nuggets	Reserves	Ryan Nembhard	3:52	1	1	1	1	4	4	0	0	0	1	0	0	1	1	7
+Denver Nuggets	Reserves	DaRon Holmes	2:56	0	0	0	0	0	0	0	1	1	0	0	0	0	2	0
+Denver Nuggets	Reserves	Alpha Diallo	2:56	0	1	0	1	0	0	0	0	0	0	0	0	0	1	0
+Denver Nuggets	Reserves	Cam Whitmore	2:56	1	1	0	0	0	0	0	1	1	1	0	0	0	0	2
+Denver Nuggets	Reserves	Tyus Jones	2:55	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+Denver Nuggets	Reserves	Rui Hachimura	Did Not Dress
+Denver Nuggets	Reserves	DeMar DeRozan	Did Not Dress
+Denver Nuggets	Reserves	Trevon Brazile	Did Not Dress
+Denver Nuggets	Reserves	Spencer Jones	Did Not Dress
+Denver Nuggets	Totals	Team Totals	240	45	93	10	32	25	27	12	35	47	28	12	3	9	20	125
+```

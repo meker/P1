@@ -1,0 +1,42 @@
+Final: Atlanta Hawks 96, San Antonio Spurs 132
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Atlanta Hawks	Starters	Kingston Flemings	29:50	5	14	0	2	3	4	0	1	1	5	3	0	1	4	13
+Atlanta Hawks	Starters	Dyson Daniels	26:17	6	14	1	4	0	0	3	5	8	3	2	0	1	1	13
+Atlanta Hawks	Starters	Nickeil Alexander-Walker	25:42	1	14	1	9	4	5	1	0	1	1	0	0	1	1	7
+Atlanta Hawks	Starters	Onyeka Okongwu	25:00	5	10	2	3	0	0	4	5	9	3	0	0	0	2	12
+Atlanta Hawks	Starters	Luguentz Dort	23:19	1	8	0	5	0	0	1	2	3	1	0	1	1	1	2
+Atlanta Hawks	Reserves	Zuby Ejiofor	29:14	3	8	1	4	3	4	2	8	10	1	0	0	2	3	10
+Atlanta Hawks	Reserves	Jalen Wilson	25:40	2	7	2	5	10	10	2	4	6	1	0	0	2	3	16
+Atlanta Hawks	Reserves	RayJ Dennis	23:00	3	8	1	4	2	2	0	5	5	2	0	1	1	1	9
+Atlanta Hawks	Reserves	Jock Landale	18:46	5	7	1	2	0	0	3	3	6	2	0	0	0	2	11
+Atlanta Hawks	Reserves	Dorian Finney-Smith	8:58	0	2	0	2	0	0	0	0	0	1	0	0	0	0	0
+Atlanta Hawks	Reserves	Rafael Castro	4:14	1	1	0	0	1	2	1	0	1	0	0	0	0	0	3
+Atlanta Hawks	Reserves	Aaron Wiggins	Not With Team
+Atlanta Hawks	Reserves	CJ McCollum	Did Not Dress
+Atlanta Hawks	Reserves	Jalen Johnson	Did Not Dress
+Atlanta Hawks	Reserves	Corey Kispert	Did Not Dress
+Atlanta Hawks	Reserves	Mouhamed Gueye	Did Not Dress
+Atlanta Hawks	Reserves	Asa Newell	Did Not Dress
+Atlanta Hawks	Reserves	Henri Veesaar	Did Not Dress
+Atlanta Hawks	Totals	Team Totals	240	32	93	9	40	23	27	17	33	50	20	5	2	9	18	96
+San Antonio Spurs	Starters	Stephon Castle	27:50	6	13	3	9	9	13	1	3	4	4	0	0	2	0	24
+San Antonio Spurs	Starters	Dylan Harper	27:41	11	19	4	9	0	1	0	4	4	8	3	0	2	1	26
+San Antonio Spurs	Starters	Devin Vassell	26:33	4	9	2	4	1	1	0	7	7	5	0	1	0	1	11
+San Antonio Spurs	Starters	Julian Champagnie	22:49	4	9	3	7	0	0	2	6	8	2	0	0	0	1	11
+San Antonio Spurs	Starters	Luke Kornet	21:38	1	1	0	0	0	0	1	5	6	1	1	3	1	1	2
+San Antonio Spurs	Reserves	Tobias Harris	27:47	3	9	2	6	3	4	0	7	7	3	1	1	2	1	11
+San Antonio Spurs	Reserves	Carter Bryant	24:46	8	12	4	8	1	2	0	2	2	2	1	0	1	2	21
+San Antonio Spurs	Reserves	Ja'Kobi Gillespie	18:17	3	6	1	4	0	0	2	3	5	4	2	0	0	5	7
+San Antonio Spurs	Reserves	Harrison Barnes	18:05	2	4	2	4	0	0	1	1	2	2	0	0	0	0	6
+San Antonio Spurs	Reserves	Tarris Reed Jr.	17:24	3	5	0	0	1	1	4	5	9	2	0	1	0	3	7
+San Antonio Spurs	Reserves	David Jones Garcia	7:10	2	5	1	1	1	2	1	0	1	1	0	0	0	3	6
+San Antonio Spurs	Reserves	Maliq Brown	Did Not Dress
+San Antonio Spurs	Reserves	Jayden Quaintance	Did Not Dress
+San Antonio Spurs	Reserves	Victor Wembanyama	Did Not Dress
+San Antonio Spurs	Reserves	De'Aaron Fox	Did Not Dress
+San Antonio Spurs	Reserves	Jordan McLaughlin	Did Not Dress
+San Antonio Spurs	Reserves	Keldon Johnson	Did Not Dress
+San Antonio Spurs	Totals	Team Totals	240	47	92	22	52	16	24	12	43	55	34	8	6	8	18	132
+```

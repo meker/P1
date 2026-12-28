@@ -1,0 +1,42 @@
+Final: Milwaukee Bucks 92, Orlando Magic 113
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Milwaukee Bucks	Starters	Kel'el Ware	31:16	6	16	0	5	4	7	4	7	11	2	0	0	3	2	16
+Milwaukee Bucks	Starters	Tyler Herro	30:20	5	17	3	7	0	0	1	6	7	4	0	0	3	1	13
+Milwaukee Bucks	Starters	AJ Green	29:28	2	7	2	7	0	0	0	1	1	0	2	1	1	4	6
+Milwaukee Bucks	Starters	Ryan Rollins	24:47	1	7	0	3	4	5	0	3	3	5	0	0	0	3	6
+Milwaukee Bucks	Starters	Pete Nance	16:29	1	2	1	2	0	0	0	1	1	0	0	0	2	2	3
+Milwaukee Bucks	Reserves	Kasparas Jakučionis	26:28	6	11	1	5	3	3	1	3	4	6	5	0	2	3	16
+Milwaukee Bucks	Reserves	Brayden Burries	24:18	5	9	2	2	4	5	2	0	2	1	1	0	2	2	16
+Milwaukee Bucks	Reserves	Nate Ament	18:02	2	5	1	3	4	4	1	2	3	0	0	0	0	1	9
+Milwaukee Bucks	Reserves	Bogoljub Marković	16:57	1	3	0	1	0	0	2	2	4	2	0	0	0	3	2
+Milwaukee Bucks	Reserves	Jericho Sims	16:26	2	2	0	0	1	2	0	1	1	1	0	0	2	2	5
+Milwaukee Bucks	Reserves	Cormac Ryan	5:29	0	1	0	1	0	0	0	0	0	2	0	0	0	0	0
+Milwaukee Bucks	Reserves	Caris LeVert	Did Not Play
+Milwaukee Bucks	Reserves	Kyle Kuzma	Did Not Dress
+Milwaukee Bucks	Reserves	Jaime Jaquez Jr.	Did Not Dress
+Milwaukee Bucks	Reserves	Ousmane Dieng	Did Not Dress
+Milwaukee Bucks	Reserves	Myles Turner	Did Not Dress
+Milwaukee Bucks	Reserves	Kam Jones	Did Not Dress
+Milwaukee Bucks	Totals	Team Totals	240	31	80	10	36	20	26	11	26	37	23	8	1	15	23	92
+Orlando Magic	Starters	Jalen Suggs	31:22	4	9	1	6	0	0	0	2	2	3	3	1	3	2	9
+Orlando Magic	Starters	Desmond Bane	29:27	6	11	3	8	4	4	0	3	3	3	1	0	1	2	19
+Orlando Magic	Starters	Tristan da Silva	28:20	7	13	2	7	0	0	3	0	3	2	1	0	2	0	16
+Orlando Magic	Starters	Wendell Carter Jr.	28:18	5	11	2	4	1	1	3	5	8	6	0	2	0	1	13
+Orlando Magic	Starters	Nikola Vučević	26:07	1	6	0	3	0	0	1	6	7	4	2	1	2	2	2
+Orlando Magic	Reserves	Anthony Black	35:53	5	11	1	6	9	9	1	6	7	5	1	2	4	2	20
+Orlando Magic	Reserves	Kevin Porter Jr.	23:33	10	15	4	5	3	3	3	5	8	4	1	0	1	2	27
+Orlando Magic	Reserves	Jamal Cain	16:15	1	2	0	1	2	4	1	0	1	0	0	0	0	2	4
+Orlando Magic	Reserves	Jevon Carter	11:17	0	2	0	1	0	0	0	1	1	1	0	0	0	2	0
+Orlando Magic	Reserves	Colin Castleton	4:44	0	0	0	0	0	0	0	0	0	0	0	0	1	2	0
+Orlando Magic	Reserves	Alex Morales	4:44	1	1	1	1	0	0	0	1	1	0	0	0	0	0	3
+Orlando Magic	Reserves	Izaiyah Nelson	Did Not Dress
+Orlando Magic	Reserves	Jonathan Isaac	Did Not Dress
+Orlando Magic	Reserves	Jase Richardson	Did Not Dress
+Orlando Magic	Reserves	Noah Penda	Did Not Dress
+Orlando Magic	Reserves	Goga Bitadze	Did Not Dress
+Orlando Magic	Reserves	Franz Wagner	Did Not Dress
+Orlando Magic	Reserves	Paolo Banchero	Did Not Dress
+Orlando Magic	Totals	Team Totals	240	40	81	14	42	19	21	12	29	41	28	9	6	14	17	113
+```

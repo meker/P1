@@ -1,0 +1,42 @@
+Final: Utah Jazz 122, Sacramento Kings 117
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Utah Jazz	Starters	Keyonte George	38:26	9	23	1	10	2	2	0	1	1	14	1	0	5	2	21
+Utah Jazz	Starters	Lauri Markkanen	37:32	7	13	6	11	5	5	0	4	4	3	1	2	1	2	25
+Utah Jazz	Starters	Ace Bailey	31:40	8	12	3	4	0	0	3	3	6	0	1	0	0	5	19
+Utah Jazz	Starters	Svi Mykhailiuk	27:30	4	4	2	2	0	0	2	1	3	1	0	1	0	0	10
+Utah Jazz	Starters	Jaren Jackson Jr.	21:07	3	10	1	3	0	0	1	6	7	5	1	1	0	2	7
+Utah Jazz	Reserves	Jaxson Hayes	26:53	5	5	0	0	0	0	2	2	4	2	1	3	1	2	10
+Utah Jazz	Reserves	Cam Thomas	23:57	6	14	0	5	6	6	0	2	2	4	0	0	3	1	18
+Utah Jazz	Reserves	Brice Sensabaugh	9:43	0	2	0	2	0	0	0	2	2	0	0	0	0	1	0
+Utah Jazz	Reserves	Josh Okogie	9:34	2	5	1	2	0	0	3	1	4	1	0	0	0	0	5
+Utah Jazz	Reserves	Isaiah Collier	9:34	2	3	0	0	3	6	0	2	2	4	1	0	0	1	7
+Utah Jazz	Reserves	Kyle Filipowski	4:04	0	0	0	0	0	0	0	1	1	0	0	0	0	1	0
+Utah Jazz	Reserves	Mo Bamba	Did Not Play
+Utah Jazz	Reserves	Jusuf Nurkić	Did Not Dress
+Utah Jazz	Reserves	Josh Green	Did Not Dress
+Utah Jazz	Reserves	Harrison Ingram	Did Not Dress
+Utah Jazz	Reserves	Chucky Hepburn	Did Not Dress
+Utah Jazz	Reserves	Jonas Aidoo	Did Not Dress
+Utah Jazz	Reserves	Darryn Peterson	Did Not Dress
+Utah Jazz	Totals	Team Totals	240	46	91	14	39	16	19	11	25	36	34	6	7	10	17	122
+Sacramento Kings	Starters	Darius Acuff Jr.	36:08	13	24	4	7	7	8	0	0	0	5	1	0	4	1	37
+Sacramento Kings	Starters	De'Andre Hunter	35:53	3	9	1	5	2	2	3	4	7	4	0	0	1	6	9
+Sacramento Kings	Starters	Zach LaVine	35:43	4	13	1	7	10	11	1	4	5	4	2	0	1	2	19
+Sacramento Kings	Starters	Precious Achiuwa	32:46	2	9	0	1	4	4	1	4	5	1	1	1	1	3	8
+Sacramento Kings	Starters	Domantas Sabonis	28:48	10	10	2	2	3	4	5	7	12	7	2	0	2	5	25
+Sacramento Kings	Reserves	Maxime Raynaud	18:06	3	5	0	0	0	0	2	3	5	3	0	0	0	1	6
+Sacramento Kings	Reserves	Daeqwon Plowden	13:56	1	2	1	2	0	0	0	5	5	1	1	1	0	0	3
+Sacramento Kings	Reserves	Malik Monk	13:05	3	7	1	2	0	0	0	2	2	1	0	0	1	1	7
+Sacramento Kings	Reserves	Emanuel Sharp	12:58	0	1	0	1	0	0	0	0	0	0	1	0	1	4	0
+Sacramento Kings	Reserves	Gabe Vincent	11:31	1	4	1	2	0	0	0	2	2	2	1	0	0	0	3
+Sacramento Kings	Reserves	Dylan Cardwell	1:06	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+Sacramento Kings	Reserves	Alex Karaban	Did Not Play
+Sacramento Kings	Reserves	Sean Pedulla	Did Not Dress
+Sacramento Kings	Reserves	Leaky Black	Did Not Dress
+Sacramento Kings	Reserves	Jonathan Mogbo	Did Not Dress
+Sacramento Kings	Reserves	Keegan Murray	Did Not Dress
+Sacramento Kings	Reserves	Ben Simmons	Did Not Dress
+Sacramento Kings	Totals	Team Totals	240	40	85	11	29	26	29	12	31	43	28	9	2	11	23	117
+```

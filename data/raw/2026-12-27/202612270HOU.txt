@@ -1,0 +1,42 @@
+Final: Oklahoma City Thunder 119, Houston Rockets 102
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Oklahoma City Thunder	Starters	Bennett Stirtz	35:44	6	13	3	8	4	4	0	5	5	8	0	0	1	3	19
+Oklahoma City Thunder	Starters	Micah Peavy	30:44	4	8	0	1	0	0	3	4	7	2	0	0	2	4	8
+Oklahoma City Thunder	Starters	Jared McCain	30:39	10	16	5	9	4	7	0	5	5	5	0	0	2	2	29
+Oklahoma City Thunder	Starters	Aday Mara	29:27	6	13	1	3	0	2	1	5	6	2	0	3	2	5	13
+Oklahoma City Thunder	Starters	Nique Clifford	18:18	1	6	0	1	0	0	2	2	4	0	1	0	0	3	2
+Oklahoma City Thunder	Reserves	Josh Dix	26:02	3	6	2	3	0	0	1	5	6	1	1	0	0	0	8
+Oklahoma City Thunder	Reserves	Kenrich Williams	24:18	4	8	1	4	1	1	0	3	3	2	2	0	0	4	10
+Oklahoma City Thunder	Reserves	Brooks Barnhizer	22:37	2	7	1	2	5	6	0	1	1	1	1	0	1	2	10
+Oklahoma City Thunder	Reserves	Nikola Topić	22:11	7	11	5	5	1	2	1	2	3	1	1	0	4	4	20
+Oklahoma City Thunder	Reserves	Alex Caruso	Did Not Dress
+Oklahoma City Thunder	Reserves	Isaiah Hartenstein	Did Not Dress
+Oklahoma City Thunder	Reserves	Jaylin Williams	Did Not Dress
+Oklahoma City Thunder	Reserves	Ajay Mitchell	Did Not Dress
+Oklahoma City Thunder	Reserves	Thomas Sorber	Did Not Dress
+Oklahoma City Thunder	Reserves	Shai Gilgeous-Alexander	Did Not Dress
+Oklahoma City Thunder	Reserves	Chet Holmgren	Did Not Dress
+Oklahoma City Thunder	Reserves	Jalen Williams	Did Not Dress
+Oklahoma City Thunder	Reserves	Cason Wallace	Did Not Dress
+Oklahoma City Thunder	Totals	Team Totals	240	43	88	18	36	15	22	8	32	40	22	6	3	12	27	119
+Houston Rockets	Starters	Alperen Şengün	39:49	13	27	1	5	9	10	8	10	18	4	2	2	5	4	36
+Houston Rockets	Starters	Kevin Durant	36:03	6	14	0	2	6	6	1	3	4	3	0	1	2	3	18
+Houston Rockets	Starters	Amen Thompson	31:41	3	6	0	1	5	6	2	8	10	2	1	0	0	6	11
+Houston Rockets	Starters	Fred VanVleet	30:55	3	9	2	5	0	0	0	0	0	5	1	0	1	3	8
+Houston Rockets	Starters	Jabari Smith Jr.	28:30	3	7	2	5	5	5	0	3	3	1	0	1	1	1	13
+Houston Rockets	Reserves	Tari Eason	25:18	4	5	0	0	3	3	2	5	7	1	3	0	2	1	11
+Houston Rockets	Reserves	Reed Sheppard	16:26	1	8	0	4	2	4	0	1	1	0	2	0	1	2	4
+Houston Rockets	Reserves	Marcus Smart	16:21	0	5	0	4	0	0	0	1	1	2	1	0	0	2	0
+Houston Rockets	Reserves	Steven Adams	6:29	0	0	0	0	1	4	0	2	2	0	0	1	0	0	1
+Houston Rockets	Reserves	Bogdan Bogdanović	5:01	0	0	0	0	0	0	0	0	0	1	0	0	0	1	0
+Houston Rockets	Reserves	Isaiah Crawford	1:09	0	0	0	0	0	0	1	0	1	0	0	0	0	0	0
+Houston Rockets	Reserves	Oscar Tshiebwe	1:09	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0
+Houston Rockets	Reserves	Jae'Sean Tate	1:09	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Houston Rockets	Reserves	Clint Capela	Did Not Play
+Houston Rockets	Reserves	Julian Phillips	Did Not Dress
+Houston Rockets	Reserves	Bruce Thornton	Did Not Dress
+Houston Rockets	Reserves	Quadir Copeland	Did Not Dress
+Houston Rockets	Totals	Team Totals	240	33	81	5	26	31	38	14	33	47	19	10	5	12	24	102
+```

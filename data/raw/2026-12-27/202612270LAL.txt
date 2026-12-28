@@ -1,0 +1,43 @@
+Final: Memphis Grizzlies 98, Los Angeles Lakers 110
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Memphis Grizzlies	Starters	Cam Spencer	34:33	6	12	1	5	2	2	1	2	3	4	0	0	3	2	15
+Memphis Grizzlies	Starters	Cedric Coward	32:42	5	16	2	9	4	4	1	4	5	1	1	0	3	3	16
+Memphis Grizzlies	Starters	Cameron Boozer	26:41	4	10	1	5	5	7	1	1	2	3	0	0	3	1	14
+Memphis Grizzlies	Starters	Zach Edey	23:22	6	9	0	0	0	0	6	5	11	0	0	3	0	1	12
+Memphis Grizzlies	Starters	Jaylen Wells	22:25	3	6	2	5	0	2	0	3	3	3	0	0	1	4	8
+Memphis Grizzlies	Reserves	Jerami Grant	23:16	0	5	0	3	0	0	1	1	2	0	1	1	1	2	0
+Memphis Grizzlies	Reserves	Isaiah Stewart	22:53	4	11	1	4	3	3	3	6	9	1	2	1	0	1	12
+Memphis Grizzlies	Reserves	Scotty Pippen Jr.	19:29	1	4	0	1	2	2	0	1	1	2	2	0	4	3	4
+Memphis Grizzlies	Reserves	Taylor Hendricks	15:21	2	2	2	2	3	4	0	3	3	0	0	0	1	2	9
+Memphis Grizzlies	Reserves	Javon Small	13:27	2	5	0	1	4	4	0	0	0	4	1	1	0	0	8
+Memphis Grizzlies	Reserves	Jahmai Mashack	5:51	0	0	0	0	0	0	0	1	1	0	0	0	0	1	0
+Memphis Grizzlies	Reserves	Olivier-Maxence Prosper	Did Not Play
+Memphis Grizzlies	Reserves	Ty Jerome	Did Not Dress
+Memphis Grizzlies	Reserves	Kris Murray	Did Not Dress
+Memphis Grizzlies	Reserves	GG Jackson	Did Not Dress
+Memphis Grizzlies	Reserves	Quinten Post	Did Not Dress
+Memphis Grizzlies	Reserves	Karim López	Did Not Dress
+Memphis Grizzlies	Reserves	Richie Saunders	Did Not Dress
+Memphis Grizzlies	Totals	Team Totals	240	33	80	9	35	23	28	13	27	40	18	7	6	16	20	98
+Los Angeles Lakers	Starters	Quentin Grimes	36:26	7	18	3	10	6	8	0	3	3	5	2	0	2	3	23
+Los Angeles Lakers	Starters	Austin Reaves	36:22	14	22	4	8	8	9	0	3	3	9	1	0	5	2	40
+Los Angeles Lakers	Starters	Walker Kessler	34:13	2	4	0	0	1	2	6	5	11	3	0	4	2	4	5
+Los Angeles Lakers	Starters	Matisse Thybulle	29:03	1	5	1	4	1	1	0	1	1	2	5	0	1	2	4
+Los Angeles Lakers	Starters	Jake LaRavia	23:56	3	6	1	3	1	2	2	2	4	3	1	2	1	3	8
+Los Angeles Lakers	Reserves	Collin Sexton	20:17	5	12	1	3	0	0	0	1	1	1	1	0	2	4	11
+Los Angeles Lakers	Reserves	Ziaire Williams	17:50	3	7	2	4	2	2	1	3	4	2	1	0	0	2	10
+Los Angeles Lakers	Reserves	Sandro Mamukelashvili	15:45	3	5	0	1	0	0	2	2	4	3	0	0	0	1	6
+Los Angeles Lakers	Reserves	Carson Cooper	13:47	0	1	0	0	0	0	2	3	5	0	0	0	0	2	0
+Los Angeles Lakers	Reserves	Adou Thiero	12:21	1	3	1	3	0	0	0	3	3	0	0	0	0	1	3
+Los Angeles Lakers	Reserves	Jaden Hardy	Did Not Play
+Los Angeles Lakers	Reserves	Bronny James	Did Not Play
+Los Angeles Lakers	Reserves	Kevon Looney	Did Not Play
+Los Angeles Lakers	Reserves	Chris Mañon	Did Not Play
+Los Angeles Lakers	Reserves	Jarred Vanderbilt	Did Not Play
+Los Angeles Lakers	Reserves	Cameron Carr	Did Not Dress
+Los Angeles Lakers	Reserves	Arthur Kaluma	Did Not Dress
+Los Angeles Lakers	Reserves	Luka Dončić	Did Not Dress
+Los Angeles Lakers	Totals	Team Totals	240	39	83	13	36	19	24	13	26	39	28	11	6	13	24	110
+```
