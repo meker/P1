@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-28",
+ "updated_at": "2026-12-28T18:33:34Z",
+ "games": 4,
+ "final": 0,
+ "pending": 4,
+ "problems": 0,
+ "sources": [],
+ "list": [
+  {
+   "boxid": "202612280TOR",
+   "away": "NOP",
+   "home": "TOR",
+   "status": "not started",
+   "status_text": "7:30 pm ET",
+   "source": null,
+   "away_score": null,
+   "home_score": null,
+   "final_at": null,
+   "nba_game_id": "0022600458",
+   "espn_event_id": null,
+   "url": null,
+   "problems": []
+  },
+  {
+   "boxid": "202612280BOS",
+   "away": "CLE",
+   "home": "BOS",
+   "status": "not started",
+   "status_text": "8:00 pm ET",
+   "source": null,
+   "away_score": null,
+   "home_score": null,
+   "final_at": null,
+   "nba_game_id": "0022600459",
+   "espn_event_id": null,
+   "url": null,
+   "problems": []
+  },
+  {
+   "boxid": "202612280PHO",
+   "away": "GSW",
+   "home": "PHO",
+   "status": "not started",
+   "status_text": "9:00 pm ET",
+   "source": null,
+   "away_score": null,
+   "home_score": null,
+   "final_at": null,
+   "nba_game_id": "0022600460",
+   "espn_event_id": null,
+   "url": null,
+   "problems": []
+  },
+  {
+   "boxid": "202612280DEN",
+   "away": "MIN",
+   "home": "DEN",
+   "status": "not started",
+   "status_text": "10:30 pm ET",
+   "source": null,
+   "away_score": null,
+   "home_score": null,
+   "final_at": null,
+   "nba_game_id": "0022600461",
+   "espn_event_id": null,
+   "url": null,
+   "problems": []
+  }
+ ]
+}
