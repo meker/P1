@@ -1,0 +1,9 @@
+Chicago Bulls||Atlanta Hawks|||not final
+Los Angeles Clippers||Indiana Pacers|||not final
+Orlando Magic||Charlotte Hornets|||not final
+Miami Heat||Dallas Mavericks|||not final
+San Antonio Spurs||Memphis Grizzlies|||not final
+Milwaukee Bucks||Oklahoma City Thunder|||not final
+Brooklyn Nets||Portland Trail Blazers|||not final
+Philadelphia 76ers||Sacramento Kings|||not final
+Houston Rockets||Los Angeles Lakers|||not final
