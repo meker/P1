@@ -1,4 +1,4 @@
-Minnesota Timberwolves||Denver Nuggets|||not final
 New Orleans Pelicans|95|Toronto Raptors|108|https://www.basketball-reference.com/boxscores/202612280TOR.html|final
 Cleveland Cavaliers|120|Boston Celtics|134|https://www.basketball-reference.com/boxscores/202612280BOS.html|final
 Golden State Warriors|107|Phoenix Suns|110|https://www.basketball-reference.com/boxscores/202612280PHO.html|final
+Minnesota Timberwolves|113|Denver Nuggets|101|https://www.basketball-reference.com/boxscores/202612280DEN.html|final
