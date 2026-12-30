@@ -1,0 +1,42 @@
+Final: Los Angeles Clippers 118, Indiana Pacers 120
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Los Angeles Clippers	Starters	Brandon Ingram	34:36	7	19	0	4	4	4	1	3	4	6	0	1	0	3	18
+Los Angeles Clippers	Starters	Keaton Wagler	29:15	6	9	4	6	5	5	0	3	3	1	0	0	2	1	21
+Los Angeles Clippers	Starters	Aaron Gordon	28:52	8	16	1	4	4	4	4	6	10	1	0	0	2	3	21
+Los Angeles Clippers	Starters	Kobe Sanders	27:06	2	4	2	4	0	0	0	2	2	1	0	0	0	2	6
+Los Angeles Clippers	Starters	Brook Lopez	23:09	1	5	0	3	1	1	0	7	7	2	1	2	3	3	3
+Los Angeles Clippers	Reserves	Max Strus	31:00	5	11	4	7	0	0	2	3	5	4	0	0	1	1	14
+Los Angeles Clippers	Reserves	Baba Miller	19:14	7	9	1	3	4	6	2	3	5	2	1	1	1	3	19
+Los Angeles Clippers	Reserves	Yanic Konan Niederhäuser	16:36	2	4	0	1	2	2	2	5	7	0	1	2	1	1	6
+Los Angeles Clippers	Reserves	Jalen Pickett	15:22	3	7	1	5	0	0	1	2	3	6	0	0	0	0	7
+Los Angeles Clippers	Reserves	Gradey Dick	14:50	1	5	1	3	0	0	0	0	0	1	0	0	2	2	3
+Los Angeles Clippers	Reserves	Cam Christie	Did Not Play
+Los Angeles Clippers	Reserves	Isaiah Jackson	Did Not Play
+Los Angeles Clippers	Reserves	Zeke Nnaji	Did Not Play
+Los Angeles Clippers	Reserves	Bradley Beal	Did Not Dress
+Los Angeles Clippers	Reserves	Darius Garland	Did Not Dress
+Los Angeles Clippers	Reserves	Jordan Miller	Did Not Dress
+Los Angeles Clippers	Reserves	Nick Martinelli	Did Not Dress
+Los Angeles Clippers	Totals	Team Totals	240	42	89	14	40	20	22	12	34	46	24	3	6	12	19	118
+Indiana Pacers	Starters	Aaron Nesmith	34:42	6	15	2	5	0	0	0	5	5	5	3	0	0	2	14
+Indiana Pacers	Starters	Kelly Oubre Jr.	33:01	5	11	4	7	5	5	1	1	2	3	2	1	1	4	19
+Indiana Pacers	Starters	Pascal Siakam	32:58	11	16	2	3	2	2	1	2	3	3	0	0	0	5	26
+Indiana Pacers	Starters	Andrew Nembhard	32:43	5	10	0	2	0	0	0	0	0	9	1	0	3	2	10
+Indiana Pacers	Starters	Ivica Zubac	25:27	4	9	0	0	3	5	2	9	11	0	0	0	1	2	11
+Indiana Pacers	Reserves	Obi Toppin	20:36	6	9	4	7	2	2	0	3	3	4	0	0	0	2	18
+Indiana Pacers	Reserves	T.J. McConnell	15:17	0	5	0	1	0	0	2	1	3	5	0	1	2	1	0
+Indiana Pacers	Reserves	Blake Wesley	13:54	4	6	2	3	2	2	0	3	3	2	0	0	0	0	12
+Indiana Pacers	Reserves	Jalen Slawson	11:58	2	3	0	1	2	4	1	3	4	0	0	2	0	2	6
+Indiana Pacers	Reserves	Johnny Furphy	8:51	2	3	0	0	0	0	0	1	1	0	0	0	0	0	4
+Indiana Pacers	Reserves	Larry Nance Jr.	7:33	0	2	0	1	0	0	1	0	1	0	0	0	0	0	0
+Indiana Pacers	Reserves	Jay Huff	3:00	0	0	0	0	0	0	0	1	1	1	0	0	0	0	0
+Indiana Pacers	Reserves	Jarace Walker	Did Not Play
+Indiana Pacers	Reserves	Ben Sheppard	Did Not Dress
+Indiana Pacers	Reserves	Braden Smith	Did Not Dress
+Indiana Pacers	Reserves	Tyrese Haliburton	Did Not Dress
+Indiana Pacers	Reserves	Quenton Jackson	Did Not Dress
+Indiana Pacers	Reserves	Kobe Brown	Did Not Dress
+Indiana Pacers	Totals	Team Totals	240	45	89	14	30	16	20	8	29	37	32	6	4	7	20	120
+```

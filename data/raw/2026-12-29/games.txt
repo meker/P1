@@ -1,9 +1,9 @@
-Chicago Bulls||Atlanta Hawks|||not final
-Los Angeles Clippers||Indiana Pacers|||not final
-Orlando Magic||Charlotte Hornets|||not final
-Miami Heat||Dallas Mavericks|||not final
-San Antonio Spurs||Memphis Grizzlies|||not final
-Milwaukee Bucks||Oklahoma City Thunder|||not final
-Brooklyn Nets||Portland Trail Blazers|||not final
-Philadelphia 76ers||Sacramento Kings|||not final
 Houston Rockets||Los Angeles Lakers|||not final
+Chicago Bulls|111|Atlanta Hawks|112|https://www.basketball-reference.com/boxscores/202612290ATL.html|final
+Los Angeles Clippers|118|Indiana Pacers|120|https://www.basketball-reference.com/boxscores/202612290IND.html|final
+Orlando Magic|79|Charlotte Hornets|102|https://www.basketball-reference.com/boxscores/202612290CHO.html|final
+Miami Heat|99|Dallas Mavericks|115|https://www.basketball-reference.com/boxscores/202612290DAL.html|final
+San Antonio Spurs|123|Memphis Grizzlies|104|https://www.basketball-reference.com/boxscores/202612290MEM.html|final
+Milwaukee Bucks|104|Oklahoma City Thunder|116|https://www.basketball-reference.com/boxscores/202612290OKC.html|final
+Brooklyn Nets|118|Portland Trail Blazers|132|https://www.basketball-reference.com/boxscores/202612290POR.html|final
+Philadelphia 76ers|128|Sacramento Kings|85|https://www.basketball-reference.com/boxscores/202612290SAC.html|final

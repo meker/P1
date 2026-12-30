@@ -1,0 +1,41 @@
+Final: Philadelphia 76ers 128, Sacramento Kings 85
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Philadelphia 76ers	Starters	VJ Edgecombe	30:00	6	12	2	6	2	2	0	4	4	4	3	2	0	2	16
+Philadelphia 76ers	Starters	Dominick Barlow	28:58	10	15	2	4	0	0	0	3	3	2	2	2	1	0	22
+Philadelphia 76ers	Starters	Joel Embiid	28:00	5	12	0	1	8	8	2	9	11	1	0	1	0	2	18
+Philadelphia 76ers	Starters	LeBron James	23:28	6	10	3	6	1	5	1	9	10	11	3	0	3	1	16
+Philadelphia 76ers	Starters	Tyrese Maxey	23:07	6	11	3	7	3	3	0	2	2	9	2	1	1	4	18
+Philadelphia 76ers	Reserves	Anfernee Simons	26:24	1	8	1	6	2	2	1	1	2	3	1	1	0	0	5
+Philadelphia 76ers	Reserves	Adem Bona	18:18	2	4	0	0	1	2	2	11	13	0	1	2	0	2	5
+Philadelphia 76ers	Reserves	Dean Wade	15:03	2	5	2	4	0	0	0	2	2	0	1	0	0	1	6
+Philadelphia 76ers	Reserves	Labaron Philon Jr.	14:48	1	5	1	4	4	4	1	0	1	3	0	0	1	0	7
+Philadelphia 76ers	Reserves	Jabari Walker	12:14	2	4	2	3	0	0	0	3	3	0	0	0	1	1	6
+Philadelphia 76ers	Reserves	Justin Edwards	10:43	3	6	1	3	2	2	0	1	1	0	0	0	0	3	9
+Philadelphia 76ers	Reserves	Kentavious Caldwell-Pope	8:57	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0
+Philadelphia 76ers	Reserves	Jaylen Brown	Did Not Dress
+Philadelphia 76ers	Reserves	Tacko Fall	Did Not Dress
+Philadelphia 76ers	Reserves	Ariel Hukporti	Did Not Dress
+Philadelphia 76ers	Reserves	Caleb Love	Did Not Dress
+Philadelphia 76ers	Reserves	Rayan Rupert	Did Not Dress
+Philadelphia 76ers	Totals	Team Totals	240	44	93	17	45	23	28	7	45	52	33	13	9	7	16	128
+Sacramento Kings	Starters	De'Andre Hunter	30:25	1	8	1	5	1	1	0	2	2	0	0	0	1	1	4
+Sacramento Kings	Starters	Darius Acuff Jr.	30:03	4	15	2	6	4	6	1	5	6	5	0	1	4	3	14
+Sacramento Kings	Starters	Precious Achiuwa	20:41	2	3	0	0	1	2	2	3	5	0	2	0	0	2	5
+Sacramento Kings	Starters	Domantas Sabonis	20:08	2	10	0	0	1	2	4	7	11	2	0	0	3	1	5
+Sacramento Kings	Starters	Zach LaVine	19:36	2	9	1	5	2	2	0	5	5	0	0	0	1	2	7
+Sacramento Kings	Reserves	Malik Monk	27:48	5	18	2	8	2	2	1	5	6	8	0	0	2	0	14
+Sacramento Kings	Reserves	Maxime Raynaud	22:13	6	11	0	0	0	0	2	2	4	3	0	0	4	1	12
+Sacramento Kings	Reserves	Emanuel Sharp	22:10	0	4	0	3	0	0	0	0	0	0	1	0	0	3	0
+Sacramento Kings	Reserves	Alex Karaban	16:08	3	6	2	4	0	0	1	3	4	1	0	1	0	0	8
+Sacramento Kings	Reserves	Dylan Cardwell	14:55	4	5	0	0	0	2	3	6	9	1	0	0	0	3	8
+Sacramento Kings	Reserves	Daeqwon Plowden	8:27	3	7	1	3	1	1	2	2	4	1	1	1	0	1	8
+Sacramento Kings	Reserves	Gabe Vincent	7:27	0	4	0	2	0	0	0	0	0	1	1	0	2	0	0
+Sacramento Kings	Reserves	Leaky Black	Did Not Dress
+Sacramento Kings	Reserves	Jonathan Mogbo	Did Not Dress
+Sacramento Kings	Reserves	Sean Pedulla	Did Not Dress
+Sacramento Kings	Reserves	Keegan Murray	Did Not Dress
+Sacramento Kings	Reserves	Ben Simmons	Did Not Dress
+Sacramento Kings	Totals	Team Totals	240	32	100	9	36	12	18	16	40	56	22	5	3	17	17	85
+```

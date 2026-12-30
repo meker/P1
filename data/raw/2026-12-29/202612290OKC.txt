@@ -1,0 +1,42 @@
+Final: Milwaukee Bucks 104, Oklahoma City Thunder 116
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Milwaukee Bucks	Starters	Brayden Burries	37:27	7	14	3	7	7	8	0	5	5	4	3	1	2	3	24
+Milwaukee Bucks	Starters	Tyler Herro	36:10	8	15	5	9	0	0	0	7	7	4	0	0	2	0	21
+Milwaukee Bucks	Starters	Kel'el Ware	36:00	7	15	0	4	3	4	4	6	10	4	0	1	2	3	17
+Milwaukee Bucks	Starters	AJ Green	33:06	2	6	2	5	0	0	0	1	1	5	1	0	0	5	6
+Milwaukee Bucks	Starters	Nate Ament	27:26	3	10	3	7	2	4	1	4	5	0	1	0	0	3	11
+Milwaukee Bucks	Reserves	Ousmane Dieng	23:27	4	8	1	2	0	0	0	3	3	5	0	0	3	3	9
+Milwaukee Bucks	Reserves	Kasparas Jakučionis	17:26	4	7	2	4	3	3	1	2	3	2	0	0	0	3	13
+Milwaukee Bucks	Reserves	Jericho Sims	12:00	0	0	0	0	0	0	1	1	2	3	1	0	3	0	0
+Milwaukee Bucks	Reserves	Pete Nance	11:15	1	2	1	2	0	0	1	1	2	0	0	1	1	2	3
+Milwaukee Bucks	Reserves	Cormac Ryan	5:42	0	1	0	1	0	0	0	0	0	1	0	1	1	1	0
+Milwaukee Bucks	Reserves	Caris LeVert	Did Not Play
+Milwaukee Bucks	Reserves	Bogoljub Marković	Did Not Play
+Milwaukee Bucks	Reserves	Myles Turner	Did Not Dress
+Milwaukee Bucks	Reserves	Kyle Kuzma	Did Not Dress
+Milwaukee Bucks	Reserves	Ryan Rollins	Did Not Dress
+Milwaukee Bucks	Reserves	Jaime Jaquez Jr.	Did Not Dress
+Milwaukee Bucks	Reserves	Kam Jones	Did Not Dress
+Milwaukee Bucks	Totals	Team Totals	240	36	78	17	41	15	19	8	30	38	28	6	4	14	23	104
+Oklahoma City Thunder	Starters	Shai Gilgeous-Alexander	35:25	17	25	3	3	3	4	0	2	2	9	3	1	1	1	40
+Oklahoma City Thunder	Starters	Jared McCain	31:55	5	13	3	8	3	3	0	1	1	2	0	0	2	2	16
+Oklahoma City Thunder	Starters	Isaiah Hartenstein	31:38	7	8	2	3	0	0	0	8	8	4	1	1	1	0	16
+Oklahoma City Thunder	Starters	Alex Caruso	29:16	3	7	1	3	4	4	0	5	5	6	4	1	1	1	11
+Oklahoma City Thunder	Starters	Kenrich Williams	22:58	2	4	1	3	0	0	0	1	1	0	0	0	1	2	5
+Oklahoma City Thunder	Reserves	Aday Mara	30:24	4	6	0	0	5	7	4	7	11	3	0	2	1	1	13
+Oklahoma City Thunder	Reserves	Bennett Stirtz	23:43	4	11	3	9	2	2	2	2	4	1	0	0	1	3	13
+Oklahoma City Thunder	Reserves	Nikola Topić	16:46	1	7	0	2	0	2	0	1	1	2	1	0	1	4	2
+Oklahoma City Thunder	Reserves	Nique Clifford	12:38	0	1	0	0	0	0	1	0	1	1	0	0	1	0	0
+Oklahoma City Thunder	Reserves	Josh Dix	4:16	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Oklahoma City Thunder	Reserves	Brooks Barnhizer	1:01	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Oklahoma City Thunder	Reserves	Micah Peavy	Did Not Play
+Oklahoma City Thunder	Reserves	Cason Wallace	Did Not Dress
+Oklahoma City Thunder	Reserves	Ajay Mitchell	Did Not Dress
+Oklahoma City Thunder	Reserves	Thomas Sorber	Did Not Dress
+Oklahoma City Thunder	Reserves	Chet Holmgren	Did Not Dress
+Oklahoma City Thunder	Reserves	Jalen Williams	Did Not Dress
+Oklahoma City Thunder	Reserves	Jaylin Williams	Did Not Dress
+Oklahoma City Thunder	Totals	Team Totals	240	43	82	13	31	17	22	7	27	34	28	9	5	10	14	116
+```
