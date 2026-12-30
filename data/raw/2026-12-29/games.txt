@@ -1,4 +1,3 @@
-Houston Rockets||Los Angeles Lakers|||not final
 Chicago Bulls|111|Atlanta Hawks|112|https://www.basketball-reference.com/boxscores/202612290ATL.html|final
 Los Angeles Clippers|118|Indiana Pacers|120|https://www.basketball-reference.com/boxscores/202612290IND.html|final
 Orlando Magic|79|Charlotte Hornets|102|https://www.basketball-reference.com/boxscores/202612290CHO.html|final
@@ -7,3 +6,4 @@ San Antonio Spurs|123|Memphis Grizzlies|104|https://www.basketball-reference.com
 Milwaukee Bucks|104|Oklahoma City Thunder|116|https://www.basketball-reference.com/boxscores/202612290OKC.html|final
 Brooklyn Nets|118|Portland Trail Blazers|132|https://www.basketball-reference.com/boxscores/202612290POR.html|final
 Philadelphia 76ers|128|Sacramento Kings|85|https://www.basketball-reference.com/boxscores/202612290SAC.html|final
+Houston Rockets|113|Los Angeles Lakers|131|https://www.basketball-reference.com/boxscores/202612290LAL.html|final
