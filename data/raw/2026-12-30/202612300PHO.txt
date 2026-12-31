@@ -1,0 +1,41 @@
+Final: Philadelphia 76ers 117, Phoenix Suns 123
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Philadelphia 76ers	Starters	Tyrese Maxey	38:21	12	23	1	8	9	11	0	5	5	8	2	1	3	0	34
+Philadelphia 76ers	Starters	Jaylen Brown	36:31	14	21	3	7	5	8	1	5	6	3	3	1	3	4	36
+Philadelphia 76ers	Starters	Dominick Barlow	28:53	2	4	0	0	1	1	2	1	3	4	0	1	2	2	5
+Philadelphia 76ers	Starters	VJ Edgecombe	28:24	2	4	0	1	4	4	0	4	4	2	1	1	2	4	8
+Philadelphia 76ers	Starters	Adem Bona	19:26	1	4	0	0	0	0	1	5	6	0	1	1	0	2	2
+Philadelphia 76ers	Reserves	Dean Wade	26:03	1	2	1	2	0	0	3	3	6	2	1	0	0	3	3
+Philadelphia 76ers	Reserves	Kentavious Caldwell-Pope	24:28	4	9	3	7	0	0	0	1	1	1	1	0	0	0	11
+Philadelphia 76ers	Reserves	Anfernee Simons	23:34	6	11	3	6	0	0	0	3	3	0	1	0	1	2	15
+Philadelphia 76ers	Reserves	Jabari Walker	12:15	1	2	1	2	0	0	0	3	3	0	0	0	0	0	3
+Philadelphia 76ers	Reserves	Labaron Philon Jr.	2:06	0	3	0	3	0	0	0	0	0	0	1	0	1	1	0
+Philadelphia 76ers	Reserves	Justin Edwards	Did Not Play
+Philadelphia 76ers	Reserves	Tacko Fall	Did Not Play
+Philadelphia 76ers	Reserves	Caleb Love	Did Not Play
+Philadelphia 76ers	Reserves	LeBron James	Did Not Dress
+Philadelphia 76ers	Reserves	Joel Embiid	Did Not Dress
+Philadelphia 76ers	Reserves	Ariel Hukporti	Did Not Dress
+Philadelphia 76ers	Reserves	Rayan Rupert	Did Not Dress
+Philadelphia 76ers	Totals	Team Totals	240	43	83	12	36	19	24	7	30	37	20	11	5	12	18	117
+Phoenix Suns	Starters	Miles Bridges	39:54	11	14	6	8	5	6	3	3	6	6	1	0	2	3	33
+Phoenix Suns	Starters	Devin Booker	37:41	11	20	5	9	9	11	1	0	1	6	1	0	7	2	36
+Phoenix Suns	Starters	Dejounte Murray	20:34	2	9	1	3	4	4	0	1	1	3	0	0	0	2	9
+Phoenix Suns	Starters	Ryan Dunn	19:34	1	3	1	2	0	0	1	4	5	2	1	0	0	1	3
+Phoenix Suns	Starters	Khaman Maluach	19:18	1	2	0	0	0	0	1	7	8	0	0	1	1	2	2
+Phoenix Suns	Reserves	Collin Gillespie	27:26	6	14	3	8	4	4	1	1	2	4	1	0	2	1	19
+Phoenix Suns	Reserves	Jordan Goodwin	27:10	1	7	1	5	0	0	0	7	7	1	2	0	1	3	3
+Phoenix Suns	Reserves	Luke Kennard	20:44	3	6	3	4	0	0	0	1	1	1	0	0	2	0	9
+Phoenix Suns	Reserves	Oso Ighodaro	12:52	2	4	0	0	0	0	4	2	6	0	1	0	0	1	4
+Phoenix Suns	Reserves	Drew Timme	9:01	2	3	1	1	0	0	0	2	2	1	0	0	0	3	5
+Phoenix Suns	Reserves	Rasheer Fleming	5:47	0	0	0	0	0	0	0	2	2	0	0	0	0	0	0
+Phoenix Suns	Reserves	Jamaree Bouyea	Did Not Play
+Phoenix Suns	Reserves	Pat Spencer	Did Not Play
+Phoenix Suns	Reserves	Duop Reath	Did Not Dress
+Phoenix Suns	Reserves	Koa Peat	Did Not Dress
+Phoenix Suns	Reserves	Mark Williams	Did Not Dress
+Phoenix Suns	Reserves	Dillon Brooks	Did Not Dress
+Phoenix Suns	Totals	Team Totals	240	40	82	21	40	22	25	11	30	41	24	7	1	15	18	123
+```

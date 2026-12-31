@@ -1,6 +1,6 @@
-New Orleans Pelicans||Detroit Pistons|||not final
-Washington Wizards||Toronto Raptors|||not final
-Boston Celtics||Chicago Bulls|||not final
-Philadelphia 76ers||Phoenix Suns|||not final
-New York Knicks||Utah Jazz|||not final
-Houston Rockets||Golden State Warriors|||not final
+New Orleans Pelicans|97|Detroit Pistons|115|https://www.basketball-reference.com/boxscores/202612300DET.html|final
+Washington Wizards|100|Toronto Raptors|113|https://www.basketball-reference.com/boxscores/202612300TOR.html|final
+Boston Celtics|115|Chicago Bulls|100|https://www.basketball-reference.com/boxscores/202612300CHI.html|final
+New York Knicks|115|Utah Jazz|111|https://www.basketball-reference.com/boxscores/202612300UTA.html|final
+Philadelphia 76ers|117|Phoenix Suns|123|https://www.basketball-reference.com/boxscores/202612300PHO.html|final
+Houston Rockets|105|Golden State Warriors|106|https://www.basketball-reference.com/boxscores/202612300GSW.html|final

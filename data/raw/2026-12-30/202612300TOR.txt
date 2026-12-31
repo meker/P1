@@ -1,0 +1,42 @@
+Final: Washington Wizards 100, Toronto Raptors 113
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Washington Wizards	Starters	Trae Young	32:28	4	11	2	8	7	8	0	1	1	9	1	0	3	2	17
+Washington Wizards	Starters	AJ Dybantsa	32:14	5	14	0	2	9	12	0	7	7	2	0	0	3	3	19
+Washington Wizards	Starters	Alex Sarr	32:04	10	13	2	3	2	2	0	4	4	1	0	2	1	3	24
+Washington Wizards	Starters	Bilal Coulibaly	29:53	4	6	1	3	0	1	1	1	2	1	0	1	0	5	9
+Washington Wizards	Starters	Tre Johnson	28:03	4	12	2	7	2	2	1	2	3	5	2	0	2	2	12
+Washington Wizards	Reserves	John Ukomadu	26:10	2	7	1	4	1	2	1	1	2	2	2	1	0	2	6
+Washington Wizards	Reserves	Bub Carrington	24:12	1	1	0	0	2	2	0	1	1	3	2	1	3	4	4
+Washington Wizards	Reserves	Tre Mann	21:42	2	7	1	3	1	2	1	4	5	2	1	0	1	2	6
+Washington Wizards	Reserves	Deandre Ayton	12:05	0	0	0	0	0	0	1	3	4	0	0	0	0	0	0
+Washington Wizards	Reserves	Anthony Gill	1:11	1	1	1	1	0	0	0	0	0	0	0	0	0	0	3
+Washington Wizards	Reserves	Kyshawn George	Did Not Dress
+Washington Wizards	Reserves	Khris Middleton	Did Not Play
+Washington Wizards	Reserves	Tristan Vukčević	Did Not Dress
+Washington Wizards	Reserves	Jamir Watkins	Did Not Dress
+Washington Wizards	Reserves	Will Riley	Did Not Dress
+Washington Wizards	Reserves	Felix Okpara	Did Not Dress
+Washington Wizards	Reserves	Justin Champagnie	Did Not Dress
+Washington Wizards	Reserves	Anthony Davis	Did Not Dress
+Washington Wizards	Totals	Team Totals	240	33	72	10	31	24	31	5	24	29	25	8	5	13	23	100
+Toronto Raptors	Starters	Ja'Kobe Walter	36:31	3	10	1	7	2	3	2	2	4	1	3	0	2	3	9
+Toronto Raptors	Starters	RJ Barrett	35:43	12	20	2	7	9	13	0	5	5	6	0	0	3	3	35
+Toronto Raptors	Starters	Jamal Shead	34:26	7	14	1	4	2	2	2	3	5	10	0	0	3	3	17
+Toronto Raptors	Starters	Collin Murray-Boyles	31:20	5	10	1	1	5	6	2	5	7	5	0	1	3	4	16
+Toronto Raptors	Starters	Jakob Poeltl	31:18	9	14	0	0	1	3	2	7	9	2	1	0	0	3	19
+Toronto Raptors	Reserves	Allen Graves	25:24	1	2	1	2	2	2	2	0	2	1	0	2	0	2	5
+Toronto Raptors	Reserves	Jamison Battle	14:15	3	6	2	4	0	0	0	5	5	1	1	0	0	1	8
+Toronto Raptors	Reserves	Jaden Bradley	13:35	2	3	0	0	0	0	0	3	3	2	1	0	0	0	4
+Toronto Raptors	Reserves	Alijah Martin	9:34	0	1	0	1	0	0	0	1	1	0	0	0	0	0	0
+Toronto Raptors	Reserves	Nate Bittle	7:50	0	3	0	2	0	0	1	2	3	0	0	0	0	0	0
+Toronto Raptors	Reserves	Tyreke Key	0:05	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Toronto Raptors	Reserves	Kyle Anderson	Did Not Play
+Toronto Raptors	Reserves	Malachi Smith	Did Not Play
+Toronto Raptors	Reserves	Kawhi Leonard	Did Not Dress
+Toronto Raptors	Reserves	Immanuel Quickley	Did Not Dress
+Toronto Raptors	Reserves	Scottie Barnes	Did Not Dress
+Toronto Raptors	Reserves	Trayce Jackson-Davis	Did Not Dress
+Toronto Raptors	Totals	Team Totals	240	42	83	8	28	21	29	11	33	44	28	6	3	11	19	113
+```
