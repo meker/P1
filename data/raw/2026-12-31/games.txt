@@ -1,9 +1,9 @@
-San Antonio Spurs||Charlotte Hornets|||not final
-Los Angeles Clippers||Cleveland Cavaliers|||not final
-Milwaukee Bucks||Atlanta Hawks|||not final
-Orlando Magic||Indiana Pacers|||not final
-Denver Nuggets||Minnesota Timberwolves|||not final
-Brooklyn Nets||Sacramento Kings|||not final
-Los Angeles Lakers||New Orleans Pelicans|||not final
-Miami Heat||Oklahoma City Thunder|||not final
-New York Knicks||Phoenix Suns|||not final
+San Antonio Spurs|115|Charlotte Hornets|93|https://www.basketball-reference.com/boxscores/202612310CHO.html|final
+Los Angeles Clippers|123|Cleveland Cavaliers|135|https://www.basketball-reference.com/boxscores/202612310CLE.html|final
+Milwaukee Bucks|111|Atlanta Hawks|128|https://www.basketball-reference.com/boxscores/202612310ATL.html|final
+Orlando Magic|135|Indiana Pacers|110|https://www.basketball-reference.com/boxscores/202612310IND.html|final
+Denver Nuggets|123|Minnesota Timberwolves|114|https://www.basketball-reference.com/boxscores/202612310MIN.html|final
+Brooklyn Nets|129|Sacramento Kings|105|https://www.basketball-reference.com/boxscores/202612310SAC.html|final
+Los Angeles Lakers|116|New Orleans Pelicans|111|https://www.basketball-reference.com/boxscores/202612310NOP.html|final
+Miami Heat|109|Oklahoma City Thunder|114|https://www.basketball-reference.com/boxscores/202612310OKC.html|final
+New York Knicks|102|Phoenix Suns|121|https://www.basketball-reference.com/boxscores/202612310PHO.html|final

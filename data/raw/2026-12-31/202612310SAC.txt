@@ -1,0 +1,42 @@
+Final: Brooklyn Nets 129, Sacramento Kings 105
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Brooklyn Nets	Starters	Trey Murphy III	30:30	8	15	7	12	0	0	1	3	4	1	0	0	1	4	23
+Brooklyn Nets	Starters	Mikel Brown Jr.	28:54	7	13	3	6	2	2	0	0	0	4	2	0	1	0	19
+Brooklyn Nets	Starters	Julius Randle	28:20	6	13	1	6	6	8	0	5	5	5	0	1	0	1	19
+Brooklyn Nets	Starters	Day'Ron Sharpe	26:10	3	5	0	1	1	1	6	3	9	5	0	4	2	2	7
+Brooklyn Nets	Starters	Danny Wolf	25:49	5	12	4	9	1	2	0	5	5	3	2	0	1	2	15
+Brooklyn Nets	Reserves	Joshua Jefferson	20:53	2	4	2	4	0	0	0	1	1	1	0	0	0	2	6
+Brooklyn Nets	Reserves	Egor Dëmin	19:19	5	8	3	5	0	0	0	1	1	3	1	0	1	1	13
+Brooklyn Nets	Reserves	Jordan Poole	15:01	2	8	1	3	3	4	0	0	0	4	0	0	1	2	8
+Brooklyn Nets	Reserves	Grant Nelson	14:47	3	4	0	0	0	0	1	3	4	2	1	0	0	3	6
+Brooklyn Nets	Reserves	Tyler Bilodeau	14:38	2	4	0	1	0	0	0	1	1	0	0	0	0	2	4
+Brooklyn Nets	Reserves	Moritz Wagner	7:03	2	5	0	2	2	3	0	1	1	1	1	0	0	0	6
+Brooklyn Nets	Reserves	Josh Minott	2:52	0	1	0	1	0	0	0	1	1	1	0	0	0	0	0
+Brooklyn Nets	Reserves	Keon Ellis	2:52	0	0	0	0	0	0	0	2	2	0	0	0	0	0	0
+Brooklyn Nets	Reserves	Noah Clowney	2:52	1	2	1	2	0	0	0	0	0	0	0	0	0	0	3
+Brooklyn Nets	Reserves	Nolan Traoré	Did Not Dress
+Brooklyn Nets	Reserves	Ben Saraf	Did Not Dress
+Brooklyn Nets	Reserves	Drake Powell	Did Not Dress
+Brooklyn Nets	Reserves	Chaney Johnson	Did Not Dress
+Brooklyn Nets	Totals	Team Totals	240	46	94	22	52	15	20	8	26	34	30	7	5	7	19	129
+Sacramento Kings	Starters	Zach LaVine	36:18	11	16	3	7	4	4	2	4	6	1	1	0	2	3	29
+Sacramento Kings	Starters	Darius Acuff Jr.	34:21	10	23	1	7	4	6	0	2	2	5	0	0	4	1	25
+Sacramento Kings	Starters	Keegan Murray	30:29	3	8	0	2	0	0	1	3	4	1	0	2	1	2	6
+Sacramento Kings	Starters	Precious Achiuwa	20:41	1	6	0	0	0	0	2	3	5	0	0	0	2	1	2
+Sacramento Kings	Starters	Domantas Sabonis	15:28	4	7	0	0	0	0	2	5	7	3	0	1	1	3	8
+Sacramento Kings	Reserves	Maxime Raynaud	25:19	3	5	0	0	2	2	1	6	7	3	0	0	2	4	8
+Sacramento Kings	Reserves	Alex Karaban	19:48	3	6	3	6	2	2	1	3	4	1	1	0	1	1	11
+Sacramento Kings	Reserves	Malik Monk	15:20	3	5	0	2	4	4	0	1	1	2	1	0	1	0	10
+Sacramento Kings	Reserves	Daeqwon Plowden	14:43	1	6	0	2	0	0	1	0	1	1	0	1	1	2	2
+Sacramento Kings	Reserves	Dylan Cardwell	11:21	0	2	0	0	0	0	4	4	8	1	0	0	1	0	0
+Sacramento Kings	Reserves	Emanuel Sharp	8:06	0	0	0	0	0	0	0	1	1	2	0	0	0	2	0
+Sacramento Kings	Reserves	Jonathan Mogbo	4:29	1	2	0	0	0	0	1	0	1	0	0	0	0	0	2
+Sacramento Kings	Reserves	Sean Pedulla	3:38	1	3	0	1	0	0	0	0	0	0	0	0	0	0	2
+Sacramento Kings	Reserves	Ben Simmons	Did Not Dress
+Sacramento Kings	Reserves	Gabe Vincent	Did Not Dress
+Sacramento Kings	Reserves	De'Andre Hunter	Did Not Dress
+Sacramento Kings	Reserves	Leaky Black	Did Not Dress
+Sacramento Kings	Totals	Team Totals	240	41	89	7	27	16	18	15	32	47	20	3	4	16	19	105
+```

@@ -1,0 +1,42 @@
+Final: Milwaukee Bucks 111, Atlanta Hawks 128
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Milwaukee Bucks	Starters	Brayden Burries	37:27	10	17	4	7	2	4	1	2	3	5	0	0	1	5	26
+Milwaukee Bucks	Starters	Kel'el Ware	35:37	12	18	5	6	0	0	2	11	13	4	1	2	3	1	29
+Milwaukee Bucks	Starters	Tyler Herro	34:07	4	16	0	7	5	5	0	3	3	6	1	0	2	0	13
+Milwaukee Bucks	Starters	AJ Green	28:31	3	9	3	7	0	0	0	3	3	0	0	0	1	1	9
+Milwaukee Bucks	Starters	Pete Nance	19:33	2	3	1	1	0	0	2	2	4	4	0	0	1	3	5
+Milwaukee Bucks	Reserves	Nate Ament	25:37	6	9	1	1	4	4	0	3	3	1	1	0	1	3	17
+Milwaukee Bucks	Reserves	Ousmane Dieng	24:09	1	6	1	4	0	0	4	3	7	8	0	1	2	1	3
+Milwaukee Bucks	Reserves	Kasparas Jakučionis	19:57	3	10	2	7	1	2	0	4	4	1	0	0	0	2	9
+Milwaukee Bucks	Reserves	Jericho Sims	7:13	0	1	0	0	0	0	0	1	1	1	0	0	0	0	0
+Milwaukee Bucks	Reserves	Bogoljub Marković	6:33	0	2	0	1	0	0	0	0	0	0	0	0	1	0	0
+Milwaukee Bucks	Reserves	Cormac Ryan	1:17	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0
+Milwaukee Bucks	Reserves	Caris LeVert	Did Not Play
+Milwaukee Bucks	Reserves	Myles Turner	Did Not Dress
+Milwaukee Bucks	Reserves	Kyle Kuzma	Did Not Dress
+Milwaukee Bucks	Reserves	Ryan Rollins	Did Not Dress
+Milwaukee Bucks	Reserves	Jaime Jaquez Jr.	Did Not Dress
+Milwaukee Bucks	Reserves	Kam Jones	Did Not Dress
+Milwaukee Bucks	Totals	Team Totals	240	41	91	17	41	12	15	9	32	41	30	3	3	13	16	111
+Atlanta Hawks	Starters	Dyson Daniels	36:16	5	13	0	2	0	0	3	8	11	4	7	0	1	1	10
+Atlanta Hawks	Starters	Nickeil Alexander-Walker	34:47	10	18	6	7	6	6	1	4	5	9	1	0	2	2	32
+Atlanta Hawks	Starters	Onyeka Okongwu	32:24	6	9	1	2	0	0	5	4	9	3	0	1	2	2	13
+Atlanta Hawks	Starters	Kingston Flemings	30:49	5	12	1	4	1	1	1	4	5	7	0	1	1	4	12
+Atlanta Hawks	Starters	Luguentz Dort	29:19	6	11	2	6	2	2	0	4	4	0	0	0	0	2	16
+Atlanta Hawks	Reserves	Zuby Ejiofor	21:50	3	6	0	1	1	2	3	6	9	1	0	1	0	0	7
+Atlanta Hawks	Reserves	Corey Kispert	21:50	6	14	2	8	0	0	1	4	5	3	0	0	1	0	14
+Atlanta Hawks	Reserves	CJ McCollum	17:55	5	12	3	5	0	2	0	0	0	5	0	0	1	1	13
+Atlanta Hawks	Reserves	Jalen Wilson	14:50	4	5	3	4	0	0	0	1	1	2	0	1	0	2	11
+Atlanta Hawks	Reserves	Rafael Castro	Did Not Play
+Atlanta Hawks	Reserves	RayJ Dennis	Did Not Play
+Atlanta Hawks	Reserves	Dorian Finney-Smith	Did Not Play
+Atlanta Hawks	Reserves	Henri Veesaar	Did Not Dress
+Atlanta Hawks	Reserves	Mouhamed Gueye	Did Not Dress
+Atlanta Hawks	Reserves	Asa Newell	Did Not Dress
+Atlanta Hawks	Reserves	Jock Landale	Did Not Dress
+Atlanta Hawks	Reserves	Jalen Johnson	Did Not Dress
+Atlanta Hawks	Reserves	Aaron Wiggins	Did Not Dress
+Atlanta Hawks	Totals	Team Totals	240	50	100	18	39	10	13	14	35	49	34	8	4	8	14	128
+```

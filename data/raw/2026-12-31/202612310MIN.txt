@@ -1,0 +1,41 @@
+Final: Denver Nuggets 123, Minnesota Timberwolves 114
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Denver Nuggets	Starters	Jamal Murray	37:28	11	24	3	8	7	8	2	2	4	8	1	0	6	1	32
+Denver Nuggets	Starters	Christian Braun	36:56	7	10	1	2	1	1	1	5	6	2	2	2	1	3	16
+Denver Nuggets	Starters	Kris Dunn	35:00	2	3	0	0	0	0	1	3	4	7	3	2	0	3	4
+Denver Nuggets	Starters	Cameron Johnson	34:48	8	13	4	7	7	8	0	5	5	6	2	0	0	2	27
+Denver Nuggets	Starters	Nikola Jokić	30:28	7	12	0	1	5	8	1	9	10	3	2	0	3	5	19
+Denver Nuggets	Reserves	Julian Strawther	22:20	5	12	2	7	4	4	0	2	2	0	3	0	1	3	16
+Denver Nuggets	Reserves	Marvin Bagley III	19:05	2	6	1	1	1	2	2	4	6	1	0	2	0	2	6
+Denver Nuggets	Reserves	Bryce Hopkins	15:51	0	3	0	0	1	2	1	1	2	1	1	0	1	1	1
+Denver Nuggets	Reserves	Ryan Nembhard	8:04	1	1	0	0	0	0	0	0	0	0	0	0	0	0	2
+Denver Nuggets	Reserves	Alpha Diallo	Did Not Play
+Denver Nuggets	Reserves	DaRon Holmes	Did Not Play
+Denver Nuggets	Reserves	Tyus Jones	Did Not Play
+Denver Nuggets	Reserves	Cam Whitmore	Did Not Play
+Denver Nuggets	Reserves	Derrick Jones Jr.	Did Not Dress
+Denver Nuggets	Reserves	Rui Hachimura	Did Not Dress
+Denver Nuggets	Reserves	Trevon Brazile	Did Not Dress
+Denver Nuggets	Reserves	Spencer Jones	Did Not Dress
+Denver Nuggets	Totals	Team Totals	240	43	84	11	26	26	33	8	31	39	28	14	6	12	20	123
+Minnesota Timberwolves	Starters	Rudy Gobert	40:09	9	13	0	1	2	6	6	10	16	4	0	4	1	2	20
+Minnesota Timberwolves	Starters	Jaden McDaniels	36:56	5	12	1	3	5	8	0	4	4	5	2	0	2	3	16
+Minnesota Timberwolves	Starters	LaMelo Ball	31:48	8	24	4	11	3	3	1	2	3	4	3	0	3	6	23
+Minnesota Timberwolves	Starters	Ayo Dosunmu	30:59	8	17	1	4	0	2	2	5	7	3	3	0	2	5	17
+Minnesota Timberwolves	Starters	Cody Williams	30:09	8	12	3	7	0	2	2	1	3	5	1	0	3	3	19
+Minnesota Timberwolves	Reserves	Donte DiVincenzo	24:21	1	5	1	5	0	2	0	1	1	4	0	0	3	1	3
+Minnesota Timberwolves	Reserves	Zyon Pullin	20:12	2	8	0	1	1	1	0	7	7	5	0	0	1	3	5
+Minnesota Timberwolves	Reserves	Trey Lyles	14:44	2	4	1	3	0	0	1	2	3	2	0	0	0	0	5
+Minnesota Timberwolves	Reserves	Johni Broome	7:51	3	5	0	0	0	0	7	1	8	0	0	0	1	1	6
+Minnesota Timberwolves	Reserves	Isaiah Evans	2:51	0	1	0	1	0	0	0	0	0	0	0	0	1	1	0
+Minnesota Timberwolves	Reserves	Bones Hyland	Did Not Dress
+Minnesota Timberwolves	Reserves	Terrence Shannon Jr	Did Not Dress
+Minnesota Timberwolves	Reserves	Joan Beringer	Did Not Dress
+Minnesota Timberwolves	Reserves	Rocco Zikarsky	Did Not Dress
+Minnesota Timberwolves	Reserves	Anthony Edwards	Did Not Dress
+Minnesota Timberwolves	Reserves	Jonathan Kuminga	Did Not Dress
+Minnesota Timberwolves	Reserves	Jaylen Clark	Did Not Dress
+Minnesota Timberwolves	Totals	Team Totals	240	46	101	11	36	11	24	19	33	52	32	9	4	17	25	114
+```

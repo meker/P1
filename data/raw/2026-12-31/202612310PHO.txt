@@ -1,0 +1,41 @@
+Final: New York Knicks 102, Phoenix Suns 121
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+New York Knicks	Starters	Mikal Bridges	37:11	5	10	5	10	0	0	0	1	1	2	0	0	0	2	15
+New York Knicks	Starters	Jalen Brunson	36:49	8	23	1	5	7	9	0	2	2	6	0	1	2	1	24
+New York Knicks	Starters	Josh Hart	33:35	3	5	2	4	1	2	1	1	2	3	3	0	2	5	9
+New York Knicks	Starters	Karl-Anthony Towns	31:54	6	13	1	2	11	11	6	14	20	3	2	2	6	5	24
+New York Knicks	Starters	Pacôme Dadiet	30:45	5	10	2	7	0	0	0	1	1	2	1	0	0	3	12
+New York Knicks	Reserves	James Wiseman	27:31	4	5	0	0	3	4	3	4	7	0	0	1	1	2	11
+New York Knicks	Reserves	Jose Alvarado	17:23	2	4	0	2	0	0	0	1	1	1	1	0	1	1	4
+New York Knicks	Reserves	Jordan Clarkson	12:12	1	4	0	0	1	2	1	0	1	1	0	0	0	0	3
+New York Knicks	Reserves	Tyler Kolek	4:55	0	1	0	1	0	0	0	0	0	0	0	0	0	2	0
+New York Knicks	Reserves	Andre Drummond	4:39	0	1	0	0	0	2	0	0	0	0	0	0	0	0	0
+New York Knicks	Reserves	Dalton Knecht	3:06	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+New York Knicks	Reserves	OG Anunoby	Did Not Dress
+New York Knicks	Reserves	Landry Shamet	Did Not Dress
+New York Knicks	Reserves	Miles McBride	Did Not Dress
+New York Knicks	Reserves	Mohamed Diawara	Did Not Dress
+New York Knicks	Reserves	Jaden Akins	Did Not Dress
+New York Knicks	Reserves	Tyler Nickel	Did Not Dress
+New York Knicks	Totals	Team Totals	240	34	77	11	31	23	30	11	24	35	18	7	4	12	21	102
+Phoenix Suns	Starters	Devin Booker	36:54	12	24	2	7	11	12	0	6	6	9	0	0	2	1	37
+Phoenix Suns	Starters	Miles Bridges	35:26	4	15	2	9	2	4	2	3	5	5	2	0	0	2	12
+Phoenix Suns	Starters	Collin Gillespie	29:00	2	10	2	9	2	2	1	2	3	4	2	0	3	3	8
+Phoenix Suns	Starters	Ryan Dunn	17:19	4	6	1	1	0	1	3	3	6	0	0	0	0	4	9
+Phoenix Suns	Starters	Khaman Maluach	13:39	0	0	0	0	0	0	2	3	5	2	0	1	2	4	0
+Phoenix Suns	Reserves	Oso Ighodaro	26:14	6	8	0	0	2	2	5	3	8	2	0	0	0	3	14
+Phoenix Suns	Reserves	Jordan Goodwin	24:41	6	11	2	6	0	0	1	3	4	3	2	0	0	2	14
+Phoenix Suns	Reserves	Jamaree Bouyea	19:33	6	6	4	4	0	0	1	3	4	1	0	0	0	2	16
+Phoenix Suns	Reserves	Luke Kennard	17:46	2	4	1	3	0	0	1	1	2	1	0	0	0	0	5
+Phoenix Suns	Reserves	Rasheer Fleming	7:32	2	3	1	2	0	0	1	2	3	0	0	0	2	2	5
+Phoenix Suns	Reserves	Drew Timme	7:32	0	1	0	1	0	0	1	1	2	1	1	0	0	1	0
+Phoenix Suns	Reserves	Duop Reath	2:12	0	1	0	1	1	2	0	0	0	0	0	0	0	0	1
+Phoenix Suns	Reserves	Pat Spencer	2:12	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+Phoenix Suns	Reserves	Dejounte Murray	Did Not Dress
+Phoenix Suns	Reserves	Koa Peat	Did Not Dress
+Phoenix Suns	Reserves	Mark Williams	Did Not Dress
+Phoenix Suns	Reserves	Dillon Brooks	Did Not Dress
+Phoenix Suns	Totals	Team Totals	240	44	89	15	43	18	23	18	30	48	28	7	1	9	24	121
+```
