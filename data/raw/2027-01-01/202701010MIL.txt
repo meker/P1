@@ -1,0 +1,41 @@
+Final: Philadelphia 76ers 113, Milwaukee Bucks 101
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Philadelphia 76ers	Starters	Jaylen Brown	38:58	13	22	4	6	0	1	2	2	4	3	1	0	2	2	30
+Philadelphia 76ers	Starters	LeBron James	36:39	6	16	1	5	4	4	1	10	11	11	0	0	5	1	17
+Philadelphia 76ers	Starters	Tyrese Maxey	34:43	8	14	3	9	9	9	0	4	4	5	2	1	0	4	28
+Philadelphia 76ers	Starters	Joel Embiid	33:49	9	14	0	2	8	10	3	5	8	1	0	0	0	1	26
+Philadelphia 76ers	Starters	Dean Wade	30:04	0	2	0	2	0	0	1	2	3	1	0	0	0	0	0
+Philadelphia 76ers	Reserves	Anfernee Simons	23:09	0	2	0	2	0	0	0	0	0	2	1	0	0	0	0
+Philadelphia 76ers	Reserves	Dominick Barlow	19:05	3	4	0	1	4	5	0	0	0	0	1	0	0	5	10
+Philadelphia 76ers	Reserves	Adem Bona	11:59	0	0	0	0	0	0	0	4	4	1	0	0	1	1	0
+Philadelphia 76ers	Reserves	Justin Edwards	8:52	1	2	0	1	0	0	1	1	2	1	0	0	1	1	2
+Philadelphia 76ers	Reserves	Rayan Rupert	2:42	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0
+Philadelphia 76ers	Reserves	Caleb Love	Did Not Play
+Philadelphia 76ers	Reserves	Labaron Philon Jr.	Did Not Play
+Philadelphia 76ers	Reserves	Jabari Walker	Did Not Play
+Philadelphia 76ers	Reserves	Tacko Fall	Did Not Dress
+Philadelphia 76ers	Reserves	Ariel Hukporti	Did Not Dress
+Philadelphia 76ers	Reserves	Kentavious Caldwell-Pope	Did Not Dress
+Philadelphia 76ers	Reserves	VJ Edgecombe	Did Not Dress
+Philadelphia 76ers	Totals	Team Totals	240	40	76	8	28	25	29	8	28	36	25	5	1	9	17	113
+Milwaukee Bucks	Starters	Tyler Herro	37:02	13	19	6	9	3	4	0	4	4	1	0	0	3	1	35
+Milwaukee Bucks	Starters	Brayden Burries	36:13	2	10	0	5	4	7	3	6	9	2	2	0	1	1	8
+Milwaukee Bucks	Starters	AJ Green	35:51	4	12	3	11	1	1	0	2	2	4	1	0	1	3	12
+Milwaukee Bucks	Starters	Kel'el Ware	29:25	7	14	1	4	2	2	4	7	11	1	1	1	0	4	17
+Milwaukee Bucks	Starters	Nate Ament	28:18	5	10	0	5	1	2	1	2	3	1	0	0	1	2	11
+Milwaukee Bucks	Reserves	Ousmane Dieng	23:36	3	7	1	4	0	0	2	2	4	3	0	1	2	1	7
+Milwaukee Bucks	Reserves	Kasparas Jakučionis	18:54	1	6	1	4	6	6	1	2	3	2	0	0	2	5	9
+Milwaukee Bucks	Reserves	Jericho Sims	14:33	0	0	0	0	0	0	2	2	4	2	1	0	0	4	0
+Milwaukee Bucks	Reserves	Pete Nance	9:25	1	3	0	1	0	0	0	1	1	0	0	0	0	1	2
+Milwaukee Bucks	Reserves	Caris LeVert	6:42	0	4	0	1	0	0	1	1	2	1	0	0	1	0	0
+Milwaukee Bucks	Reserves	Bogoljub Marković	Did Not Play
+Milwaukee Bucks	Reserves	Cormac Ryan	Did Not Play
+Milwaukee Bucks	Reserves	Kam Jones	Did Not Dress
+Milwaukee Bucks	Reserves	Myles Turner	Did Not Dress
+Milwaukee Bucks	Reserves	Kyle Kuzma	Did Not Dress
+Milwaukee Bucks	Reserves	Ryan Rollins	Did Not Dress
+Milwaukee Bucks	Reserves	Jaime Jaquez Jr.	Did Not Dress
+Milwaukee Bucks	Totals	Team Totals	240	36	85	12	44	17	22	14	29	43	17	5	2	11	22	101
+```

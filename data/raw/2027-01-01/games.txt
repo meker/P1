@@ -1,6 +1,6 @@
-San Antonio Spurs||Washington Wizards|||not final
-Los Angeles Clippers||Toronto Raptors|||not final
-Orlando Magic||Detroit Pistons|||not final
-Philadelphia 76ers||Milwaukee Bucks|||not final
-Dallas Mavericks||Houston Rockets|||not final
-Boston Celtics||Utah Jazz|||not final
+San Antonio Spurs|120|Washington Wizards|101|https://www.basketball-reference.com/boxscores/202701010WAS.html|final
+Los Angeles Clippers|95|Toronto Raptors|130|https://www.basketball-reference.com/boxscores/202701010TOR.html|final
+Orlando Magic|104|Detroit Pistons|119|https://www.basketball-reference.com/boxscores/202701010DET.html|final
+Philadelphia 76ers|113|Milwaukee Bucks|101|https://www.basketball-reference.com/boxscores/202701010MIL.html|final
+Dallas Mavericks|114|Houston Rockets|104|https://www.basketball-reference.com/boxscores/202701010HOU.html|final
+Boston Celtics|121|Utah Jazz|107|https://www.basketball-reference.com/boxscores/202701010UTA.html|final

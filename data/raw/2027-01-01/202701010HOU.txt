@@ -1,0 +1,42 @@
+Final: Dallas Mavericks 114, Houston Rockets 104
+
+```
+team	section	player	MP	FG	FGA	3P	3PA	FT	FTA	ORB	DRB	TRB	AST	STL	BLK	TOV	PF	PTS
+Dallas Mavericks	Starters	Zaccharie Risacher	33:38	7	9	0	1	1	2	0	7	7	2	2	0	0	4	15
+Dallas Mavericks	Starters	Morez Johnson Jr.	27:47	3	8	0	1	2	2	6	2	8	4	3	1	0	4	8
+Dallas Mavericks	Starters	Naji Marshall	27:29	5	11	0	3	4	5	1	2	3	2	0	0	3	0	14
+Dallas Mavericks	Starters	Moussa Cissé	26:42	3	6	0	0	2	2	4	8	12	1	3	1	1	4	8
+Dallas Mavericks	Starters	Walter Clayton Jr.	22:53	2	8	2	5	3	4	0	2	2	8	1	0	2	3	9
+Dallas Mavericks	Reserves	Santi Aldama	34:00	9	13	2	4	3	3	3	4	7	5	1	0	1	0	23
+Dallas Mavericks	Reserves	Marcus Sasser	28:24	7	13	1	5	5	6	0	1	1	0	5	0	1	2	20
+Dallas Mavericks	Reserves	Sergio de Larrea	22:08	4	10	1	4	3	5	1	1	2	3	1	1	2	3	12
+Dallas Mavericks	Reserves	Max Christie	13:56	2	7	1	5	0	0	0	2	2	0	0	0	1	1	5
+Dallas Mavericks	Reserves	Tarik Biberović	3:04	0	0	0	0	0	0	1	0	1	0	0	0	0	0	0
+Dallas Mavericks	Reserves	Daniel Gafford	Did Not Dress
+Dallas Mavericks	Reserves	Caleb Martin	Did Not Dress
+Dallas Mavericks	Reserves	Kyrie Irving	Did Not Dress
+Dallas Mavericks	Reserves	P.J. Washington	Did Not Dress
+Dallas Mavericks	Reserves	Jett Howard	Did Not Dress
+Dallas Mavericks	Reserves	Dereck Lively II	Did Not Dress
+Dallas Mavericks	Reserves	Cooper Flagg	Did Not Dress
+Dallas Mavericks	Reserves	Tobi Lawal	Did Not Dress
+Dallas Mavericks	Totals	Team Totals	240	42	85	7	28	23	29	16	29	45	25	16	3	11	21	114
+Houston Rockets	Starters	Amen Thompson	39:13	8	10	0	1	0	1	2	6	8	7	1	1	3	2	16
+Houston Rockets	Starters	Jabari Smith Jr.	36:57	6	11	3	8	3	3	0	4	4	4	1	0	1	2	18
+Houston Rockets	Starters	Kevin Durant	35:16	5	13	3	10	5	5	1	3	4	6	0	1	7	3	18
+Houston Rockets	Starters	Fred VanVleet	34:19	1	7	0	4	0	0	0	1	1	5	1	0	0	3	2
+Houston Rockets	Starters	Alperen Şengün	34:04	9	18	0	1	3	4	3	4	7	3	0	1	4	4	21
+Houston Rockets	Reserves	Tari Eason	27:06	5	9	3	6	2	3	0	6	6	2	0	0	1	3	15
+Houston Rockets	Reserves	Reed Sheppard	11:37	2	6	1	5	0	0	0	0	0	1	0	1	2	1	5
+Houston Rockets	Reserves	Bogdan Bogdanović	11:04	2	3	1	2	0	1	0	1	1	1	1	0	0	1	5
+Houston Rockets	Reserves	Steven Adams	10:25	2	4	0	0	0	0	4	2	6	0	1	0	0	3	4
+Houston Rockets	Reserves	Clint Capela	Did Not Play
+Houston Rockets	Reserves	Isaiah Crawford	Did Not Play
+Houston Rockets	Reserves	Jae'Sean Tate	Did Not Play
+Houston Rockets	Reserves	Bruce Thornton	Did Not Play
+Houston Rockets	Reserves	Quadir Copeland	Did Not Dress
+Houston Rockets	Reserves	Julian Phillips	Did Not Dress
+Houston Rockets	Reserves	Oscar Tshiebwe	Did Not Dress
+Houston Rockets	Reserves	Marcus Smart	Did Not Dress
+Houston Rockets	Totals	Team Totals	240	40	81	11	37	13	17	10	27	37	29	5	4	18	22	104
+```
